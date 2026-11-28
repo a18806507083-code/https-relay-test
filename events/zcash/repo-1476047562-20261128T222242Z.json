@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-11-28T22:16:19Z",
+    "detected_at": "2026-11-28T22:22:42Z",
+    "display": "armenmerikyan/automated-paper-distribution",
+    "key": "repo:1476047562",
+    "metadata": {
+      "description": "Local Catecash paper wallet generation, funding, and printable PDFs",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "armenmerikyan/automated-paper-distribution",
+      "homepage": null,
+      "pushed_at": "2026-11-28T22:18:11Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1476047562,
+    "url": "https://github.com/armenmerikyan/automated-paper-distribution"
+  },
+  "schema": "zcash-fast-event/1"
+}
