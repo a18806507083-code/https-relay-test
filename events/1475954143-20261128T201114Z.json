@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-11-28T19:59:25Z",
+    "description": "Give a share, not a gift card: send tokenized U.S. stocks as a link. Built on the True Markets Gateway.",
+    "detected_at": "2026-11-28T20:11:14Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "yeziR4/unwrap",
+    "homepage": null,
+    "html_url": "https://github.com/yeziR4/unwrap",
+    "pushed_at": "2026-11-28T20:06:06Z",
+    "repo_id": 1475954143,
+    "score": 7,
+    "tech_signals": [
+      "RWA/stock"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
