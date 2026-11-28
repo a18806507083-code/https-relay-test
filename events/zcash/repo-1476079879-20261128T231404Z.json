@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-11-28T23:10:19Z",
+    "detected_at": "2026-11-28T23:14:04Z",
+    "display": "sovright/zcash-praxis",
+    "key": "repo:1476079879",
+    "metadata": {
+      "description": "Practical Witness Encryption (Praxis) for Zcash Ironwood (NU6.3) cryptography",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "sovright/zcash-praxis",
+      "homepage": null,
+      "pushed_at": "2026-11-28T23:10:24Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "SDK/library",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1476079879,
+    "url": "https://github.com/sovright/zcash-praxis"
+  },
+  "schema": "zcash-fast-event/1"
+}
