@@ -9032,5 +9032,5 @@
     "zcg:5494790128: HTTP Error 404: Not Found: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/issues/issues#get-an-issue\",\"status\":\"404\"}"
   ],
   "last_verify_errors": [],
-  "quota_next_probe_at": "2026-11-20T18:25:24.180232+00:00"
+  "quota_next_probe_at": "2026-11-29T19:21:18.200801+00:00"
 }
