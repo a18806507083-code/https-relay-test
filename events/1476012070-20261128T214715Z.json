@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-11-28T21:21:10Z",
+    "description": "Describe tools, connect screens, run and publish browser apps. Built for Robinhood Chain.",
+    "detected_at": "2026-11-28T21:47:15Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet 46630"
+    ],
+    "full_name": "nodraapp/nodra",
+    "homepage": "https://nodraapp.xyz",
+    "html_url": "https://github.com/nodraapp/nodra",
+    "pushed_at": "2026-11-28T21:43:34Z",
+    "repo_id": 1476012070,
+    "score": 10,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
