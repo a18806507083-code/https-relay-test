@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T15:53:01.523Z",
+    "detected_at": "2026-11-29T15:58:21Z",
+    "display": "59761 Grant Application - ShieldGive: Private Donations via Shielded Zcash + Proof-of-Donation NFTs",
+    "key": "forum:59761",
+    "metadata": {
+      "category_id": 33,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-shieldgive-private-donations-via-shielded-zcash-proof-of-donation-nfts",
+      "title": "Grant Application - ShieldGive: Private Donations via Shielded Zcash + Proof-of-Donation NFTs",
+      "topic_id": 59761
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59761,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-shieldgive-private-donations-via-shielded-zcash-proof-of-donation-nfts/59761"
+  },
+  "schema": "zcash-fast-event/1"
+}
