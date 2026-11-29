@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T10:38:55.197Z",
+    "detected_at": "2026-11-29T10:42:37Z",
+    "display": "59759 Building the introduction service for Tachyon's payment protocol",
+    "key": "forum:59759",
+    "metadata": {
+      "category_id": 24,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "building-the-introduction-service-for-tachyons-payment-protocol",
+      "title": "Building the introduction service for Tachyon's payment protocol",
+      "topic_id": 59759
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59759,
+    "url": "https://forum.zcashcommunity.com/t/building-the-introduction-service-for-tachyons-payment-protocol/59759"
+  },
+  "schema": "zcash-fast-event/1"
+}
