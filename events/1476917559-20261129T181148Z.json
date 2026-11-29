@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T18:08:23Z",
+    "description": "TypeScript SDK for Aphrodel: agent payments over x402, sessions, payer checks, the facilitator and signed data",
+    "detected_at": "2026-11-29T18:11:48Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663"
+    ],
+    "full_name": "aphrodelme/sdk",
+    "homepage": "https://aphrodel.me",
+    "html_url": "https://github.com/aphrodelme/sdk",
+    "pushed_at": "2026-11-29T18:08:32Z",
+    "repo_id": 1476917559,
+    "score": 11,
+    "tech_signals": [
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
