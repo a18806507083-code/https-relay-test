@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T18:07:40Z",
+    "description": "ABIs and Robinhood Chain addresses of the Aphrodel contracts, as JSON and as const TypeScript",
+    "detected_at": "2026-11-29T18:11:48Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663"
+    ],
+    "full_name": "aphrodelme/interfaces",
+    "homepage": "https://aphrodel.me",
+    "html_url": "https://github.com/aphrodelme/interfaces",
+    "pushed_at": "2026-11-29T18:07:49Z",
+    "repo_id": 1476916938,
+    "score": 10,
+    "tech_signals": [
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
