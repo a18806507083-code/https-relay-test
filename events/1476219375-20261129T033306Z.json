@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T03:26:56Z",
+    "description": "Give every holder of your NFT an AI agent with a .agent name, grounded in the OrangeGenie Mesh, on your own model key. Unbranded, MIT.",
+    "detected_at": "2026-11-29T03:33:06Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "orange-genie/agent-community-kit",
+    "homepage": null,
+    "html_url": "https://github.com/orange-genie/agent-community-kit",
+    "pushed_at": "2026-11-29T03:26:59Z",
+    "repo_id": 1476219375,
+    "score": 7,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
