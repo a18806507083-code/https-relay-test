@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T15:36:22Z",
+    "detected_at": "2026-11-29T15:41:09Z",
+    "display": "ItzkoffAgustin/ximenapereira",
+    "key": "repo:1476776210",
+    "metadata": {
+      "description": "sistema de reservas web automatizado ",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "ItzkoffAgustin/ximenapereira",
+      "homepage": null,
+      "pushed_at": "2026-11-29T15:37:42Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1476776210,
+    "url": "https://github.com/ItzkoffAgustin/ximenapereira"
+  },
+  "schema": "zcash-fast-event/1"
+}
