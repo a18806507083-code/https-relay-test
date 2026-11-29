@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T10:18:45Z",
+    "detected_at": "2026-11-29T10:24:41Z",
+    "display": "niccariglia/sorare-lineup-builder",
+    "key": "repo:1476492956",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "niccariglia/sorare-lineup-builder",
+      "homepage": "https://sorare-lineup-builder-five.vercel.app",
+      "pushed_at": "2026-11-29T10:21:12Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1476492956,
+    "url": "https://github.com/niccariglia/sorare-lineup-builder"
+  },
+  "schema": "zcash-fast-event/1"
+}
