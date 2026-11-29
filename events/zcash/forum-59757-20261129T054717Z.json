@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T05:44:32.404Z",
+    "detected_at": "2026-11-29T05:47:17Z",
+    "display": "59757 Lost and Found: new here and feeling lost? Post below",
+    "key": "forum:59757",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "lost-and-found-new-here-and-feeling-lost-post-below",
+      "title": "Lost and Found: new here and feeling lost? Post below",
+      "topic_id": 59757
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59757,
+    "url": "https://forum.zcashcommunity.com/t/lost-and-found-new-here-and-feeling-lost-post-below/59757"
+  },
+  "schema": "zcash-fast-event/1"
+}
