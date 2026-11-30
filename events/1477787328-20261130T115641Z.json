@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-11-30T11:52:04Z",
+    "description": "ElizaOS plugin for same-network and cross-network trades through the SODAX API",
+    "detected_at": "2026-11-30T11:56:41Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "hazy2go/plugin-sodax",
+    "homepage": null,
+    "html_url": "https://github.com/hazy2go/plugin-sodax",
+    "pushed_at": "2026-11-30T11:52:55Z",
+    "repo_id": 1477787328,
+    "score": 9,
+    "tech_signals": [
+      "Hook",
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
