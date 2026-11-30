@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-11-30T01:52:34Z",
+  "last_run_at": "2026-11-30T01:57:56Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-11-30T01:16:53Z",
+      "cutoff": "2026-11-30T01:22:34Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-11-30T01:16:53Z",
+      "cutoff": "2026-11-30T01:22:34Z",
       "matches": 0,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-11-30T01:16:53Z",
-      "matches": 1,
+      "cutoff": "2026-11-30T01:22:34Z",
+      "matches": 0,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-11-30T01:16:53Z",
-      "matches": 0,
+      "cutoff": "2026-11-30T01:22:34Z",
+      "matches": 1,
       "status": "PASS"
     }
   },
@@ -15174,14 +15174,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4533",
       "first_seen_at": "2026-11-29T16:23:55Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:6687185071": {
+      "created_at": "2026-11-30T01:56:34Z",
+      "display": "#608 Grant Application - ZecGuard: spend-policy firewall and viewing-key audit trail for AI agents paying in shielded ZEC",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4562",
+      "first_seen_at": "2026-11-30T01:57:56Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-11-30T01:52:34Z",
-    "forum": "2026-11-30T01:52:34Z",
-    "github": "2026-11-30T01:52:34Z",
-    "zcg": "2026-11-30T01:52:34Z"
+    "fixed_orgs": "2026-11-30T01:57:56Z",
+    "forum": "2026-11-30T01:57:56Z",
+    "github": "2026-11-30T01:57:56Z",
+    "zcg": "2026-11-30T01:57:56Z"
   }
 }
