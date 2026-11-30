@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-11-30T19:00:47Z",
+    "description": "Typed Node.js agent and CLI for gasless Stoa service payments on Robinhood Chain.",
+    "detected_at": "2026-11-30T19:04:17Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663"
+    ],
+    "full_name": "bexy777/stoa-gasless-agent",
+    "homepage": null,
+    "html_url": "https://github.com/bexy777/stoa-gasless-agent",
+    "pushed_at": "2026-11-30T19:00:53Z",
+    "repo_id": 1478311385,
+    "score": 10,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
