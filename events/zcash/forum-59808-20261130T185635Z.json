@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-11-30T18:55:11.559Z",
+    "detected_at": "2026-11-30T18:56:35Z",
+    "display": "59808 Aescobar - ZCG Election December 2026",
+    "key": "forum:59808",
+    "metadata": {
+      "category_id": 38,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "aescobar-zcg-election-december-2026",
+      "title": "Aescobar - ZCG Election December 2026",
+      "topic_id": 59808
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59808,
+    "url": "https://forum.zcashcommunity.com/t/aescobar-zcg-election-december-2026/59808"
+  },
+  "schema": "zcash-fast-event/1"
+}
