@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-11-30T16:51:56Z",
+    "description": "Tokenized stocks API price feed in Python: USD price per share for 1,723 xStocks, Ondo, Robinhood, Coinbase, Binance and Backpack stock tokens on 7 chains, built on the Bitquery API",
+    "detected_at": "2026-11-30T16:54:49Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "bitquery/tokenized-stocks-api",
+    "homepage": "https://bitquery.io/blog/tokenized-stocks-api-price-feed",
+    "html_url": "https://github.com/bitquery/tokenized-stocks-api",
+    "pushed_at": "2026-11-30T16:54:46Z",
+    "repo_id": 1478153541,
+    "score": 8,
+    "tech_signals": [
+      "RWA/stock",
+      "Oracle"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
