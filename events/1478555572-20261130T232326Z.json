@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-11-30T23:10:20Z",
+    "description": "coming soon",
+    "detected_at": "2026-11-30T23:23:26Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "Awesomechain/Doc",
+    "homepage": null,
+    "html_url": "https://github.com/Awesomechain/Doc",
+    "pushed_at": "2026-11-30T23:22:59Z",
+    "repo_id": 1478555572,
+    "score": 8,
+    "tech_signals": [
+      "Agent/MCP",
+      "Launchpad"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
