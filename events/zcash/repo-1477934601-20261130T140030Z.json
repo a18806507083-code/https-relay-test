@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-11-30T13:59:14Z",
+    "detected_at": "2026-11-30T14:00:30Z",
+    "display": "slowmoonship/blockchain-schema-atlas",
+    "key": "repo:1477934601",
+    "metadata": {
+      "description": "An open atlas of blockchain data schemas, data models, and warehouse design patterns.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "slowmoonship/blockchain-schema-atlas",
+      "homepage": null,
+      "pushed_at": "2026-11-30T13:59:31Z",
+      "tech_signals": [
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1477934601,
+    "url": "https://github.com/slowmoonship/blockchain-schema-atlas"
+  },
+  "schema": "zcash-fast-event/1"
+}
