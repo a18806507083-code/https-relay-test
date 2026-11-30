@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T10:49:50Z",
+    "description": "Token Radar v9: a radar for the tokenless DeFi market, ranked by implied launch value with a farm-economics verdict per row. Entry for make.fun bounty token-radar-01.",
+    "detected_at": "2026-11-29T11:58:47Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "naufalumer/token-radar-v9",
+    "homepage": "https://make.fun/bounty/token-radar-01",
+    "html_url": "https://github.com/naufalumer/token-radar-v9",
+    "pushed_at": "2026-11-29T11:58:19Z",
+    "repo_id": 1476517042,
+    "score": 7,
+    "tech_signals": [
+      "Lending/Vault",
+      "Launchpad",
+      "Bridge"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
