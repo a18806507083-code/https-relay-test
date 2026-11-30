@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-11-30T20:32:51Z",
+    "detected_at": "2026-11-30T20:43:31Z",
+    "display": "Menese-Protocol/Sealed-Confidential-Box",
+    "key": "repo:1478411820",
+    "metadata": {
+      "description": "A sealed confidential box for the Internet Computer: canisters hold secrets no node can read, used only under on-chain rules. Threshold class-group encryption, Rust implementation, Lean 4 proofs, runs on DFINITY replica code.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Menese-Protocol/Sealed-Confidential-Box",
+      "homepage": null,
+      "pushed_at": "2026-11-30T20:33:04Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "DeFi/asset",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1478411820,
+    "url": "https://github.com/Menese-Protocol/Sealed-Confidential-Box"
+  },
+  "schema": "zcash-fast-event/1"
+}
