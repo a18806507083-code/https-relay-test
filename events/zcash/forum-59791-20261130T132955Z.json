@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-11-30T13:27:04.786Z",
+    "detected_at": "2026-11-30T13:29:55Z",
+    "display": "59791 Grant Application - Zaino Maintenance and Development (Umbriel Systems)",
+    "key": "forum:59791",
+    "metadata": {
+      "category_id": 33,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-zaino-maintenance-and-development-umbriel-systems",
+      "title": "Grant Application - Zaino Maintenance and Development (Umbriel Systems)",
+      "topic_id": 59791
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59791,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-zaino-maintenance-and-development-umbriel-systems/59791"
+  },
+  "schema": "zcash-fast-event/1"
+}
