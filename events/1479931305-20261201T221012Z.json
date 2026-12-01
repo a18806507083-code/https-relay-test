@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T22:02:27Z",
+    "description": null,
+    "detected_at": "2026-12-01T22:10:12Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH Blockscout"
+    ],
+    "full_name": "zoelaenski/stoa-agent-pay",
+    "homepage": null,
+    "html_url": "https://github.com/zoelaenski/stoa-agent-pay",
+    "pushed_at": "2026-12-01T22:03:53Z",
+    "repo_id": 1479931305,
+    "score": 13,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
