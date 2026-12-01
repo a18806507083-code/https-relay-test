@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T19:11:17.413Z",
+    "detected_at": "2026-12-01T19:15:33Z",
+    "display": "59847 Grant Application - Shielded Zcash in Coin Wallet",
+    "key": "forum:59847",
+    "metadata": {
+      "category_id": 33,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-shielded-zcash-in-coin-wallet",
+      "title": "Grant Application - Shielded Zcash in Coin Wallet",
+      "topic_id": 59847
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59847,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-shielded-zcash-in-coin-wallet/59847"
+  },
+  "schema": "zcash-fast-event/1"
+}
