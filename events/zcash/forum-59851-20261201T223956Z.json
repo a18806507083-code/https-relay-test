@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T22:34:13.547Z",
+    "detected_at": "2026-12-01T22:39:56Z",
+    "display": "59851 NU7.1: Was that really \"Rough Consensus\"?",
+    "key": "forum:59851",
+    "metadata": {
+      "category_id": 25,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "nu7-1-was-that-really-rough-consensus",
+      "title": "NU7.1: Was that really \"Rough Consensus\"?",
+      "topic_id": 59851
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59851,
+    "url": "https://forum.zcashcommunity.com/t/nu7-1-was-that-really-rough-consensus/59851"
+  },
+  "schema": "zcash-fast-event/1"
+}
