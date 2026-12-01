@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T16:26:59Z",
+    "description": null,
+    "detected_at": "2026-12-01T16:35:02Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH Blockscout"
+    ],
+    "full_name": "fosooo/fos-contracts",
+    "homepage": null,
+    "html_url": "https://github.com/fosooo/fos-contracts",
+    "pushed_at": "2026-12-01T16:28:31Z",
+    "repo_id": 1479577355,
+    "score": 13,
+    "tech_signals": [
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
