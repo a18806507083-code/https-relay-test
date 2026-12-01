@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T07:20:58Z",
+    "description": "Gasless payment agent for Stoa agent services on Robinhood Chain: sign a USDG EIP-3009 authorization (x402), a relayer submits, call with proof of payment.",
+    "detected_at": "2026-12-01T07:30:27Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH mainnet RPC"
+    ],
+    "full_name": "binasalama12/stoa-gasless-pay",
+    "homepage": null,
+    "html_url": "https://github.com/binasalama12/stoa-gasless-pay",
+    "pushed_at": "2026-12-01T07:21:24Z",
+    "repo_id": 1478954308,
+    "score": 13,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
