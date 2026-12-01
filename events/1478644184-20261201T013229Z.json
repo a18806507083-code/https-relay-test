@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T01:14:44Z",
+    "description": "Web3 security audit checklists and bug bounty report templates for smart contract reviews and responsible disclosure. Web3 \u5b89\u5168\u5ba1\u8ba1\u4e0e\u6f0f\u6d1e\u8d4f\u91d1\u6a21\u677f\u3002",
+    "detected_at": "2026-12-01T01:32:29Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "ZhaZhaBei/web3-security-audit-templates",
+    "homepage": null,
+    "html_url": "https://github.com/ZhaZhaBei/web3-security-audit-templates",
+    "pushed_at": "2026-12-01T01:30:50Z",
+    "repo_id": 1478644184,
+    "score": 7,
+    "tech_signals": [
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
