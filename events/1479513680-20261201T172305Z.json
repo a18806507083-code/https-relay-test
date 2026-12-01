@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T15:35:38Z",
+    "description": null,
+    "detected_at": "2026-12-01T17:23:05Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "aiwrldxyz/Contracts",
+    "homepage": null,
+    "html_url": "https://github.com/aiwrldxyz/Contracts",
+    "pushed_at": "2026-12-01T17:23:11Z",
+    "repo_id": 1479513680,
+    "score": 7,
+    "tech_signals": [
+      "Uniswap",
+      "Lending/Vault",
+      "Launchpad"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
