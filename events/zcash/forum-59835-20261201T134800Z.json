@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T13:39:38.857Z",
+    "detected_at": "2026-12-01T13:48:00Z",
+    "display": "59835 We Bought Our Camera Equipment with $ZEC – Our Zcash Journey Across Türkiye Has Begun!",
+    "key": "forum:59835",
+    "metadata": {
+      "category_id": 17,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "we-bought-our-camera-equipment-with-zec-our-zcash-journey-across-turkiye-has-begun",
+      "title": "We Bought Our Camera Equipment with $ZEC – Our Zcash Journey Across Türkiye Has Begun!",
+      "topic_id": 59835
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59835,
+    "url": "https://forum.zcashcommunity.com/t/we-bought-our-camera-equipment-with-zec-our-zcash-journey-across-turkiye-has-begun/59835"
+  },
+  "schema": "zcash-fast-event/1"
+}
