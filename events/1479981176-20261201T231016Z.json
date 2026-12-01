@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T23:04:58Z",
+    "description": "Metered, sandboxed compute for AI agents. Pay per second, signed receipts.",
+    "detected_at": "2026-12-01T23:10:16Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "trexys-labs/trexys",
+    "homepage": "https://trexys.xyz",
+    "html_url": "https://github.com/trexys-labs/trexys",
+    "pushed_at": "2026-12-01T23:05:04Z",
+    "repo_id": 1479981176,
+    "score": 9,
+    "tech_signals": [
+      "Lending/Vault",
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
