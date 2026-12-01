@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T11:15:05Z",
+    "description": "Gasless USDG payments for Stoa agent services on Robinhood Chain (x402 / EIP-3009), with a dry-run default.",
+    "detected_at": "2026-12-01T11:19:51Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663"
+    ],
+    "full_name": "ajocircle-dev/stoa-pay-agent",
+    "homepage": null,
+    "html_url": "https://github.com/ajocircle-dev/stoa-pay-agent",
+    "pushed_at": "2026-12-01T11:15:14Z",
+    "repo_id": 1479203583,
+    "score": 10,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
