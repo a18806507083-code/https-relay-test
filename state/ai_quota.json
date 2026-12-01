@@ -1,1 +1,5 @@
-{}
+{
+  "reason": "copilot_quota_exhausted",
+  "paused_at": "2026-12-01T22:51:04.137008+00:00",
+  "next_probe_at": "2026-12-02T22:51:04.137008+00:00"
+}
