@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T18:59:41Z",
+    "description": null,
+    "detected_at": "2026-12-01T19:15:18Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663"
+    ],
+    "full_name": "pinksheetotc/pinksheet",
+    "homepage": null,
+    "html_url": "https://github.com/pinksheetotc/pinksheet",
+    "pushed_at": "2026-12-01T19:14:51Z",
+    "repo_id": 1479754057,
+    "score": 13,
+    "tech_signals": [
+      "Oracle",
+      "Lending/Vault",
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
