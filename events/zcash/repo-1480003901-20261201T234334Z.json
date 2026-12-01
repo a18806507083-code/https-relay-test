@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T23:36:47Z",
+    "detected_at": "2026-12-01T23:43:34Z",
+    "display": "audn-ai/audn-scan-malachite-7e1be9fb",
+    "key": "repo:1480003901",
+    "metadata": {
+      "description": "Audn red-team working copy of circlefin/malachite",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "audn-ai/audn-scan-malachite-7e1be9fb",
+      "homepage": null,
+      "pushed_at": "2026-12-01T23:41:54Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1480003901,
+    "url": "https://github.com/audn-ai/audn-scan-malachite-7e1be9fb"
+  },
+  "schema": "zcash-fast-event/1"
+}
