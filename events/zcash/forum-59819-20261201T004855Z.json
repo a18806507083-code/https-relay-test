@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T00:04:08.191Z",
+    "detected_at": "2026-12-01T00:48:55Z",
+    "display": "59819 NU7.1 Polling Results",
+    "key": "forum:59819",
+    "metadata": {
+      "category_id": 25,
+      "posters": [
+        "Original Poster, Most Recent Poster",
+        "Recent Poster"
+      ],
+      "slug": "nu7-1-polling-results",
+      "title": "NU7.1 Polling Results",
+      "topic_id": 59819
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59819,
+    "url": "https://forum.zcashcommunity.com/t/nu7-1-polling-results/59819"
+  },
+  "schema": "zcash-fast-event/1"
+}
