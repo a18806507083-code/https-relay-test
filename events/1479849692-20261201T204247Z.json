@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T20:31:58Z",
+    "description": "Unofficial community monitor for Bankr launchpads on Base and Robinhood Chain \u2014 every pad, every launch, live. Read-only, zero dependencies.",
+    "detected_at": "2026-12-01T20:42:47Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH mainnet RPC"
+    ],
+    "full_name": "anondevv69/bankr-launchpad-monitor",
+    "homepage": "https://web-production-5b7f4f7d.up.railway.app",
+    "html_url": "https://github.com/anondevv69/bankr-launchpad-monitor",
+    "pushed_at": "2026-12-01T20:35:08Z",
+    "repo_id": 1479849692,
+    "score": 10,
+    "tech_signals": [
+      "Launchpad"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
