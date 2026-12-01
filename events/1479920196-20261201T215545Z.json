@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T21:49:49Z",
+    "description": "Find common wallets across 2+ meme coins on BSC and Robinhood Chain, with exited holders, net PnL, mcap per tx, and zero-cost browser RPC mode.",
+    "detected_at": "2026-12-01T21:55:45Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "LevCodeLab/pumposter",
+    "homepage": "https://pumposter.pages.dev",
+    "html_url": "https://github.com/LevCodeLab/pumposter",
+    "pushed_at": "2026-12-01T21:52:21Z",
+    "repo_id": 1479920196,
+    "score": 7,
+    "tech_signals": [
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
