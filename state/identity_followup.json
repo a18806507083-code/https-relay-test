@@ -6491,8 +6491,8 @@
       "repo_id": 1360686266,
       "file_cursor": 3,
       "claims": [],
-      "claims_fingerprint": "e7768ca9d88e00b4af7e7da8580c135adbbdcedbe7fea4d522afa5b7258df504",
-      "verified_fingerprint": "e7768ca9d88e00b4af7e7da8580c135adbbdcedbe7fea4d522afa5b7258df504"
+      "claims_fingerprint": "14fdf3a247081d1fc60815929e01aeb87af81ba1587b109c89a7b25146e07cf1",
+      "verified_fingerprint": "14fdf3a247081d1fc60815929e01aeb87af81ba1587b109c89a7b25146e07cf1"
     },
     "repo:trixen-ai/yield": {
       "source": "repo",
@@ -7921,8 +7921,8 @@
       "repo_id": 1373684710,
       "file_cursor": 63,
       "claims": [],
-      "claims_fingerprint": "404840192edd28ae7e9b55d11c4bcd6132d1ca66685b7e64f98c638dc30df30e",
-      "verified_fingerprint": "404840192edd28ae7e9b55d11c4bcd6132d1ca66685b7e64f98c638dc30df30e"
+      "claims_fingerprint": "67e06d215af136920bd7c97a2a1e40f13b16394d24f6247fcb703ec46bea129e",
+      "verified_fingerprint": "67e06d215af136920bd7c97a2a1e40f13b16394d24f6247fcb703ec46bea129e"
     },
     "repo:mnemosphere-org/mnemosphere-protocol": {
       "source": "repo",
@@ -9078,7 +9078,10 @@
       "next_check_at": "2026-12-01T21:00:00+00:00",
       "last_check_at": "2026-12-01T20:27:06.745054+00:00",
       "repo_id": 1365249473,
-      "file_cursor": 14
+      "file_cursor": 14,
+      "claims": [],
+      "claims_fingerprint": "91be2fb9ab2776536742dc5d912de92405a9a537459cbaec783b12cbfbe9ab63",
+      "verified_fingerprint": "91be2fb9ab2776536742dc5d912de92405a9a537459cbaec783b12cbfbe9ab63"
     },
     "repo:bnbhacker/connectome-canvas": {
       "source": "repo",
@@ -9139,7 +9142,10 @@
           "repo_id": 1377449135,
           "file_cursor": 0
         }
-      }
+      },
+      "claims": [],
+      "claims_fingerprint": "186452961ff6dc6849347a9438e1a82a8e66080faf4f9dfb4dc3ac447c5b81bb",
+      "verified_fingerprint": "186452961ff6dc6849347a9438e1a82a8e66080faf4f9dfb4dc3ac447c5b81bb"
     },
     "repo:cryptohodler115-cmyk/whip-duel-arena": {
       "source": "repo",
@@ -9164,7 +9170,10 @@
       "next_check_at": "2026-12-01T21:00:00+00:00",
       "last_check_at": "2026-12-01T20:26:49.321932+00:00",
       "repo_id": 1365303002,
-      "file_cursor": 0
+      "file_cursor": 0,
+      "claims": [],
+      "claims_fingerprint": "f4c4deebf4d51c5baf468fef1001d852c25266139d3df8ec8edd4f0a5d2bf785",
+      "verified_fingerprint": "f4c4deebf4d51c5baf468fef1001d852c25266139d3df8ec8edd4f0a5d2bf785"
     },
     "repo:privatumrh/privatum": {
       "source": "repo",
@@ -9308,7 +9317,10 @@
       "next_check_at": "2026-12-01T21:00:00+00:00",
       "last_check_at": "2026-12-01T20:26:51.484286+00:00",
       "repo_id": 1366461680,
-      "file_cursor": 3
+      "file_cursor": 3,
+      "claims": [],
+      "claims_fingerprint": "89902221a79be79e88f1d5605b06095e191801790c585702bd74e0c68e5f6638",
+      "verified_fingerprint": "89902221a79be79e88f1d5605b06095e191801790c585702bd74e0c68e5f6638"
     },
     "repo:argona7/stampede": {
       "source": "repo",
@@ -9350,7 +9362,10 @@
       "next_check_at": "2026-12-01T21:00:00+00:00",
       "last_check_at": "2026-12-01T20:26:54.804188+00:00",
       "repo_id": 1366353420,
-      "file_cursor": 0
+      "file_cursor": 0,
+      "claims": [],
+      "claims_fingerprint": "c5e93d218fb0fda45d5fd7cf428b1ca8ec3d0e4eb109be4739a76044e5e95ed2",
+      "verified_fingerprint": "c5e93d218fb0fda45d5fd7cf428b1ca8ec3d0e4eb109be4739a76044e5e95ed2"
     },
     "repo:belmontjake92-del/fangorn-market": {
       "source": "repo",
@@ -9541,7 +9556,10 @@
       "next_check_at": "2026-12-01T21:00:00+00:00",
       "last_check_at": "2026-12-01T20:27:00.420031+00:00",
       "repo_id": 1381551361,
-      "file_cursor": 8
+      "file_cursor": 8,
+      "claims": [],
+      "claims_fingerprint": "264e7a248464e1de952b1c54201cfd33e18ddee3ea8bfc23241a89d2b57d93b1",
+      "verified_fingerprint": "264e7a248464e1de952b1c54201cfd33e18ddee3ea8bfc23241a89d2b57d93b1"
     },
     "zcg:5539586466": {
       "source": "ZCG_NEW_ISSUE",
@@ -9560,6 +9578,5 @@
   "last_errors": [
     "zcg:5494790128: HTTP Error 404: Not Found: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/issues/issues#get-an-issue\",\"status\":\"404\"}"
   ],
-  "last_verify_errors": [],
-  "quota_next_probe_at": "2026-11-29T19:21:18.200801+00:00"
+  "last_verify_errors": []
 }
