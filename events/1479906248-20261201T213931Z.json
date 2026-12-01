@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T21:33:33Z",
+    "description": "Lien, a pawn desk for memecoins: contracts, the Solana program, tests and docs",
+    "detected_at": "2026-12-01T21:39:31Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH mainnet RPC"
+    ],
+    "full_name": "LienMarkets/lien-contracts",
+    "homepage": "https://lienmarkets.xyz",
+    "html_url": "https://github.com/LienMarkets/lien-contracts",
+    "pushed_at": "2026-12-01T21:33:38Z",
+    "repo_id": 1479906248,
+    "score": 12,
+    "tech_signals": [
+      "RWA/stock",
+      "Oracle",
+      "Lending/Vault"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
