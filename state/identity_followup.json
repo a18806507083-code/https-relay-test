@@ -6132,8 +6132,8 @@
       "repo_id": 1359686762,
       "file_cursor": 12,
       "claims": [],
-      "claims_fingerprint": "fba05eb4ee9528313def90ddee987f20ce2894153bc21c9d46fe7876f2a873fc",
-      "verified_fingerprint": "fba05eb4ee9528313def90ddee987f20ce2894153bc21c9d46fe7876f2a873fc"
+      "claims_fingerprint": "5a887b643cde0844c506bf734be8f05feebbd3fc029fb124bc1668e6c26978a1",
+      "verified_fingerprint": "5a887b643cde0844c506bf734be8f05feebbd3fc029fb124bc1668e6c26978a1"
     },
     "repo:abysshopper/black-market-python-sdk": {
       "source": "repo",
@@ -6176,8 +6176,8 @@
       "repo_id": 1359590900,
       "file_cursor": 0,
       "claims": [],
-      "claims_fingerprint": "40b1c506fabf84097115256a609a3b83e24e24fbefb0b44c8e236c3d0aa72aba",
-      "verified_fingerprint": "40b1c506fabf84097115256a609a3b83e24e24fbefb0b44c8e236c3d0aa72aba"
+      "claims_fingerprint": "58029d3e8f353c3eff7d68ff84d71f6923ac5779ea2b6e65109679be9a883c5a",
+      "verified_fingerprint": "58029d3e8f353c3eff7d68ff84d71f6923ac5779ea2b6e65109679be9a883c5a"
     },
     "repo:zbank-protocol/contracts": {
       "source": "repo",
@@ -9746,7 +9746,10 @@
       "next_check_at": "2026-12-01T22:00:00+00:00",
       "last_check_at": "2026-12-01T21:24:51.211427+00:00",
       "repo_id": 1366539639,
-      "file_cursor": 0
+      "file_cursor": 0,
+      "claims": [],
+      "claims_fingerprint": "1d230780fc13db8fb2b556c9ee0ad5faee8c64581ebda0b4d58f72ffe546c025",
+      "verified_fingerprint": "1d230780fc13db8fb2b556c9ee0ad5faee8c64581ebda0b4d58f72ffe546c025"
     },
     "repo:mirakooldev/pfwa-contracts": {
       "source": "repo",
@@ -9797,7 +9800,10 @@
       "next_check_at": "2026-12-01T22:00:00+00:00",
       "last_check_at": "2026-12-01T21:24:53.446700+00:00",
       "repo_id": 1366705106,
-      "file_cursor": 2
+      "file_cursor": 2,
+      "claims": [],
+      "claims_fingerprint": "6480900ff75aa642866c598cc4de7ffc58cd223f9837a944531e8dffe8a029aa",
+      "verified_fingerprint": "6480900ff75aa642866c598cc4de7ffc58cd223f9837a944531e8dffe8a029aa"
     },
     "repo:outoftallin/outerclaims": {
       "source": "repo",
@@ -9954,7 +9960,10 @@
       "next_check_at": "2026-12-01T22:00:00+00:00",
       "last_check_at": "2026-12-01T21:24:56.395612+00:00",
       "repo_id": 1367210088,
-      "file_cursor": 0
+      "file_cursor": 0,
+      "claims": [],
+      "claims_fingerprint": "695492ca3f8bf09069f83208e6cd61eb34441fbfa92685094895590bc88c60cd",
+      "verified_fingerprint": "695492ca3f8bf09069f83208e6cd61eb34441fbfa92685094895590bc88c60cd"
     },
     "repo:flow3514/godzerafi": {
       "source": "repo",
@@ -10056,7 +10065,10 @@
       "next_check_at": "2026-12-01T22:00:00+00:00",
       "last_check_at": "2026-12-01T21:24:58.877976+00:00",
       "repo_id": 1367257252,
-      "file_cursor": 6
+      "file_cursor": 6,
+      "claims": [],
+      "claims_fingerprint": "f451f467a399cf51d5a5294774fd848ddb94d63a0749a73d5f744de1d9103519",
+      "verified_fingerprint": "f451f467a399cf51d5a5294774fd848ddb94d63a0749a73d5f744de1d9103519"
     },
     "repo:realbaji16/stoqs": {
       "source": "repo",
@@ -10118,7 +10130,10 @@
       "next_check_at": "2026-12-01T22:00:00+00:00",
       "last_check_at": "2026-12-01T21:25:03.697774+00:00",
       "repo_id": 1367455032,
-      "file_cursor": 2
+      "file_cursor": 2,
+      "claims": [],
+      "claims_fingerprint": "a5841e6c0449fa8f60f69452899c366931540dc7dde7135c0391a04f44ba9c87",
+      "verified_fingerprint": "a5841e6c0449fa8f60f69452899c366931540dc7dde7135c0391a04f44ba9c87"
     },
     "repo:pranav-1116/zwa-protocol": {
       "source": "repo",
@@ -10228,7 +10243,10 @@
       "next_check_at": "2026-12-01T22:00:00+00:00",
       "last_check_at": "2026-12-01T21:25:06.648062+00:00",
       "repo_id": 1381975433,
-      "file_cursor": 18
+      "file_cursor": 18,
+      "claims": [],
+      "claims_fingerprint": "c47216fe30404794c9024a4e4a2bba6e5bfba9fdcfbe3e56cb58d4e08e48b5bc",
+      "verified_fingerprint": "c47216fe30404794c9024a4e4a2bba6e5bfba9fdcfbe3e56cb58d4e08e48b5bc"
     },
     "forum:57757": {
       "source": "FORUM_NEW_TOPIC",
