@@ -10553,7 +10553,10 @@
       "next_check_at": "2026-12-01T23:00:00+00:00",
       "last_check_at": "2026-12-01T22:24:46.355258+00:00",
       "repo_id": 1367519112,
-      "file_cursor": 0
+      "file_cursor": 0,
+      "claims": [],
+      "claims_fingerprint": "c9c1e9f1a920bf4b875eb0c026f86f6495b21d321b1f95173aad86706d4c2162",
+      "verified_fingerprint": "c9c1e9f1a920bf4b875eb0c026f86f6495b21d321b1f95173aad86706d4c2162"
     },
     "repo:ponsmcp/pons-mcp": {
       "source": "repo",
@@ -10631,7 +10634,10 @@
       "next_check_at": "2026-12-01T23:00:00+00:00",
       "last_check_at": "2026-12-01T22:24:48.354184+00:00",
       "repo_id": 1367677210,
-      "file_cursor": 3
+      "file_cursor": 3,
+      "claims": [],
+      "claims_fingerprint": "80d4630ec5a8370a53301b56075494949074eb34f2e5917adf9a4bf17b054ebf",
+      "verified_fingerprint": "80d4630ec5a8370a53301b56075494949074eb34f2e5917adf9a4bf17b054ebf"
     },
     "repo:kingnanaweb3/tenore": {
       "source": "repo",
@@ -10741,7 +10747,10 @@
       "next_check_at": "2026-12-01T23:00:00+00:00",
       "last_check_at": "2026-12-01T22:24:50.914437+00:00",
       "repo_id": 1367707775,
-      "file_cursor": 18
+      "file_cursor": 18,
+      "claims": [],
+      "claims_fingerprint": "e9ee2274fead397b9a27caec07884d68e41a6a676dc14b03d3cc9f6d861dd7d3",
+      "verified_fingerprint": "e9ee2274fead397b9a27caec07884d68e41a6a676dc14b03d3cc9f6d861dd7d3"
     },
     "repo:armasol/smstest": {
       "source": "repo",
@@ -10805,7 +10814,10 @@
       "next_check_at": "2026-12-01T23:00:00+00:00",
       "last_check_at": "2026-12-01T22:24:55.119185+00:00",
       "repo_id": 1368241032,
-      "file_cursor": 0
+      "file_cursor": 0,
+      "claims": [],
+      "claims_fingerprint": "f80f89d85a277fd9b3f2a45b54b209c995e053c292e817393c859607bea6d49a",
+      "verified_fingerprint": "f80f89d85a277fd9b3f2a45b54b209c995e053c292e817393c859607bea6d49a"
     },
     "repo:rayaritra/agentarena": {
       "source": "repo",
@@ -10890,7 +10902,10 @@
       "next_check_at": "2026-12-01T23:00:00+00:00",
       "last_check_at": "2026-12-01T22:24:56.481001+00:00",
       "repo_id": 1368378621,
-      "file_cursor": 5
+      "file_cursor": 5,
+      "claims": [],
+      "claims_fingerprint": "5e133e17ba3b00d098db9776ebdb31a04523c0cbb3d4692c14a4292562739745",
+      "verified_fingerprint": "5e133e17ba3b00d098db9776ebdb31a04523c0cbb3d4692c14a4292562739745"
     },
     "repo:radeveth/rh-stock-data": {
       "source": "repo",
@@ -10962,7 +10977,10 @@
       "files": {},
       "next_check_at": "2026-12-01T23:00:00+00:00",
       "last_check_at": "2026-12-01T22:25:00.733209+00:00",
-      "linked_repositories": {}
+      "linked_repositories": {},
+      "claims": [],
+      "claims_fingerprint": "093bb7ba55c62c9475994e3bb6ca6f4221f44df7d205382f9c179b3f10ca780b",
+      "verified_fingerprint": "093bb7ba55c62c9475994e3bb6ca6f4221f44df7d205382f9c179b3f10ca780b"
     },
     "repo:bortlesboat/zrunes-toolkit": {
       "source": "repo",
@@ -11083,7 +11101,10 @@
       "next_check_at": "2026-12-01T23:00:00+00:00",
       "last_check_at": "2026-12-01T22:25:01.549879+00:00",
       "repo_id": 1389457244,
-      "file_cursor": 18
+      "file_cursor": 18,
+      "claims": [],
+      "claims_fingerprint": "bea87fd2d2ec0c133412cac5a755de1d853753e001c7c46b121b8e01cf5c5d00",
+      "verified_fingerprint": "bea87fd2d2ec0c133412cac5a755de1d853753e001c7c46b121b8e01cf5c5d00"
     },
     "repo:harshvardhan-18/ziva": {
       "source": "repo",
@@ -11108,7 +11129,10 @@
       "next_check_at": "2026-12-01T23:00:00+00:00",
       "last_check_at": "2026-12-01T22:25:06.746112+00:00",
       "repo_id": 1390135861,
-      "file_cursor": 0
+      "file_cursor": 0,
+      "claims": [],
+      "claims_fingerprint": "e1b5e368914186ca82f5c46cde57427ab93a90259c117c7247cb335a5b29a275",
+      "verified_fingerprint": "e1b5e368914186ca82f5c46cde57427ab93a90259c117c7247cb335a5b29a275"
     }
   },
   "last_collect_at": "2026-12-01T22:27:02.312110+00:00",
