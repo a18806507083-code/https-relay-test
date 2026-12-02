@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T20:30:00Z",
+    "description": "Embeddable BlazePhoenix swap widget: one script tag, your RPC, your wallet. Stocks with issuer checks, impact alerts.",
+    "detected_at": "2026-12-02T20:33:56Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "blazephoenixxyz-crypto/blazephoenix-widget",
+    "homepage": "https://blazephoenix.xyz/embed/swap/",
+    "html_url": "https://github.com/blazephoenixxyz-crypto/blazephoenix-widget",
+    "pushed_at": "2026-12-02T20:30:08Z",
+    "repo_id": 1481265723,
+    "score": 10,
+    "tech_signals": [
+      "RWA/stock",
+      "Agent/MCP",
+      "Derivatives",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
