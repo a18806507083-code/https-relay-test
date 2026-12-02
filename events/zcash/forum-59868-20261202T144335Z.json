@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T14:31:30.517Z",
+    "detected_at": "2026-12-02T14:43:35Z",
+    "display": "59868 Shielded on-chain. Mixed off-chain. Private end to end. 🛡️",
+    "key": "forum:59868",
+    "metadata": {
+      "category_id": 17,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "shielded-on-chain-mixed-off-chain-private-end-to-end",
+      "title": "Shielded on-chain. Mixed off-chain. Private end to end. 🛡️",
+      "topic_id": 59868
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59868,
+    "url": "https://forum.zcashcommunity.com/t/shielded-on-chain-mixed-off-chain-private-end-to-end/59868"
+  },
+  "schema": "zcash-fast-event/1"
+}
