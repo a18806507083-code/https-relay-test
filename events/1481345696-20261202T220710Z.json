@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T21:58:03Z",
+    "description": "GAPDAY profile",
+    "detected_at": "2026-12-02T22:07:10Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "gapdayxyz/gapdayxyz",
+    "homepage": null,
+    "html_url": "https://github.com/gapdayxyz/gapdayxyz",
+    "pushed_at": "2026-12-02T21:58:10Z",
+    "repo_id": 1481345696,
+    "score": 8,
+    "tech_signals": [
+      "Uniswap",
+      "RWA/stock"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
