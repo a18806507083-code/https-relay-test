@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T12:43:48Z",
+    "description": "DeFiLlama Protocols TVL & Growth Radar API \u2014 Fast Zero-Browser Apify Actor, MCP Server & n8n Template",
+    "detected_at": "2026-12-02T12:56:58Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "furkanorbeyi/mcp-n8n-defillama-protocols-tvl-radar",
+    "homepage": "https://apify.com/furkan_orbeyi/defillama-protocols-tvl-radar",
+    "html_url": "https://github.com/furkanorbeyi/mcp-n8n-defillama-protocols-tvl-radar",
+    "pushed_at": "2026-12-02T12:43:59Z",
+    "repo_id": 1480721344,
+    "score": 7,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
