@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T06:20:13Z",
+    "description": "Fortify your Bot. A Safe with onchain spending rules for Grok Bot: Safe and Zodiac Roles on Robinhood Chain, a check before each payment, cards in the chat.",
+    "detected_at": "2026-12-02T06:21:22Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663"
+    ],
+    "full_name": "muniocc/munio",
+    "homepage": "https://munio.cc",
+    "html_url": "https://github.com/muniocc/munio",
+    "pushed_at": "2026-12-02T06:20:51Z",
+    "repo_id": 1480318173,
+    "score": 11,
+    "tech_signals": [
+      "Lending/Vault",
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
