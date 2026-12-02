@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T14:31:26Z",
+    "description": null,
+    "detected_at": "2026-12-02T14:43:21Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH mainnet RPC",
+      "RH Blockscout"
+    ],
+    "full_name": "taiwofelix35/stoa-gasless-agent",
+    "homepage": null,
+    "html_url": "https://github.com/taiwofelix35/stoa-gasless-agent",
+    "pushed_at": "2026-12-02T14:35:43Z",
+    "repo_id": 1480852033,
+    "score": 18,
+    "tech_signals": [
+      "Agent/MCP",
+      "Derivatives",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
