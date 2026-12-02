@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T15:40:41Z",
+    "description": "Build, compare, and inspect Stock Token baskets. Transparent composition, Basket Radar, Watchlists, and wallet-reviewed vault workflows.",
+    "detected_at": "2026-12-02T15:46:33Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "Folvant/folvant-app",
+    "homepage": "https://folvant.space",
+    "html_url": "https://github.com/Folvant/folvant-app",
+    "pushed_at": "2026-12-02T15:40:49Z",
+    "repo_id": 1480938951,
+    "score": 10,
+    "tech_signals": [
+      "RWA/stock",
+      "Lending/Vault",
+      "Launchpad",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
