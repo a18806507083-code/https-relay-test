@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T03:16:18Z",
+    "description": "Private exit orders for Stock Tokens on Robinhood Chain, sealed for a NEAR TEE agent",
+    "detected_at": "2026-12-02T03:35:59Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet 46630"
+    ],
+    "full_name": "mistlinedev/mistline_rh",
+    "homepage": "https://mistline.tech",
+    "html_url": "https://github.com/mistlinedev/mistline_rh",
+    "pushed_at": "2026-12-02T03:24:27Z",
+    "repo_id": 1480167303,
+    "score": 14,
+    "tech_signals": [
+      "Uniswap",
+      "RWA/stock",
+      "Oracle",
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
