@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T01:37:21.955Z",
+    "detected_at": "2026-12-02T01:50:08Z",
+    "display": "59855 Zecmap : The Global Map Of Businesses Accepting Zcash",
+    "key": "forum:59855",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zecmap-the-global-map-of-businesses-accepting-zcash",
+      "title": "Zecmap : The Global Map Of Businesses Accepting Zcash",
+      "topic_id": 59855
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59855,
+    "url": "https://forum.zcashcommunity.com/t/zecmap-the-global-map-of-businesses-accepting-zcash/59855"
+  },
+  "schema": "zcash-fast-event/1"
+}
