@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-02T14:30:05Z",
+  "last_run_at": "2026-12-02T14:43:35Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-02T13:44:57Z",
+      "cutoff": "2026-12-02T14:00:05Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-02T13:44:57Z",
-      "matches": 0,
+      "cutoff": "2026-12-02T14:00:05Z",
+      "matches": 2,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-02T13:44:57Z",
-      "matches": 1,
+      "cutoff": "2026-12-02T14:00:05Z",
+      "matches": 2,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-02T13:44:57Z",
+      "cutoff": "2026-12-02T14:00:05Z",
       "matches": 0,
       "status": "PASS"
     }
@@ -4373,6 +4373,22 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4734",
       "first_seen_at": "2026-12-02T13:09:06Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:59868": {
+      "created_at": "2026-12-02T14:31:30.517Z",
+      "display": "59868 Shielded on-chain. Mixed off-chain. Private end to end. 🛡️",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4747",
+      "first_seen_at": "2026-12-02T14:43:35Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:59869": {
+      "created_at": "2026-12-02T14:33:32.953Z",
+      "display": "59869 Grant Application - Small-Pool Block Propagation & Notification Toolkit",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4746",
+      "first_seen_at": "2026-12-02T14:43:35Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -14207,6 +14223,14 @@
       "first_seen_at": "2026-12-02T14:30:05Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1480866327": {
+      "created_at": "2026-12-02T14:43:04Z",
+      "display": "zcashlabs/zcash-wallet-cli",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4745",
+      "first_seen_at": "2026-12-02T14:43:35Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -15675,9 +15699,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-02T14:30:05Z",
-    "forum": "2026-12-02T14:30:05Z",
-    "github": "2026-12-02T14:30:05Z",
-    "zcg": "2026-12-02T14:30:05Z"
+    "fixed_orgs": "2026-12-02T14:43:35Z",
+    "forum": "2026-12-02T14:43:35Z",
+    "github": "2026-12-02T14:43:35Z",
+    "zcg": "2026-12-02T14:43:35Z"
   }
 }
