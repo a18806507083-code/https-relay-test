@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T05:45:26Z",
+    "detected_at": "2026-12-02T05:52:01Z",
+    "display": "kaito41418-ux/zcash-pay-es",
+    "key": "repo:1480287188",
+    "metadata": {
+      "description": "Carrusel en español para ZecHub sobre el pago de códigos QR con ZEC. Cinco láminas en PNG y SVG editable.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "kaito41418-ux/zcash-pay-es",
+      "homepage": null,
+      "pushed_at": "2026-12-02T05:46:16Z",
+      "tech_signals": [
+        "application"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1480287188,
+    "url": "https://github.com/kaito41418-ux/zcash-pay-es"
+  },
+  "schema": "zcash-fast-event/1"
+}
