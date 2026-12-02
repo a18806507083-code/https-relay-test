@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T23:28:21Z",
+    "detected_at": "2026-12-02T23:36:17Z",
+    "display": "zcashbr/bounties",
+    "key": "repo:1481415635",
+    "metadata": {
+      "description": "Bounties da Zcash Brasil: regras, tarefas abertas e registro dos pagamentos. Roda no ZecHub Bounties.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "zcashbr/bounties",
+      "homepage": "https://bounties.zechub.wiki",
+      "pushed_at": "2026-12-02T23:28:29Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1481415635,
+    "url": "https://github.com/zcashbr/bounties"
+  },
+  "schema": "zcash-fast-event/1"
+}
