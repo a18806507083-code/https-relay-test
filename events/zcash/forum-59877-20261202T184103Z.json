@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T18:40:03.950Z",
+    "detected_at": "2026-12-02T18:41:03Z",
+    "display": "59877 What is a realistic timeline for Tachyon mainnet activation?",
+    "key": "forum:59877",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "what-is-a-realistic-timeline-for-tachyon-mainnet-activation",
+      "title": "What is a realistic timeline for Tachyon mainnet activation?",
+      "topic_id": 59877
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59877,
+    "url": "https://forum.zcashcommunity.com/t/what-is-a-realistic-timeline-for-tachyon-mainnet-activation/59877"
+  },
+  "schema": "zcash-fast-event/1"
+}
