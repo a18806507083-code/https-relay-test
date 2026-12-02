@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-02T01:29:47Z",
+  "last_run_at": "2026-12-02T01:50:08Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-02T00:40:20Z",
+      "cutoff": "2026-12-02T00:59:47Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-02T00:40:20Z",
-      "matches": 0,
+      "cutoff": "2026-12-02T00:59:47Z",
+      "matches": 1,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-02T00:40:20Z",
+      "cutoff": "2026-12-02T00:59:47Z",
       "matches": 0,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-02T00:40:20Z",
-      "matches": 0,
+      "cutoff": "2026-12-02T00:59:47Z",
+      "matches": 1,
       "status": "PASS"
     }
   },
@@ -4341,6 +4341,14 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4707",
       "first_seen_at": "2026-12-02T00:47:40Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:59855": {
+      "created_at": "2026-12-02T01:37:21.955Z",
+      "display": "59855 Zecmap : The Global Map Of Businesses Accepting Zcash",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4710",
+      "first_seen_at": "2026-12-02T01:50:08Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -15558,14 +15566,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4702",
       "first_seen_at": "2026-12-01T22:22:04Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:6734705464": {
+      "created_at": "2026-12-02T01:30:35Z",
+      "display": "#618 Zecmap The Global Map Of Businesses Accepting Zcash",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4711",
+      "first_seen_at": "2026-12-02T01:50:08Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-02T01:29:47Z",
-    "forum": "2026-12-02T01:29:47Z",
-    "github": "2026-12-02T01:29:47Z",
-    "zcg": "2026-12-02T01:29:47Z"
+    "fixed_orgs": "2026-12-02T01:50:08Z",
+    "forum": "2026-12-02T01:50:08Z",
+    "github": "2026-12-02T01:50:08Z",
+    "zcg": "2026-12-02T01:50:08Z"
   }
 }
