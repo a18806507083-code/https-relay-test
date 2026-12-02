@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T22:28:30Z",
+    "detected_at": "2026-12-02T22:40:11Z",
+    "display": "Arman-byte/zcrypt",
+    "key": "repo:1481369647",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "Arman-byte/zcrypt",
+      "homepage": null,
+      "pushed_at": "2026-12-02T22:29:01Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1481369647,
+    "url": "https://github.com/Arman-byte/zcrypt"
+  },
+  "schema": "zcash-fast-event/1"
+}
