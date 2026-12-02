@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-02T20:22:39Z",
+  "last_run_at": "2026-12-02T20:34:10Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-02T19:38:27Z",
+      "cutoff": "2026-12-02T19:52:39Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-02T19:38:27Z",
+      "cutoff": "2026-12-02T19:52:39Z",
       "matches": 0,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-02T19:38:27Z",
-      "matches": 0,
+      "cutoff": "2026-12-02T19:52:39Z",
+      "matches": 1,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-02T19:38:27Z",
+      "cutoff": "2026-12-02T19:52:39Z",
       "matches": 0,
       "status": "PASS"
     }
@@ -14263,6 +14263,14 @@
       "first_seen_at": "2026-12-02T14:43:35Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1481266445": {
+      "created_at": "2026-12-02T20:30:46Z",
+      "display": "ahmedkadd/zec-kit",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4763",
+      "first_seen_at": "2026-12-02T20:34:10Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -15731,9 +15739,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-02T20:22:39Z",
-    "forum": "2026-12-02T20:22:39Z",
-    "github": "2026-12-02T20:22:39Z",
-    "zcg": "2026-12-02T20:22:39Z"
+    "fixed_orgs": "2026-12-02T20:34:10Z",
+    "forum": "2026-12-02T20:34:10Z",
+    "github": "2026-12-02T20:34:10Z",
+    "zcg": "2026-12-02T20:34:10Z"
   }
 }
