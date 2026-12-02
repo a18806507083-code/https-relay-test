@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-02T16:18:36Z",
+  "last_run_at": "2026-12-02T16:33:37Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-02T15:29:54Z",
+      "cutoff": "2026-12-02T15:48:36Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-02T15:29:54Z",
-      "matches": 0,
+      "cutoff": "2026-12-02T15:48:36Z",
+      "matches": 1,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-02T15:29:54Z",
+      "cutoff": "2026-12-02T15:48:36Z",
       "matches": 0,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-02T15:29:54Z",
+      "cutoff": "2026-12-02T15:48:36Z",
       "matches": 0,
       "status": "PASS"
     }
@@ -4389,6 +4389,14 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4746",
       "first_seen_at": "2026-12-02T14:43:35Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:59871": {
+      "created_at": "2026-12-02T16:26:40.465Z",
+      "display": "59871 Shielded Labs: Transparency Statement",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4753",
+      "first_seen_at": "2026-12-02T16:33:37Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -15699,9 +15707,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-02T16:18:36Z",
-    "forum": "2026-12-02T16:18:36Z",
-    "github": "2026-12-02T16:18:36Z",
-    "zcg": "2026-12-02T16:18:36Z"
+    "fixed_orgs": "2026-12-02T16:33:37Z",
+    "forum": "2026-12-02T16:33:37Z",
+    "github": "2026-12-02T16:33:37Z",
+    "zcg": "2026-12-02T16:33:37Z"
   }
 }
