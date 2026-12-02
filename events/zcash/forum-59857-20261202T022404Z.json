@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T02:10:49.085Z",
+    "detected_at": "2026-12-02T02:24:04Z",
+    "display": "59857 Rezining in sapling",
+    "key": "forum:59857",
+    "metadata": {
+      "category_id": 27,
+      "posters": [
+        "Original Poster, Most Recent Poster",
+        "Recent Poster"
+      ],
+      "slug": "rezining-in-sapling",
+      "title": "Rezining in sapling",
+      "topic_id": 59857
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59857,
+    "url": "https://forum.zcashcommunity.com/t/rezining-in-sapling/59857"
+  },
+  "schema": "zcash-fast-event/1"
+}
