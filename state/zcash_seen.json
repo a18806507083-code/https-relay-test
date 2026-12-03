@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-03T12:38:59Z",
+  "last_run_at": "2026-12-03T12:54:36Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-03T11:45:48Z",
+      "cutoff": "2026-12-03T12:08:59Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-03T11:45:48Z",
-      "matches": 0,
+      "cutoff": "2026-12-03T12:08:59Z",
+      "matches": 1,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-03T11:45:48Z",
+      "cutoff": "2026-12-03T12:08:59Z",
       "matches": 0,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-03T11:45:48Z",
+      "cutoff": "2026-12-03T12:08:59Z",
       "matches": 0,
       "status": "PASS"
     }
@@ -4445,6 +4445,14 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4792",
       "first_seen_at": "2026-12-03T10:51:24Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:59890": {
+      "created_at": "2026-12-03T12:54:47.286Z",
+      "display": "59890 AI, Quantum Computing & The Future of Zcash",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4799",
+      "first_seen_at": "2026-12-03T12:54:36Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -15835,9 +15843,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-03T12:38:59Z",
-    "forum": "2026-12-03T12:38:59Z",
-    "github": "2026-12-03T12:38:59Z",
-    "zcg": "2026-12-03T12:38:59Z"
+    "fixed_orgs": "2026-12-03T12:54:36Z",
+    "forum": "2026-12-03T12:54:36Z",
+    "github": "2026-12-03T12:54:36Z",
+    "zcg": "2026-12-03T12:54:36Z"
   }
 }
