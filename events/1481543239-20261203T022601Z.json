@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T02:22:20Z",
+    "description": "Solidity contracts for $GOURDES: token (LayerZero OFT), proof-of-work miner, Uniswap v4 pool hook, staking. MIT.",
+    "detected_at": "2026-12-03T02:26:01Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "gourdesfinance/gourdes-contracts",
+    "homepage": "https://gourdes.finance",
+    "html_url": "https://github.com/gourdesfinance/gourdes-contracts",
+    "pushed_at": "2026-12-03T02:25:10Z",
+    "repo_id": 1481543239,
+    "score": 9,
+    "tech_signals": [
+      "Uniswap",
+      "Hook",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
