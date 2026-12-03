@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-03T06:04:47Z",
+  "last_run_at": "2026-12-03T06:33:24Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-03T05:25:36Z",
+      "cutoff": "2026-12-03T05:34:47Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-03T05:25:36Z",
-      "matches": 0,
+      "cutoff": "2026-12-03T05:34:47Z",
+      "matches": 1,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-03T05:25:36Z",
+      "cutoff": "2026-12-03T05:34:47Z",
       "matches": 1,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-03T05:25:36Z",
+      "cutoff": "2026-12-03T05:34:47Z",
       "matches": 0,
       "status": "PASS"
     }
@@ -4429,6 +4429,14 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4773",
       "first_seen_at": "2026-12-03T00:58:45Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:59884": {
+      "created_at": "2026-12-03T06:11:06.949Z",
+      "display": "59884 Privacy Goes Beyond Your Transactions — AMA with Nym",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4783",
+      "first_seen_at": "2026-12-03T06:33:24Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -15795,9 +15803,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-03T06:04:47Z",
-    "forum": "2026-12-03T06:04:47Z",
-    "github": "2026-12-03T06:04:47Z",
-    "zcg": "2026-12-03T06:04:47Z"
+    "fixed_orgs": "2026-12-03T06:33:24Z",
+    "forum": "2026-12-03T06:33:24Z",
+    "github": "2026-12-03T06:33:24Z",
+    "zcg": "2026-12-03T06:33:24Z"
   }
 }
