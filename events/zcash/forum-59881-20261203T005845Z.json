@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T00:43:31.290Z",
+    "detected_at": "2026-12-03T00:58:45Z",
+    "display": "59881 Zcrypt: private liquidity for shielded ZEC on Solana markets (testnet demo, looking for testers Dec 6–13)",
+    "key": "forum:59881",
+    "metadata": {
+      "category_id": 16,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zcrypt-private-liquidity-for-shielded-zec-on-solana-markets-testnet-demo-looking-for-testers-dec-6-13",
+      "title": "Zcrypt: private liquidity for shielded ZEC on Solana markets (testnet demo, looking for testers Dec 6–13)",
+      "topic_id": 59881
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59881,
+    "url": "https://forum.zcashcommunity.com/t/zcrypt-private-liquidity-for-shielded-zec-on-solana-markets-testnet-demo-looking-for-testers-dec-6-13/59881"
+  },
+  "schema": "zcash-fast-event/1"
+}
