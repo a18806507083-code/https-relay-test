@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T11:28:51Z",
+    "detected_at": "2026-12-03T11:33:45Z",
+    "display": "elvadda98/pronouns-exercise",
+    "key": "repo:1482045055",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "elvadda98/pronouns-exercise",
+      "homepage": null,
+      "pushed_at": "2026-12-03T11:29:05Z",
+      "tech_signals": [
+        "node/indexer"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1482045055,
+    "url": "https://github.com/elvadda98/pronouns-exercise"
+  },
+  "schema": "zcash-fast-event/1"
+}
