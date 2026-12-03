@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T10:44:45.409Z",
+    "detected_at": "2026-12-03T10:51:24Z",
+    "display": "59889 Donation matching as a promotion vehicle",
+    "key": "forum:59889",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "donation-matching-as-a-promotion-vehicle",
+      "title": "Donation matching as a promotion vehicle",
+      "topic_id": 59889
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59889,
+    "url": "https://forum.zcashcommunity.com/t/donation-matching-as-a-promotion-vehicle/59889"
+  },
+  "schema": "zcash-fast-event/1"
+}
