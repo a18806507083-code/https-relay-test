@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T13:35:22Z",
+    "description": "What does an AI job pay after data and compute? Compare two tasks, commit your pick on Robinhood Chain, record real costs, settle estimate vs actual.",
+    "detected_at": "2026-12-03T14:43:53Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH mainnet RPC",
+      "RH Blockscout"
+    ],
+    "full_name": "casiq-xyz/casiq",
+    "homepage": "https://casiq.xyz/",
+    "html_url": "https://github.com/casiq-xyz/casiq",
+    "pushed_at": "2026-12-03T14:41:48Z",
+    "repo_id": 1482184487,
+    "score": 17,
+    "tech_signals": [
+      "Oracle",
+      "Agent/MCP",
+      "Derivatives",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
