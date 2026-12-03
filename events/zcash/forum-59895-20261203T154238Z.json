@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T15:33:18.372Z",
+    "detected_at": "2026-12-03T15:42:38Z",
+    "display": "59895 ZIP: We Can Agree on Post-Quantum",
+    "key": "forum:59895",
+    "metadata": {
+      "category_id": 25,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zip-we-can-agree-on-post-quantum",
+      "title": "ZIP: We Can Agree on Post-Quantum",
+      "topic_id": 59895
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59895,
+    "url": "https://forum.zcashcommunity.com/t/zip-we-can-agree-on-post-quantum/59895"
+  },
+  "schema": "zcash-fast-event/1"
+}
