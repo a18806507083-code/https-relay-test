@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T14:42:45Z",
+    "description": null,
+    "detected_at": "2026-12-03T14:43:53Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "hashlock-vault/hashlock-vault",
+    "homepage": null,
+    "html_url": "https://github.com/hashlock-vault/hashlock-vault",
+    "pushed_at": "2026-12-03T14:43:05Z",
+    "repo_id": 1482268217,
+    "score": 7,
+    "tech_signals": [
+      "Lending/Vault"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
