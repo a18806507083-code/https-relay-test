@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T10:34:33Z",
+    "detected_at": "2026-12-03T10:42:54Z",
+    "display": "Ralizada/crypto-tracker",
+    "key": "repo:1481988026",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Ralizada/crypto-tracker",
+      "homepage": null,
+      "pushed_at": "2026-12-03T10:42:03Z",
+      "tech_signals": [
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1481988026,
+    "url": "https://github.com/Ralizada/crypto-tracker"
+  },
+  "schema": "zcash-fast-event/1"
+}
