@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T14:41:10Z",
+    "description": "Quantum-safe vault \u00b7 Lamport signatures on Robinhood Chain",
+    "detected_at": "2026-12-03T14:43:53Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "hashlock-vault/hashlock",
+    "homepage": null,
+    "html_url": "https://github.com/hashlock-vault/hashlock",
+    "pushed_at": "2026-12-03T14:42:27Z",
+    "repo_id": 1482266201,
+    "score": 7,
+    "tech_signals": [
+      "Lending/Vault"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
