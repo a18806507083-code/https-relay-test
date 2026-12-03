@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T15:55:36Z",
+    "description": null,
+    "detected_at": "2026-12-03T16:13:01Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet 46630"
+    ],
+    "full_name": "q-Dayy/quantumd",
+    "homepage": "https://quantumd-azure.vercel.app",
+    "html_url": "https://github.com/q-Dayy/quantumd",
+    "pushed_at": "2026-12-03T16:03:38Z",
+    "repo_id": 1482358234,
+    "score": 11,
+    "tech_signals": [
+      "Lending/Vault",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
