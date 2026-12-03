@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T03:41:59Z",
+    "detected_at": "2026-12-03T03:51:15Z",
+    "display": "defythegrid/crypto-addresses",
+    "key": "repo:1481605718",
+    "metadata": {
+      "description": "Verified Crypto Addresses",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "defythegrid/crypto-addresses",
+      "homepage": null,
+      "pushed_at": "2026-12-03T03:47:11Z",
+      "tech_signals": [
+        "wallet/payment",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1481605718,
+    "url": "https://github.com/defythegrid/crypto-addresses"
+  },
+  "schema": "zcash-fast-event/1"
+}
