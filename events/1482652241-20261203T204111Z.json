@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T20:32:07Z",
+    "description": "Vaults that open with a Winternitz hash signature instead of an elliptic-curve key. Elysium and Robinhood Chain.",
+    "detected_at": "2026-12-03T20:41:11Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "bigrceo/qhost",
+    "homepage": "https://qhost.world",
+    "html_url": "https://github.com/bigrceo/qhost",
+    "pushed_at": "2026-12-03T20:32:44Z",
+    "repo_id": 1482652241,
+    "score": 8,
+    "tech_signals": [
+      "Lending/Vault",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
