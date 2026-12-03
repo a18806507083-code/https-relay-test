@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T08:40:11Z",
+    "description": "TicketHook: a Uniswap v4 hook for ticket sales, plus the TIX burner and fan points. Unaudited demo.",
+    "detected_at": "2026-12-03T08:50:34Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH mainnet RPC"
+    ],
+    "full_name": "tixcup/tix",
+    "homepage": null,
+    "html_url": "https://github.com/tixcup/tix",
+    "pushed_at": "2026-12-03T08:49:59Z",
+    "repo_id": 1481865939,
+    "score": 14,
+    "tech_signals": [
+      "Uniswap",
+      "Hook",
+      "Oracle",
+      "Launchpad",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
