@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T16:57:35.682Z",
+    "detected_at": "2026-12-03T17:09:47Z",
+    "display": "59896 Zcash at confluence",
+    "key": "forum:59896",
+    "metadata": {
+      "category_id": 34,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zcash-at-confluence",
+      "title": "Zcash at confluence",
+      "topic_id": 59896
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59896,
+    "url": "https://forum.zcashcommunity.com/t/zcash-at-confluence/59896"
+  },
+  "schema": "zcash-fast-event/1"
+}
