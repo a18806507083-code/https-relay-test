@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T01:10:19Z",
+    "description": "The job counter for AI agents \u2014 finished work for cents in USDG, every delivery anchored on-chain. Robinhood Chain.",
+    "detected_at": "2026-12-03T01:26:23Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "donesystems/done",
+    "homepage": "https://done.systems",
+    "html_url": "https://github.com/donesystems/done",
+    "pushed_at": "2026-12-03T01:10:57Z",
+    "repo_id": 1481488026,
+    "score": 7,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
