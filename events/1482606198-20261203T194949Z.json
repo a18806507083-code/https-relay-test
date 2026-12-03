@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T19:43:41Z",
+    "description": "Settlement checks for Upoch's ActionGate: after a crash, read the chain and finish a paid job once, never twice.",
+    "detected_at": "2026-12-03T19:49:49Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH mainnet RPC",
+      "RH Blockscout"
+    ],
+    "full_name": "nebulamji/upoch-settle",
+    "homepage": null,
+    "html_url": "https://github.com/nebulamji/upoch-settle",
+    "pushed_at": "2026-12-03T19:43:47Z",
+    "repo_id": 1482606198,
+    "score": 13,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
