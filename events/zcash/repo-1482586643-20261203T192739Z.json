@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T19:24:14Z",
+    "detected_at": "2026-12-03T19:27:39Z",
+    "display": "AlbertBoyangLi/zcoin",
+    "key": "repo:1482586643",
+    "metadata": {
+      "description": "ZCOIN - Solana token paired with ZEC on Pump.fun. Fees in ZEC: 70% deepens the ZCOIN/ZEC pool, 30% is shielded on Zcash (Orchard).",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "AlbertBoyangLi/zcoin",
+      "homepage": "",
+      "pushed_at": "2026-12-03T19:27:30Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1482586643,
+    "url": "https://github.com/AlbertBoyangLi/zcoin"
+  },
+  "schema": "zcash-fast-event/1"
+}
