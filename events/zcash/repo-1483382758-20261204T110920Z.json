@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-04T10:57:04Z",
+    "detected_at": "2026-12-04T11:09:20Z",
+    "display": "ferrarafabrizio12-bit/boohorror",
+    "key": "repo:1483382758",
+    "metadata": {
+      "description": "Retro 90s-style 3D raycaster roguelike horror game for Windows & macOS: explore an infinite haunted house, chug alcohol to boost stats & trigger Drunk Overpower mode (with double vision), scavenge weapons, ammo, secret areas & rare relics for the highest score.",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "ferrarafabrizio12-bit/boohorror",
+      "homepage": null,
+      "pushed_at": "2026-12-04T10:58:29Z",
+      "tech_signals": [
+        "node/indexer",
+        "DeFi/asset",
+        "application"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1483382758,
+    "url": "https://github.com/ferrarafabrizio12-bit/boohorror"
+  },
+  "schema": "zcash-fast-event/1"
+}
