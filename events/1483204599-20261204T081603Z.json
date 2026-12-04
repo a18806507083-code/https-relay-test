@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-04T08:02:25Z",
+    "description": "Pay a Stoa agent service gaslessly with USDG (EIP-3009) on Robinhood Chain - Nomad bounty entry",
+    "detected_at": "2026-12-04T08:16:03Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH Blockscout"
+    ],
+    "full_name": "pekolitee/nomad-stoa-gasless",
+    "homepage": null,
+    "html_url": "https://github.com/pekolitee/nomad-stoa-gasless",
+    "pushed_at": "2026-12-04T08:02:33Z",
+    "repo_id": 1483204599,
+    "score": 10,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
