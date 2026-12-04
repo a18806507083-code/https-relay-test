@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-04T22:32:19Z",
+    "description": null,
+    "detected_at": "2026-12-04T23:11:28Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH mainnet RPC",
+      "RH Blockscout"
+    ],
+    "full_name": "0xGp/stoa-gasless-pay",
+    "homepage": null,
+    "html_url": "https://github.com/0xGp/stoa-gasless-pay",
+    "pushed_at": "2026-12-04T23:07:27Z",
+    "repo_id": 1484077063,
+    "score": 15,
+    "tech_signals": [
+      "Agent/MCP",
+      "Bridge"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
