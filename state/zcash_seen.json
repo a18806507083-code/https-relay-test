@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-04T17:37:55Z",
+  "last_run_at": "2026-12-04T17:43:53Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-04T17:01:11Z",
+      "cutoff": "2026-12-04T17:07:55Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-04T17:01:11Z",
-      "matches": 0,
-      "status": "PASS"
+      "cutoff": "2026-12-04T17:07:55Z",
+      "error": "HTTP Error 429: Too Many Requests",
+      "status": "FAIL"
     },
     "github": {
-      "cutoff": "2026-12-04T17:01:11Z",
+      "cutoff": "2026-12-04T17:07:55Z",
       "matches": 0,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-04T17:01:11Z",
+      "cutoff": "2026-12-04T17:07:55Z",
       "matches": 0,
       "status": "PASS"
     }
@@ -16067,9 +16067,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-04T17:37:55Z",
+    "fixed_orgs": "2026-12-04T17:43:53Z",
     "forum": "2026-12-04T17:37:55Z",
-    "github": "2026-12-04T17:37:55Z",
-    "zcg": "2026-12-04T17:37:55Z"
+    "github": "2026-12-04T17:43:53Z",
+    "zcg": "2026-12-04T17:43:53Z"
   }
 }
