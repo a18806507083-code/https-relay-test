@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-04T08:08:44Z",
+    "detected_at": "2026-12-04T08:16:15Z",
+    "display": "thesilver5urfer/MoneroSilverWallet",
+    "key": "repo:1483210615",
+    "metadata": {
+      "description": "The fastest Monero wallet in existence . ",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "thesilver5urfer/MoneroSilverWallet",
+      "homepage": null,
+      "pushed_at": "2026-12-04T08:09:58Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1483210615,
+    "url": "https://github.com/thesilver5urfer/MoneroSilverWallet"
+  },
+  "schema": "zcash-fast-event/1"
+}
