@@ -12018,10 +12018,7 @@
       "next_check_at": null
     }
   },
-  "last_collect_at": "2026-12-04T01:09:05.904194+00:00",
-  "last_errors": [
-    "zcg:5577254752: HTTP Error 404: Not Found: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/issues/issues#get-an-issue\",\"status\":\"404\"}",
-    "zcg:5494790128: HTTP Error 404: Not Found: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/issues/issues#get-an-issue\",\"status\":\"404\"}"
-  ],
+  "last_collect_at": "2026-12-04T01:37:40.985411+00:00",
+  "last_errors": [],
   "last_verify_errors": []
 }
