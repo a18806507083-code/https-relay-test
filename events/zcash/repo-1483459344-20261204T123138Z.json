@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-04T12:13:39Z",
+    "detected_at": "2026-12-04T12:31:38Z",
+    "display": "CyberKendra/quantum-safe-list",
+    "key": "repo:1483459344",
+    "metadata": {
+      "description": "Is it quantum-safe? The A–Z post-quantum status list of apps, services and vendors, by Cyber Kendra.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "CyberKendra/quantum-safe-list",
+      "homepage": "https://www.cyberkendra.com/quantum-safe",
+      "pushed_at": "2026-12-04T12:26:13Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1483459344,
+    "url": "https://github.com/CyberKendra/quantum-safe-list"
+  },
+  "schema": "zcash-fast-event/1"
+}
