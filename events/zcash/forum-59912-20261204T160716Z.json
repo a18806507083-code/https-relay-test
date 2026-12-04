@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-04T16:06:13.089Z",
+    "detected_at": "2026-12-04T16:07:16Z",
+    "display": "59912 ZIP proposal: Amber, quantum recoverability for transparent funds (draft text for ZIP 2007)",
+    "key": "forum:59912",
+    "metadata": {
+      "category_id": 23,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zip-proposal-amber-quantum-recoverability-for-transparent-funds-draft-text-for-zip-2007",
+      "title": "ZIP proposal: Amber, quantum recoverability for transparent funds (draft text for ZIP 2007)",
+      "topic_id": 59912
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59912,
+    "url": "https://forum.zcashcommunity.com/t/zip-proposal-amber-quantum-recoverability-for-transparent-funds-draft-text-for-zip-2007/59912"
+  },
+  "schema": "zcash-fast-event/1"
+}
