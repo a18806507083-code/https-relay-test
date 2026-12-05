@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-05T04:01:57Z",
+    "detected_at": "2026-12-05T04:04:03Z",
+    "display": "arayautis/news-image-20261205",
+    "key": "repo:1484278924",
+    "metadata": {
+      "description": "One image summing up the world's news of Saturday 5 December 2026, drawn as a newspaper front page. make.fun bounty entry.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "arayautis/news-image-20261205",
+      "homepage": "https://make.fun/bounty/news-image-20261205",
+      "pushed_at": "2026-12-05T04:02:12Z",
+      "tech_signals": [
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1484278924,
+    "url": "https://github.com/arayautis/news-image-20261205"
+  },
+  "schema": "zcash-fast-event/1"
+}
