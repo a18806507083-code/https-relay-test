@@ -1,0 +1,19 @@
+{
+  "candidate": {
+    "created_at": "2026-12-05T16:08:23Z",
+    "detected_at": "2026-12-05T22:00:52Z",
+    "display": "ShieldedLabs/blincs-paper",
+    "key": "repo:1484859103",
+    "metadata": {
+      "description": "BLINCS: Stateless Hash-Based Signatures with One-Pass Verification and Explicit Adaptive Security",
+      "fixed_owner": "ShieldedLabs",
+      "full_name": "ShieldedLabs/blincs-paper",
+      "homepage": null,
+      "pushed_at": "2026-12-05T17:03:46Z"
+    },
+    "source": "FIXED_ORG_NEW_REPO",
+    "stable_id": 1484859103,
+    "url": "https://github.com/ShieldedLabs/blincs-paper"
+  },
+  "schema": "zcash-fast-event/1"
+}
