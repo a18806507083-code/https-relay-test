@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-05T12:53:48Z",
+    "description": "Local x402 wallet for AI agents on Robinhood Chain, with spend caps the agent cannot raise. CLI + MCP.",
+    "detected_at": "2026-12-05T14:45:57Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH mainnet RPC"
+    ],
+    "full_name": "tolla-network/pass",
+    "homepage": null,
+    "html_url": "https://github.com/tolla-network/pass",
+    "pushed_at": "2026-12-05T12:55:23Z",
+    "repo_id": 1484677640,
+    "score": 8,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
