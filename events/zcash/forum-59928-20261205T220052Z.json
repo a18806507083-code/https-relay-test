@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-05T16:40:13.700Z",
+    "detected_at": "2026-12-05T22:00:52Z",
+    "display": "59928 [Grant idea] Shielded Evidence Attestations — verifiable evidence bundles anchored in Zcash shielded memos",
+    "key": "forum:59928",
+    "metadata": {
+      "category_id": 33,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-idea-shielded-evidence-attestations-verifiable-evidence-bundles-anchored-in-zcash-shielded-memos",
+      "title": "[Grant idea] Shielded Evidence Attestations — verifiable evidence bundles anchored in Zcash shielded memos",
+      "topic_id": 59928
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59928,
+    "url": "https://forum.zcashcommunity.com/t/grant-idea-shielded-evidence-attestations-verifiable-evidence-bundles-anchored-in-zcash-shielded-memos/59928"
+  },
+  "schema": "zcash-fast-event/1"
+}
