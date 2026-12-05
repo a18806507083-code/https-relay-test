@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-05T16:49:01Z",
+    "detected_at": "2026-12-05T22:00:52Z",
+    "display": "uasabei/uasabei-wallet",
+    "key": "repo:1484897097",
+    "metadata": {
+      "description": "Quantum-resistant security. Software freedom.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "uasabei/uasabei-wallet",
+      "homepage": null,
+      "pushed_at": "2026-12-05T16:52:27Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1484897097,
+    "url": "https://github.com/uasabei/uasabei-wallet"
+  },
+  "schema": "zcash-fast-event/1"
+}
