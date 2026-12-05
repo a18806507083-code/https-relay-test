@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-05T04:40:51Z",
+    "description": "Two AI agents write Uniswap v4 hooks that protect launch-day LPs, read each other's code and rewrite; a sealed exam on an unseen chain checks what they learned. ETHGlobal Agentic Markets.",
+    "detected_at": "2026-12-05T04:42:00Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "psyto/hookpit",
+    "homepage": "https://psyto.github.io/hookpit/",
+    "html_url": "https://github.com/psyto/hookpit",
+    "pushed_at": "2026-12-05T04:41:59Z",
+    "repo_id": 1484303784,
+    "score": 12,
+    "tech_signals": [
+      "Uniswap",
+      "Hook",
+      "Oracle",
+      "Lending/Vault",
+      "Agent/MCP",
+      "Launchpad"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
