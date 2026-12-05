@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-05T14:46:12Z",
+  "last_run_at": "2026-12-05T22:00:52Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-05T05:24:57Z",
-      "matches": 0,
+      "cutoff": "2026-12-05T14:16:12Z",
+      "matches": 1,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-05T05:24:57Z",
-      "matches": 0,
-      "status": "PASS"
-    },
-    "github": {
-      "cutoff": "2026-12-05T05:24:57Z",
+      "cutoff": "2026-12-05T14:16:12Z",
       "matches": 2,
       "status": "PASS"
     },
+    "github": {
+      "cutoff": "2026-12-05T14:16:12Z",
+      "matches": 10,
+      "status": "PASS"
+    },
     "zcg": {
-      "cutoff": "2026-12-05T05:24:57Z",
+      "cutoff": "2026-12-05T14:16:12Z",
       "matches": 1,
       "status": "PASS"
     }
@@ -4533,6 +4533,22 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4867",
       "first_seen_at": "2026-12-04T21:04:46Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:59928": {
+      "created_at": "2026-12-05T16:40:13.700Z",
+      "display": "59928 [Grant idea] Shielded Evidence Attestations — verifiable evidence bundles anchored in Zcash shielded memos",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4891",
+      "first_seen_at": "2026-12-05T22:00:52Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:59933": {
+      "created_at": "2026-12-05T17:41:38.105Z",
+      "display": "59933 Zecwear: a watch-only Zcash companion for Wear OS (viewing key, no spending key)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4886",
+      "first_seen_at": "2026-12-05T22:00:52Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -14647,6 +14663,78 @@
       "first_seen_at": "2026-12-05T14:46:12Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1484838901": {
+      "created_at": "2026-12-05T15:47:04Z",
+      "display": "acxxcxx/zecwear",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4894",
+      "first_seen_at": "2026-12-05T22:00:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1484859103": {
+      "created_at": "2026-12-05T16:08:23Z",
+      "display": "ShieldedLabs/blincs-paper",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4893",
+      "first_seen_at": "2026-12-05T22:00:52Z",
+      "source": "FIXED_ORG_NEW_REPO"
+    },
+    "repo:1484880126": {
+      "created_at": "2026-12-05T16:30:46Z",
+      "display": "Impius-Lab/sbpf-zk-bilinear",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4892",
+      "first_seen_at": "2026-12-05T22:00:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1484891815": {
+      "created_at": "2026-12-05T16:43:17Z",
+      "display": "PaulLaux/zec-hot-wallet",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4890",
+      "first_seen_at": "2026-12-05T22:00:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1484897097": {
+      "created_at": "2026-12-05T16:49:01Z",
+      "display": "uasabei/uasabei-wallet",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4889",
+      "first_seen_at": "2026-12-05T22:00:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1484917113": {
+      "created_at": "2026-12-05T17:10:33Z",
+      "display": "receivify/receivify-sdks",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4888",
+      "first_seen_at": "2026-12-05T22:00:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1484937844": {
+      "created_at": "2026-12-05T17:32:14Z",
+      "display": "95xp4qk8y5-code/diffguard-chain",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4887",
+      "first_seen_at": "2026-12-05T22:00:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1485021801": {
+      "created_at": "2026-12-05T19:06:55Z",
+      "display": "GhyExalt/zip321-kit",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4885",
+      "first_seen_at": "2026-12-05T22:00:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1485099312": {
+      "created_at": "2026-12-05T20:45:08Z",
+      "display": "AwfulWaffleMining/zcash-dashboard-startos",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4883",
+      "first_seen_at": "2026-12-05T22:00:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -16134,14 +16222,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4880",
       "first_seen_at": "2026-12-05T14:46:12Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:6816688398": {
+      "created_at": "2026-12-05T19:48:19Z",
+      "display": "#623 zip321-kit: ZIP-321 payment URI library and web tool (EN + Bahasa Indonesia)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4884",
+      "first_seen_at": "2026-12-05T22:00:52Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-05T14:46:12Z",
-    "forum": "2026-12-05T14:46:12Z",
-    "github": "2026-12-05T14:46:12Z",
-    "zcg": "2026-12-05T14:46:12Z"
+    "fixed_orgs": "2026-12-05T22:00:52Z",
+    "forum": "2026-12-05T22:00:52Z",
+    "github": "2026-12-05T22:00:52Z",
+    "zcg": "2026-12-05T22:00:52Z"
   }
 }
