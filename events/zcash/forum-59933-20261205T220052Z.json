@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-05T17:41:38.105Z",
+    "detected_at": "2026-12-05T22:00:52Z",
+    "display": "59933 Zecwear: a watch-only Zcash companion for Wear OS (viewing key, no spending key)",
+    "key": "forum:59933",
+    "metadata": {
+      "category_id": 16,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zecwear-a-watch-only-zcash-companion-for-wear-os-viewing-key-no-spending-key",
+      "title": "Zecwear: a watch-only Zcash companion for Wear OS (viewing key, no spending key)",
+      "topic_id": 59933
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59933,
+    "url": "https://forum.zcashcommunity.com/t/zecwear-a-watch-only-zcash-companion-for-wear-os-viewing-key-no-spending-key/59933"
+  },
+  "schema": "zcash-fast-event/1"
+}
