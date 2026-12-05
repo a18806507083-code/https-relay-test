@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-05T20:45:08Z",
+    "detected_at": "2026-12-05T22:00:52Z",
+    "display": "AwfulWaffleMining/zcash-dashboard-startos",
+    "key": "repo:1485099312",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "node/indexer"
+      ],
+      "full_name": "AwfulWaffleMining/zcash-dashboard-startos",
+      "homepage": null,
+      "pushed_at": "2026-12-05T20:45:45Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1485099312,
+    "url": "https://github.com/AwfulWaffleMining/zcash-dashboard-startos"
+  },
+  "schema": "zcash-fast-event/1"
+}
