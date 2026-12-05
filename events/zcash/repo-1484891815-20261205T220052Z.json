@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-05T16:43:17Z",
+    "detected_at": "2026-12-05T22:00:52Z",
+    "display": "PaulLaux/zec-hot-wallet",
+    "key": "repo:1484891815",
+    "metadata": {
+      "description": "Zcash html / embeddable wallet",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "PaulLaux/zec-hot-wallet",
+      "homepage": "http://zec.hot-wallet.org/",
+      "pushed_at": "2026-12-05T17:25:01Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1484891815,
+    "url": "https://github.com/PaulLaux/zec-hot-wallet"
+  },
+  "schema": "zcash-fast-event/1"
+}
