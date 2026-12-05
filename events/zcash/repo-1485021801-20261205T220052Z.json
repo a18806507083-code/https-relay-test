@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-05T19:06:55Z",
+    "detected_at": "2026-12-05T22:00:52Z",
+    "display": "GhyExalt/zip321-kit",
+    "key": "repo:1485021801",
+    "metadata": {
+      "description": "TypeScript library and static web tool for building, parsing and validating Zcash ZIP-321 payment URIs",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "GhyExalt/zip321-kit",
+      "homepage": null,
+      "pushed_at": "2026-12-05T19:41:39Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1485021801,
+    "url": "https://github.com/GhyExalt/zip321-kit"
+  },
+  "schema": "zcash-fast-event/1"
+}
