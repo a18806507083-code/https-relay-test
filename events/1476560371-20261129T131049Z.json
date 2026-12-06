@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T11:44:42Z",
+    "description": "Non-custodial auto-exit for Robinhood Chain memecoins: Reactive Network watches insiders and sells you out seconds after their first dump.",
+    "detected_at": "2026-11-29T13:10:49Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "zaxcoraider/rugtell",
+    "homepage": "",
+    "html_url": "https://github.com/zaxcoraider/rugtell",
+    "pushed_at": "2026-11-29T12:32:38Z",
+    "repo_id": 1476560371,
+    "score": 7,
+    "tech_signals": [
+      "Uniswap",
+      "Launchpad",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
