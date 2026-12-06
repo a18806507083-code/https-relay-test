@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T19:39:43Z",
+    "description": "ABIs, addresses and TypeScript exports for Calyx Shield",
+    "detected_at": "2026-11-29T19:41:54Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH mainnet RPC",
+      "RH Blockscout"
+    ],
+    "full_name": "calyxmarkets/interfaces",
+    "homepage": "https://calyx.markets",
+    "html_url": "https://github.com/calyxmarkets/interfaces",
+    "pushed_at": "2026-11-29T19:39:50Z",
+    "repo_id": 1476994407,
+    "score": 15,
+    "tech_signals": [
+      "Uniswap",
+      "Oracle",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
