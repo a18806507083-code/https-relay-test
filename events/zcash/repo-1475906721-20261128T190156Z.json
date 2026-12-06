@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-11-28T18:58:08Z",
+    "detected_at": "2026-11-28T19:01:56Z",
+    "display": "max2006-zcash/aws-local-workflow-n8n",
+    "key": "repo:1475906721",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "max2006-zcash/aws-local-workflow-n8n",
+      "homepage": null,
+      "pushed_at": "2026-11-28T19:01:47Z",
+      "tech_signals": [
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1475906721,
+    "url": "https://github.com/max2006-zcash/aws-local-workflow-n8n"
+  },
+  "schema": "zcash-fast-event/1"
+}
