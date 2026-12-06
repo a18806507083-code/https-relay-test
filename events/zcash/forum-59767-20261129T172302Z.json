@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T17:21:04.376Z",
+    "detected_at": "2026-11-29T17:23:02Z",
+    "display": "59767 Introducing ZecGlobe Explore the Zcash Network",
+    "key": "forum:59767",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "introducing-zecglobe-explore-the-zcash-network",
+      "title": "Introducing ZecGlobe Explore the Zcash Network",
+      "topic_id": 59767
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59767,
+    "url": "https://forum.zcashcommunity.com/t/introducing-zecglobe-explore-the-zcash-network/59767"
+  },
+  "schema": "zcash-fast-event/1"
+}
