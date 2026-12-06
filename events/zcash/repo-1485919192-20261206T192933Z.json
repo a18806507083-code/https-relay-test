@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T15:30:42Z",
+    "detected_at": "2026-12-06T19:29:33Z",
+    "display": "0xplemonade/poseidon-orchard-claw-barriers",
+    "key": "repo:1485919192",
+    "metadata": {
+      "description": "Lean 4.35 formal claw impossibility proofs (40 theorems, 0 sorry, 0 axioms) and empirical sound/light/energy/encoding X-ray on Zcash Orchard Poseidon (P128Pow5T3 over 255-bit Pallas). Shared as-is — verify yourself!",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "0xplemonade/poseidon-orchard-claw-barriers",
+      "homepage": null,
+      "pushed_at": "2026-12-06T15:30:53Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1485919192,
+    "url": "https://github.com/0xplemonade/poseidon-orchard-claw-barriers"
+  },
+  "schema": "zcash-fast-event/1"
+}
