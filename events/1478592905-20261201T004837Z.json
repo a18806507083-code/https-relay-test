@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T00:03:26Z",
+    "description": "A crypto minting bot with gui that I had been working on. Hadn't got much use out of it, but it worked well for me when I did. Had some other features as well not included in the repo. ",
+    "detected_at": "2026-12-01T00:48:37Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "cheeseburgah/OPBot",
+    "homepage": null,
+    "html_url": "https://github.com/cheeseburgah/OPBot",
+    "pushed_at": "2026-12-01T00:37:57Z",
+    "repo_id": 1478592905,
+    "score": 6,
+    "tech_signals": [
+      "Derivatives",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
