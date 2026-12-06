@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T12:27:25Z",
+    "detected_at": "2026-12-02T12:42:37Z",
+    "display": "shoel1215/material-agent-ghost-corpus",
+    "key": "repo:1480702193",
+    "metadata": {
+      "description": "Ghost corpus: anonymity/privacy documents for ghost-engineer RAG build - Satoshi archive, cypherpunk canon, Tor, PGP, ZK privacy, Monero/Zcash, de-anonymization research",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "shoel1215/material-agent-ghost-corpus",
+      "homepage": null,
+      "pushed_at": "2026-12-02T12:27:33Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "protocol/ZK"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1480702193,
+    "url": "https://github.com/shoel1215/material-agent-ghost-corpus"
+  },
+  "schema": "zcash-fast-event/1"
+}
