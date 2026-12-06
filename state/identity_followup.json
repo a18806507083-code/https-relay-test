@@ -11500,9 +11500,9 @@
       "repo_id": 1368760725,
       "file_cursor": 0,
       "failed_fingerprints": {
-        "fa3a24fbbb5fdc1b69c1da87413dd55ac50397021a2f0c6527613c7eca477229": 1
+        "fa3a24fbbb5fdc1b69c1da87413dd55ac50397021a2f0c6527613c7eca477229": 2
       },
-      "last_verify_error": "Error: Access denied by policy settings (Request ID: 1C32:19053C:A042E80:AC982A2:6B14A699)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+      "last_verify_error": "Error: Access denied by policy settings (Request ID: 08DF:237E56:4EE6C83:576797E:6B150F4B)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
     },
     "repo:stockflow5/app": {
       "source": "repo",
@@ -11793,9 +11793,9 @@
       "repo_id": 1368846476,
       "file_cursor": 27,
       "failed_fingerprints": {
-        "afe32ffeccc12f93641859a07341885df864f7843c98d0e82715a0bcaf0d4a55": 1
+        "afe32ffeccc12f93641859a07341885df864f7843c98d0e82715a0bcaf0d4a55": 2
       },
-      "last_verify_error": "Error: Access denied by policy settings (Request ID: 1C32:1FE102:27E018F:2F04EEB:6B14A69C)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+      "last_verify_error": "Error: Access denied by policy settings (Request ID: E5C7:2B635F:52433E3:5ABD625:6B150F4D)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
     },
     "repo:lumynthic/fox-styler-contracts": {
       "source": "repo",
@@ -11832,9 +11832,9 @@
       "repo_id": 1368951901,
       "file_cursor": 0,
       "failed_fingerprints": {
-        "95932989f964b6d4564f6baf9b7855f936ad9a7aca87ac57b72b6ea617affcef": 1
+        "95932989f964b6d4564f6baf9b7855f936ad9a7aca87ac57b72b6ea617affcef": 2
       },
-      "last_verify_error": "Error: Access denied by policy settings (Request ID: 1C39:F54C3:26A6F99:2DCED24:6B14A69E)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+      "last_verify_error": "Error: Access denied by policy settings (Request ID: 4797:21D526:507C260:58FB2CC:6B150F50)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
     },
     "repo:serie77/sapphire": {
       "source": "repo",
@@ -11867,9 +11867,9 @@
       "repo_id": 1368948291,
       "file_cursor": 0,
       "failed_fingerprints": {
-        "cb49959454bfca272fcda1c799bb381ab3f715a59dd88ea71a2570091a592067": 1
+        "cb49959454bfca272fcda1c799bb381ab3f715a59dd88ea71a2570091a592067": 2
       },
-      "last_verify_error": "Error: Access denied by policy settings (Request ID: 1C38:3700CD:5194DA9:5EA495B:6B14A6A1)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+      "last_verify_error": "Error: Access denied by policy settings (Request ID: D497:3FDBDE:4E813DB:57036CD:6B150F52)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
     },
     "repo:townie/awesome-fruit-fly": {
       "source": "repo",
@@ -11952,9 +11952,9 @@
       "repo_id": 1368937026,
       "file_cursor": 2,
       "failed_fingerprints": {
-        "c9aca7ddf79b85ae598c561fa4b36d527585c5c2f84fc007f0e6fe076b65c2f7": 1
+        "c9aca7ddf79b85ae598c561fa4b36d527585c5c2f84fc007f0e6fe076b65c2f7": 2
       },
-      "last_verify_error": "Error: Access denied by policy settings (Request ID: 1C32:1FE102:27E1488:2F06582:6B14A6A3)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+      "last_verify_error": "Error: Access denied by policy settings (Request ID: 6568:16F92E:518F854:5A0CCC4:6B150F54)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
     },
     "repo:okhaimie-dev/emissary": {
       "source": "repo",
@@ -11976,9 +11976,9 @@
       "repo_id": 1369087611,
       "file_cursor": 0,
       "failed_fingerprints": {
-        "7bb3ec5d1e67cff6ba5a390979ab991328c248d8ee185cfb321876fb83a0cd26": 1
+        "7bb3ec5d1e67cff6ba5a390979ab991328c248d8ee185cfb321876fb83a0cd26": 2
       },
-      "last_verify_error": "Error: Access denied by policy settings (Request ID: 1C39:F54C3:26A8235:2DD0370:6B14A6A5)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+      "last_verify_error": "Error: Access denied by policy settings (Request ID: 12B4:3A83CD:5293E79:5B0DF60:6B150F57)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
     },
     "repo:mamadmisaghi/zecrelay": {
       "source": "repo",
@@ -12000,9 +12000,9 @@
       "repo_id": 1391487586,
       "file_cursor": 0,
       "failed_fingerprints": {
-        "ede61084ae597febf833dc2a8e3425c99d865d879cc5f5a9fde1f2e190b1f0eb": 1
+        "ede61084ae597febf833dc2a8e3425c99d865d879cc5f5a9fde1f2e190b1f0eb": 2
       },
-      "last_verify_error": "Error: Access denied by policy settings (Request ID: 1C36:F262E:53B4854:60C2111:6B14A6A8)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+      "last_verify_error": "Error: Access denied by policy settings (Request ID: 16D8:D0556:4F0459D:5784914:6B150F59)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
     },
     "repo:0scan/zakura-grpc": {
       "source": "repo",
@@ -12039,9 +12039,9 @@
       "repo_id": 1391914433,
       "file_cursor": 0,
       "failed_fingerprints": {
-        "38d0e393320572c71b90948f6e855f0143c9508a92177e2ccdeed1fe46ea0c10": 1
+        "38d0e393320572c71b90948f6e855f0143c9508a92177e2ccdeed1fe46ea0c10": 2
       },
-      "last_verify_error": "Error: Access denied by policy settings (Request ID: 1C31:257991:F02E5E:11B02C8:6B14A6AA)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+      "last_verify_error": "Error: Access denied by policy settings (Request ID: E11C:E973E:5206B6D:5A81C12:6B150F5B)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
     },
     "repo:valargroup/valar-testnet-faucet": {
       "source": "repo",
@@ -12061,13 +12061,13 @@
     "zcg:5494790128: HTTP Error 404: Not Found: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/issues/issues#get-an-issue\",\"status\":\"404\"}"
   ],
   "last_verify_errors": [
-    "repo:margincalledg/racks-contracts: Error: Access denied by policy settings (Request ID: 1C32:19053C:A042E80:AC982A2:6B14A699)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n",
-    "repo:gossip-dev/gossip: Error: Access denied by policy settings (Request ID: 1C32:1FE102:27E018F:2F04EEB:6B14A69C)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n",
-    "repo:lumynthic/fox-styler-contracts: Error: Access denied by policy settings (Request ID: 1C39:F54C3:26A6F99:2DCED24:6B14A69E)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n",
-    "repo:penguinswaprobinhood/penguin-swap: Error: Access denied by policy settings (Request ID: 1C38:3700CD:5194DA9:5EA495B:6B14A6A1)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n",
-    "repo:rhansdar-coder/ruido: Error: Access denied by policy settings (Request ID: 1C32:1FE102:27E1488:2F06582:6B14A6A3)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n",
-    "repo:okhaimie-dev/emissary: Error: Access denied by policy settings (Request ID: 1C39:F54C3:26A8235:2DD0370:6B14A6A5)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n",
-    "repo:mamadmisaghi/zecrelay: Error: Access denied by policy settings (Request ID: 1C36:F262E:53B4854:60C2111:6B14A6A8)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n",
-    "repo:0scan/zakura-grpc: Error: Access denied by policy settings (Request ID: 1C31:257991:F02E5E:11B02C8:6B14A6AA)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+    "repo:margincalledg/racks-contracts: Error: Access denied by policy settings (Request ID: 08DF:237E56:4EE6C83:576797E:6B150F4B)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n",
+    "repo:gossip-dev/gossip: Error: Access denied by policy settings (Request ID: E5C7:2B635F:52433E3:5ABD625:6B150F4D)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n",
+    "repo:lumynthic/fox-styler-contracts: Error: Access denied by policy settings (Request ID: 4797:21D526:507C260:58FB2CC:6B150F50)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n",
+    "repo:penguinswaprobinhood/penguin-swap: Error: Access denied by policy settings (Request ID: D497:3FDBDE:4E813DB:57036CD:6B150F52)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n",
+    "repo:rhansdar-coder/ruido: Error: Access denied by policy settings (Request ID: 6568:16F92E:518F854:5A0CCC4:6B150F54)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n",
+    "repo:okhaimie-dev/emissary: Error: Access denied by policy settings (Request ID: 12B4:3A83CD:5293E79:5B0DF60:6B150F57)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n",
+    "repo:mamadmisaghi/zecrelay: Error: Access denied by policy settings (Request ID: 16D8:D0556:4F0459D:5784914:6B150F59)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n",
+    "repo:0scan/zakura-grpc: Error: Access denied by policy settings (Request ID: E11C:E973E:5206B6D:5A81C12:6B150F5B)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
   ]
 }
