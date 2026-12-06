@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T18:08:13Z",
+    "description": "Checks Aphrodel's live deployment and API against each other from your own machine",
+    "detected_at": "2026-11-29T18:11:48Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663"
+    ],
+    "full_name": "aphrodelme/verify",
+    "homepage": "https://aphrodel.me",
+    "html_url": "https://github.com/aphrodelme/verify",
+    "pushed_at": "2026-11-29T18:08:21Z",
+    "repo_id": 1476917408,
+    "score": 10,
+    "tech_signals": [
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
