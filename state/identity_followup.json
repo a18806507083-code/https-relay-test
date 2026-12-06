@@ -1783,8 +1783,8 @@
           "url": "https://github.com/runesleo/meme-cohort-observatory/blob/ad5444fd86010fd7a4ded2f4fae663aee719703e/docs/ROBICOP_SHADOW.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:32.098571+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:39.947064+00:00",
       "repo_id": 1356051016,
       "file_cursor": 0,
       "failed_fingerprints": {
@@ -1834,10 +1834,10 @@
           "url": "https://github.com/realdeanai/golden--trader/blob/cb1b89504a2bc6294da2ddcc600751de811635ef/development/wallet-monitor/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:58.292464+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:09.130489+00:00",
       "repo_id": 1356082615,
-      "file_cursor": 0,
+      "file_cursor": 2,
       "verified_fingerprint": "5e05e3c551c4fcca49198c17c9185bd87e66d3774a4e908305dd8673fa62fdfe"
     },
     "repo:voxelithicag/mcp": {
@@ -1871,8 +1871,8 @@
           "url": "https://github.com/ReddAgentRH/redd/blob/938adaa0b90e22e8eaf1d4fab79ad32ab656f8cb/contract/script/Deploy.s.sol"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:59.563771+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:10.463884+00:00",
       "repo_id": 1356143612,
       "file_cursor": 0,
       "failed_fingerprints": {
@@ -1937,8 +1937,8 @@
           "url": "https://github.com/Rizkijack/gashood/blob/853edd0a271357936dfddcd2a858dfa5969c9dd7/docs/WORKFLOW.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:33.221366+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:41.382590+00:00",
       "repo_id": 1356167900,
       "file_cursor": 0,
       "failed_fingerprints": {
@@ -2016,8 +2016,8 @@
           "url": "https://github.com/travisiol/hedge/blob/3bd37a63234bcca0bb5bc56d50990857998fb187/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:34.242350+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:42.308858+00:00",
       "repo_id": 1356225163,
       "file_cursor": 0,
       "failed_fingerprints": {
@@ -2144,8 +2144,8 @@
           "url": "https://github.com/snobistisch/stock-lp-radar/blob/590dc2bc4b8e98f3303c3ebece3fdea54a235f80/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:35.340477+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:43.250306+00:00",
       "repo_id": 1356269686,
       "file_cursor": 0,
       "failed_fingerprints": {
@@ -2272,10 +2272,10 @@
           "url": "https://github.com/nirholas/loxley/blob/afd42677c3333bdbb7689852872e838d732e4e89/packages/sdk/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:00.500004+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:11.386960+00:00",
       "repo_id": 1356333517,
-      "file_cursor": 9,
+      "file_cursor": 8,
       "failed_fingerprints": {
         "4cd72aa43fb1e32ca7340d6179028e9795aab4ce5cc71f4f5409a55a839983c2": 1
       },
@@ -2316,8 +2316,8 @@
           "url": "https://github.com/vern-sh/vernagent/blob/95d5ffff949efa04c76065d5d8241ccf3fdb4a86/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:01.577128+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:12.581672+00:00",
       "repo_id": 1356364734,
       "file_cursor": 0,
       "claims": [],
@@ -2381,10 +2381,10 @@
           "url": "https://github.com/Ali213112/Agentic-on-bot-chain-/blob/dc6f15d0a837849cd10e16db657132fdf912e57c/src/lib/deployed.ts"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:02.634193+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:13.533823+00:00",
       "repo_id": 1356397498,
-      "file_cursor": 0,
+      "file_cursor": 2,
       "claims": [],
       "claims_fingerprint": "77aab32a4e704f03152e24f54491a5f1b87bbf1c936d0de86afba4541f37cd83",
       "verified_fingerprint": "77aab32a4e704f03152e24f54491a5f1b87bbf1c936d0de86afba4541f37cd83"
@@ -2409,8 +2409,8 @@
           "url": "https://github.com/QorbQuant/fomo-robinhood-copy/blob/c4ef852b5483af691df5411fc01c03a1899272b6/paper-instance/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:03.635185+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:14.615501+00:00",
       "repo_id": 1356394695,
       "file_cursor": 0,
       "claims": [],
@@ -2532,10 +2532,10 @@
           "url": "https://github.com/heirlabs/famcash-contracts/blob/052b8c4ce6aa6f455d8ad155f4ae4fa1734c4427/scripts/deploy-mock-tokens.js"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:05.618057+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:15.655672+00:00",
       "repo_id": 1356497199,
-      "file_cursor": 2,
+      "file_cursor": 0,
       "claims": [
         {
           "kind": "website",
@@ -2692,8 +2692,8 @@
           "url": "https://github.com/ClankRace/clankrace-v4/blob/4615160fcf6ad4afa7109f1d7d216a54a05f1b14/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:06.879557+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:16.711555+00:00",
       "repo_id": 1356715579,
       "file_cursor": 0,
       "claims": [],
@@ -2825,10 +2825,10 @@
           "url": "https://github.com/MeiYanDong/robinhood-pair-grid/blob/73db09b73dcfc67b04b87033f2240104174df87c/docs/adr/0008-hard-floor-and-rpc-consensus.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:07.879763+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:17.712142+00:00",
       "repo_id": 1356750466,
-      "file_cursor": 2,
+      "file_cursor": 20,
       "claims": [],
       "claims_fingerprint": "6c4681884806c00a83adc613be54db3ebebc5141555aac80922c5fb8353b1641",
       "verified_fingerprint": "6c4681884806c00a83adc613be54db3ebebc5141555aac80922c5fb8353b1641"
@@ -2949,8 +2949,8 @@
           "url": "https://github.com/nirholas/sherwood/blob/2dbd22d6a8e0f78ba2f83a589733a67ffbca5acd/packages/sdk/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:08.924162+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:18.881312+00:00",
       "repo_id": 1356845105,
       "file_cursor": 0,
       "claims": [],
@@ -2987,8 +2987,8 @@
           "url": "https://github.com/kealabama/midcap-random-index/blob/8bc8400cd23c3f0907d8f07deccc39b230bf1728/docs/VERIFIER.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:09.910990+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:19.807294+00:00",
       "repo_id": 1356858272,
       "file_cursor": 0,
       "claims": [],
@@ -3020,8 +3020,8 @@
           "url": "https://github.com/MonkiiLabs/MonkiiLabsApp/blob/84d035308c0053798992b803a710ba528a4ca385/contracts/deployed_address.json"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:10.998129+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:20.767622+00:00",
       "repo_id": 1356847100,
       "file_cursor": 0,
       "claims": [],
@@ -3130,8 +3130,8 @@
           "url": "https://github.com/FLock-io/flock-v4-hook/blob/b8098bd9ad58b776c7c92839a0980a222a4c2a06/script/testing/00_DeployV4.s.sol"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:12.095189+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:21.879082+00:00",
       "repo_id": 1356947738,
       "file_cursor": 0,
       "claims": [],
@@ -3209,8 +3209,8 @@
           "url": "https://github.com/yafieae/morpho-toolkit/blob/0260e804d65da84d15bb13df88fd42e1216594da/tools/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:13.037177+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:22.871401+00:00",
       "repo_id": 1356964162,
       "file_cursor": 0,
       "claims": [],
@@ -3243,8 +3243,8 @@
           "url": "https://github.com/thesoloycoder/OmniLauncher/blob/7984ba04eb4451dae3205ddc15eda8ba0edd5a51/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:48.857638+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:59.506111+00:00",
       "repo_id": 1357020146,
       "file_cursor": 0,
       "claims": [],
@@ -3434,8 +3434,8 @@
           "url": "https://github.com/bruisedhacksa/pulse/blob/9ffb7047778ddb030c832826f95c309389c68cb6/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:14.069064+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:23.871116+00:00",
       "repo_id": 1357231201,
       "file_cursor": 0,
       "claims": [],
@@ -3457,8 +3457,8 @@
           "url": "https://github.com/florityswap/meridian-robinhood/blob/cb7d1b04ad8ed9456dcf25971592dc13f125cdda/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:15.105096+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:25.001367+00:00",
       "repo_id": 1357293588,
       "file_cursor": 0
     },
@@ -3482,8 +3482,8 @@
           "url": "https://github.com/florityswap/unicrit/blob/7eb691e95684bdcd10ba4b5b426ec32f0adf78f0/scripts/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:17.490892+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:26.082858+00:00",
       "repo_id": 1357293353,
       "file_cursor": 0,
       "claims": [],
@@ -3577,10 +3577,10 @@
           "url": "https://github.com/arcafi/arca/blob/2f6091f6e5ba25ae78c8933acdbed64b265d7755/web/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:18.497224+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:27.031969+00:00",
       "repo_id": 1357452361,
-      "file_cursor": 2,
+      "file_cursor": 6,
       "claims": [
         {
           "kind": "x",
@@ -3647,10 +3647,10 @@
           "url": "https://github.com/memeticstate/ms-v1/blob/7e8e071b0a52e6229ca6efa4ae480d3c7497bd2e/docs/mvp-architecture.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:19.567607+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:28.108693+00:00",
       "repo_id": 1357414038,
-      "file_cursor": 4
+      "file_cursor": 6
     },
     "repo:shellr-packs/shellr-web": {
       "source": "repo",
@@ -3725,8 +3725,8 @@
           "url": "https://github.com/Nar-123/lpbot-new/blob/bdf13f4e573ba6d1d4c700776bdf00a3ee5b3c60/scripts/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:20.641418+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:29.112679+00:00",
       "repo_id": 1357484187,
       "file_cursor": 0,
       "claims": [],
@@ -3813,8 +3813,8 @@
           "url": "https://github.com/galaxydestroyer0000/button/blob/b9c73bfcdd110dd88bee175a254a142cf3880181/docs/superpowers/specs/2026-09-03-frontend-rebuild-design.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:21.885020+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:30.320121+00:00",
       "repo_id": 1357556366,
       "file_cursor": 0,
       "claims": [],
@@ -3836,8 +3836,8 @@
           "url": "https://github.com/TICKRMARKETS/tickr-markets/blob/2975a167061cc90a19ac92bb21d6e3a1f1864f57/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:23.018532+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:31.333212+00:00",
       "repo_id": 1357604173,
       "file_cursor": 0,
       "claims": [],
@@ -3894,10 +3894,10 @@
           "url": "https://github.com/novenrizkia856-ui/Roxy-contract/blob/f78052bf2dc56f335f4e9cd53880baab9eeebfc8/script/DeployTestnet.s.sol"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:24.383950+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:32.571751+00:00",
       "repo_id": 1357694785,
-      "file_cursor": 2,
+      "file_cursor": 6,
       "claims": [],
       "claims_fingerprint": "786a3f98a408949009e569d1f94e0272f165cd9baed1b8f5e2c112639f6f1675",
       "verified_fingerprint": "786a3f98a408949009e569d1f94e0272f165cd9baed1b8f5e2c112639f6f1675"
@@ -3927,8 +3927,8 @@
           "url": "https://github.com/xlabsg/fomo-copy-bot/blob/837b5c8fe49395ac8348ecb8a60e39e4394f0e53/paper-instance/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:25.401388+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:33.526803+00:00",
       "repo_id": 1357743987,
       "file_cursor": 0,
       "claims": [],
@@ -4005,10 +4005,10 @@
           "url": "https://github.com/basisinvestments/basis/blob/f83e52be9d35b0cf0e11885fa90c79ee9df5f741/docs/use-cases.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:26.448541+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:34.428605+00:00",
       "repo_id": 1357917659,
-      "file_cursor": 1,
+      "file_cursor": 8,
       "claims": [
         {
           "kind": "website",
@@ -4035,8 +4035,8 @@
           "url": "https://github.com/cocainebit/float-docs/blob/4717d162ad8d98bcb381e3e9df398d96d4e9fdee/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:27.537973+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:35.644877+00:00",
       "repo_id": 1357819964,
       "file_cursor": 0,
       "claims": [],
@@ -4113,8 +4113,8 @@
           "url": "https://github.com/cony-horizon/rhbot/blob/ec827ebc1598867b94b472a3af8b6a03070b60f8/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:28.489552+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:36.656373+00:00",
       "repo_id": 1358070563,
       "file_cursor": 0,
       "claims": [],
@@ -4179,8 +4179,8 @@
       "registered_at": "2026-09-06T10:22:46.608671+00:00",
       "first_report_sha256": "8fcc2582361e9d54505aa2746ea0af6480e2d422b38b44c57b674234b3e58207",
       "files": {},
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:29.656670+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:37.710405+00:00",
       "linked_repositories": {}
     },
     "repo:aomi-labs/hoodit-apps": {
@@ -4433,8 +4433,8 @@
           "url": "https://github.com/efsanedizzy/wick5market/blob/51f7dffcd4b6de64a2df41f35e96121e90bdc97b/DEPLOYMENT.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:30.052268+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:38.084659+00:00",
       "repo_id": 1358518390,
       "file_cursor": 0,
       "claims": [
@@ -4594,10 +4594,10 @@
           "url": "https://github.com/ztsalexey/wallet-privacy-testkit/blob/8f96593a6fcda9892f1f508cb8d854e7b4a47d3a/src/wallet_privacy_testkit/example/privacy-manifest.json"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:50.017510+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:00.671394+00:00",
       "repo_id": 1358522089,
-      "file_cursor": 18,
+      "file_cursor": 12,
       "claims": [],
       "claims_fingerprint": "01fbc5310d0d249f85327f5735ff973cce60e3a089e43db3ae12c9e56552b20c",
       "verified_fingerprint": "01fbc5310d0d249f85327f5735ff973cce60e3a089e43db3ae12c9e56552b20c"
@@ -4673,8 +4673,8 @@
           "url": "https://github.com/zodlprotocol/zodl/blob/6b092250daf1d6f5848c872768b2499f22789f66/site/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:07:31.054963+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:39.077589+00:00",
       "repo_id": 1358614318,
       "file_cursor": 0,
       "claims": [],
@@ -4718,8 +4718,8 @@
           "url": "https://github.com/Auditchain/audt-supply/blob/1524d5877b67a34be93ed2af8ba1e3da21c89d77/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:57.329818+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:08.173575+00:00",
       "repo_id": 1358626962,
       "file_cursor": 0,
       "claims": [],
@@ -4938,9 +4938,9 @@
           "url": "https://github.com/boyfromcave/ycash-dd/blob/0b8f1c3c8c60c70f589c5c294822922d709498f9/contrib/testnet/ceremony/README.md"
         },
         "contrib/bootstrap/README.md": {
-          "sha": "714e8fd53bc4bd4f67a99b1d55700e9e5a405796",
+          "sha": "618d005dbb6f37a8deccb43dfe66aab0f49d25a5",
           "text": "  which is what makes it an independent verifier.\n- **Mainnet** (`--network main`) has no prefix layer: it takes a state bundle only, from\n  `https://snapshots.ycash.team/main/latest/` (a node without the address indexes) or\n  `.../main-insight/latest/` (`-insightexplorer -txindex`, the image's default). Its files sit at\n  the datadir's root, so the bundle's `main/` is stripped as `tar --strip-components=1` would.\n    --pack OUT --last-height N                                   # a regtest bundle from a running node (tests, the ceremony rehearsal)\ncontrib/bootstrap/ycash-bootstrap --network main --datadir ~/.ycash \\\n    --source https://snapshots.ycash.team/main-insight/latest/ --ycashd src/ycashd --cli src/ycash-cli   # mainnet, signed, in parts\n```\n",
-          "url": "https://github.com/boyfromcave/ycash-dd/blob/113cdd003070c85ccac1c6a1c77514c76c3d37e9/contrib/bootstrap/README.md"
+          "url": "https://github.com/boyfromcave/ycash-dd/blob/2cb8e5ee649bd1719109a72948dc9f7cca70a63d/contrib/bootstrap/README.md"
         },
         "contrib/bootstrap/testdata/testnet-prefix-v1/manifest.json": {
           "sha": "cbe06e1f409464657293f398f16ae10299292576",
@@ -4948,10 +4948,10 @@
           "url": "https://github.com/boyfromcave/ycash-dd/blob/a83c3e050de9977b3b446ce7e754b1155e6ee401/contrib/bootstrap/testdata/testnet-prefix-v1/manifest.json"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:51.180389+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:01.708337+00:00",
       "repo_id": 1358682417,
-      "file_cursor": 25,
+      "file_cursor": 7,
       "claims": [],
       "claims_fingerprint": "4a564e88d342043c47879cb71bc69b16ee10c0746ee5c02b75493f201543fed6",
       "verified_fingerprint": "4a564e88d342043c47879cb71bc69b16ee10c0746ee5c02b75493f201543fed6"
@@ -5297,8 +5297,8 @@
           "url": "https://github.com/Harkor421/costco-back/blob/e718643f14e8daa323a584d32fa8df0c89a9ba27/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:52.506070+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:03.253493+00:00",
       "repo_id": 1358634709,
       "file_cursor": 0,
       "claims": [],
@@ -5325,8 +5325,8 @@
           "url": "https://github.com/kiattisakph/robinhood-wallet-alert-bot/blob/91dae85e2cd97fa67b12db1ef1177b96ce367ecb/docs/robinhood_realtime_telegram_bot_cursor_spec.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:54.192658+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:05.068920+00:00",
       "repo_id": 1358885217,
       "file_cursor": 0,
       "claims": [],
@@ -5407,8 +5407,8 @@
           "url": "https://github.com/33hodl/rh-chain-wallet-lens/blob/00fcbfd2a072ad4f7c0ac709912b68184ff8d0e9/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:55.270272+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:06.211467+00:00",
       "repo_id": 1358940529,
       "file_cursor": 0,
       "claims": [],
@@ -5457,8 +5457,8 @@
           "url": "https://github.com/seanbc618-tech/robinhood-meme-bot/blob/b1d2cd19347d4eadf1a5c900d7a22be46b69bf4a/tasks/VPS_FX_WATCH_DEPLOYMENT.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:56.234337+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:21:07.166673+00:00",
       "repo_id": 1358970900,
       "file_cursor": 0,
       "claims": [],
@@ -5710,10 +5710,10 @@
           "url": "https://github.com/0xRadikal/pons-launchpad-forensics/blob/7dfb7d97c9e4409161308279599f6ed9893c8d23/docs/SERIAL_LAUNCHING.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:48.048147+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:58.580071+00:00",
       "repo_id": 1359317759,
-      "file_cursor": 3,
+      "file_cursor": 0,
       "claims": [],
       "claims_fingerprint": "e7655c1a8a00b7f87049c44385275a4135d33c917276beefd4026c20f30d814d",
       "verified_fingerprint": "e7655c1a8a00b7f87049c44385275a4135d33c917276beefd4026c20f30d814d"
@@ -5755,8 +5755,8 @@
           "url": "https://github.com/idotmy/IDEX-Contracts/blob/ba7e0453b1c679418a8836d5598b10cd652dc5c6/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:46.858244+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:57.536684+00:00",
       "repo_id": 1359388343,
       "file_cursor": 0,
       "claims": [],
@@ -6146,10 +6146,10 @@
           "url": "https://github.com/SRHSoulja/robinhood-chain-tools/blob/0261ebb47a36baf9a70e87dbb877f9dbdccb0e71/docs/credit-budget.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:45.735458+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:56.451638+00:00",
       "repo_id": 1359490952,
-      "file_cursor": 17,
+      "file_cursor": 35,
       "claims": [
         {
           "kind": "website",
@@ -6234,10 +6234,10 @@
           "url": "https://github.com/andperez123/ball-robinhood/blob/e37d7aa713b95530bdbb28a2a2a15d97c3b23ebc/docs/ORACLE.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:44.701848+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:55.447754+00:00",
       "repo_id": 1359613654,
-      "file_cursor": 1,
+      "file_cursor": 4,
       "claims": [],
       "claims_fingerprint": "27397bf52428f27403422a03ee7e1d993854cb80cc38a351d394e639c86e15f0",
       "verified_fingerprint": "27397bf52428f27403422a03ee7e1d993854cb80cc38a351d394e639c86e15f0"
@@ -6342,10 +6342,10 @@
           "url": "https://github.com/abysshopper/black-market-node-sdk/blob/70a561b4ae63a4f45f7cf13cc2aad641af471563/src/lifecycle/deployments/rwa-fixed-pool-v1-20261113.ts"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:42.116049+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:53.160038+00:00",
       "repo_id": 1359686762,
-      "file_cursor": 13,
+      "file_cursor": 14,
       "claims": [],
       "claims_fingerprint": "5a887b643cde0844c506bf734be8f05feebbd3fc029fb124bc1668e6c26978a1",
       "verified_fingerprint": "5a887b643cde0844c506bf734be8f05feebbd3fc029fb124bc1668e6c26978a1"
@@ -6386,8 +6386,8 @@
           "url": "https://github.com/perfectingcodes/perfectingbot/blob/9112fe415961f1483b68da01d7cbd2e3fa00735f/web/admin/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:43.542854+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:54.437672+00:00",
       "repo_id": 1359590900,
       "file_cursor": 0,
       "claims": [],
@@ -6690,10 +6690,10 @@
           "url": "https://github.com/solonlend/leverage/blob/b59c323fa71514c37b246f4d3380e3cbc387a093/src/range/RangeDeployers.sol"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:41.059418+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:52.076809+00:00",
       "repo_id": 1359602220,
-      "file_cursor": 45,
+      "file_cursor": 8,
       "claims": [
         {
           "kind": "website",
@@ -6846,10 +6846,10 @@
           "url": "https://github.com/nirholas/techdollar/blob/e12159c582d25e7ec2ee05849bead2ca1b028ee2/packages/sdk/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:40.140054+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:51.171831+00:00",
       "repo_id": 1360686266,
-      "file_cursor": 9,
+      "file_cursor": 1,
       "claims": [],
       "claims_fingerprint": "14fdf3a247081d1fc60815929e01aeb87af81ba1587b109c89a7b25146e07cf1",
       "verified_fingerprint": "14fdf3a247081d1fc60815929e01aeb87af81ba1587b109c89a7b25146e07cf1"
@@ -7129,10 +7129,10 @@
           "url": "https://github.com/whatnotbot/zalkanes/blob/2243878f5f97e75a23c49b26c3280d63c7e66a22/fuzz/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:38.969008+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:50.028243+00:00",
       "repo_id": 1363625593,
-      "file_cursor": 7,
+      "file_cursor": 25,
       "claims": [],
       "claims_fingerprint": "1321517eded0714e3b5b597f5edd70b8b409a1ea4f946e47282961bcc4e37ebb",
       "verified_fingerprint": "1321517eded0714e3b5b597f5edd70b8b409a1ea4f946e47282961bcc4e37ebb"
@@ -7178,10 +7178,10 @@
           "url": "https://github.com/Nar-123/lunex-bot/blob/cde2ba8a2a3393dfedf795a8f571b174e337380d/ops/lunex-ai/DEPLOYMENT.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:37.834231+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:48.859890+00:00",
       "repo_id": 1360905998,
-      "file_cursor": 2,
+      "file_cursor": 0,
       "claims": [],
       "claims_fingerprint": "5d5c6abf21809c5e4635e6cd2e798e8af64861359f508a4845b308482ff0072c",
       "verified_fingerprint": "5d5c6abf21809c5e4635e6cd2e798e8af64861359f508a4845b308482ff0072c"
@@ -7311,8 +7311,8 @@
           "url": "https://github.com/rohitchangediya/robinhood-bot/blob/30811cbbf17efb8e503a69e7c47a51d51dd2f0c5/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:36.769418+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:47.805817+00:00",
       "repo_id": 1361573981,
       "file_cursor": 0,
       "claims": [],
@@ -7367,8 +7367,8 @@
           "url": "https://github.com/plutos-eth/banana/blob/1e25c43df91cfc5dd601d60429744c6759426e99/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:35.670849+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:46.844040+00:00",
       "repo_id": 1361740810,
       "file_cursor": 0,
       "claims": [],
@@ -7489,8 +7489,8 @@
           "url": "https://github.com/Foreveranka/real-stock/blob/e8a2ac80c4613eebf5896c9bdc21621b850e0ac3/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:33.455016+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:44.762676+00:00",
       "repo_id": 1361991645,
       "file_cursor": 0,
       "claims": [],
@@ -7512,8 +7512,8 @@
           "url": "https://github.com/S1nus/tachyscan/blob/77d4252b1ec47f4f22fad88bac7a96a821cc27e8/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:34.475602+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:45.758984+00:00",
       "repo_id": 1370192994,
       "file_cursor": 0,
       "claims": [],
@@ -7578,8 +7578,8 @@
           "url": "https://github.com/BitBanknz/bitbankrobinhood/blob/961b137133bc91e2e849bcdb6146e19694598246/docs/validation.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:31.140231+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:42.439348+00:00",
       "repo_id": 1362351387,
       "file_cursor": 0,
       "claims": [],
@@ -7676,10 +7676,10 @@
           "url": "https://github.com/PegasusMalar/threshold-vrf-bn254/blob/d19b3c64246d4ba8ad938e00d02bf2532840b6d1/docs/operator.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:32.144134+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:43.499962+00:00",
       "repo_id": 1362678022,
-      "file_cursor": 12,
+      "file_cursor": 0,
       "claims": [],
       "claims_fingerprint": "60176c25fbf993a26bf9e2a35729f5b13eac57e895897b845c8205ab9047e49c",
       "verified_fingerprint": "60176c25fbf993a26bf9e2a35729f5b13eac57e895897b845c8205ab9047e49c"
@@ -8276,10 +8276,10 @@
           "url": "https://github.com/alvorado-lab/zec-wallet/blob/0bae2fb880bd49b5ff15630a29948e21f5b8b56e/docs/adr/0584-wallet-sync-an-absent-transaction-answer-is-never-evidence.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:29.808860+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:41.003890+00:00",
       "repo_id": 1373684710,
-      "file_cursor": 67,
+      "file_cursor": 14,
       "claims": [],
       "claims_fingerprint": "67e06d215af136920bd7c97a2a1e40f13b16394d24f6247fcb703ec46bea129e",
       "verified_fingerprint": "67e06d215af136920bd7c97a2a1e40f13b16394d24f6247fcb703ec46bea129e"
@@ -8475,10 +8475,10 @@
           "url": "https://github.com/Fatihmaull/zcash-multisig/blob/c7f07cc5d45febe2d75c60da7a5b188336773ef5/pitch-assets/video/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:28.760139+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:40.079407+00:00",
       "repo_id": 1374338548,
-      "file_cursor": 12,
+      "file_cursor": 6,
       "claims": [],
       "claims_fingerprint": "1ffabb1c168937313ece7924a84ea9671e8ab64fa1deac85e18769669dd19f76",
       "verified_fingerprint": "1ffabb1c168937313ece7924a84ea9671e8ab64fa1deac85e18769669dd19f76"
@@ -8498,8 +8498,8 @@
           "url": "https://github.com/777huegos/swapwallet/blob/9bf2b4d0f63ad29f014280d8d55179a2a21c1fd0/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:27.645566+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:38.853844+00:00",
       "repo_id": 1363112574,
       "file_cursor": 0,
       "claims": [],
@@ -8650,8 +8650,8 @@
       "registered_at": "2026-11-03T18:25:43.853398+00:00",
       "first_report_sha256": "08db1a22a807d80a342e33a439335aa18f703406c8c1e2946e1760f360435e21",
       "files": {},
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:27.496631+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:38.724437+00:00",
       "last_error": "HTTP Error 404: Not Found: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/issues/issues#get-an-issue\",\"status\":\"404\"}"
     },
     "repo:gnome101/sandcastle-mcp": {
@@ -8669,8 +8669,8 @@
           "url": "https://github.com/Gnome101/sandcastle-mcp/blob/39eed5f155672cb5e1d9c7579b49c7df00fa356a/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:24.913041+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:36.104338+00:00",
       "repo_id": 1363301414,
       "file_cursor": 0,
       "claims": [],
@@ -8707,8 +8707,8 @@
           "url": "https://github.com/KINGUNKNOWn1/buffer-meme-arcade/blob/5fba1a8e65be2e4d2bb3926e55bb83cfbc6f7fb1/public/music/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:25.896548+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:37.139845+00:00",
       "repo_id": 1363270348,
       "file_cursor": 0,
       "claims": [],
@@ -8824,10 +8824,10 @@
           "url": "https://github.com/SilasJng/rhc-sentry/blob/7b4589b2b3fb8c92292cc39ee4d4e1d127e0c0e1/docs/verified-sources.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:21.479663+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:33.431235+00:00",
       "repo_id": 1363888464,
-      "file_cursor": 4,
+      "file_cursor": 2,
       "claims": [],
       "claims_fingerprint": "9338781829682364aee7ba019e91180b69ce73c966e3ae29520955b0773b42d4",
       "verified_fingerprint": "9338781829682364aee7ba019e91180b69ce73c966e3ae29520955b0773b42d4"
@@ -8841,8 +8841,8 @@
       "registered_at": "2026-11-04T06:17:29.355163+00:00",
       "first_report_sha256": "bc2faa363f32504680759fdc5e74fe6016f05884094e8ec113d9b1ba6e7e06ef",
       "files": {},
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:22.757031+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:34.661544+00:00",
       "repo_id": 1364390720,
       "file_cursor": 0
     },
@@ -8949,8 +8949,8 @@
           "url": "https://github.com/ad7584/flycoinrh/blob/c6a7fe41472f0b190dc405847ec12fb9ea7de956/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:14.151655+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:26.244682+00:00",
       "repo_id": 1364545998,
       "file_cursor": 0,
       "claims": [],
@@ -9021,8 +9021,8 @@
           "url": "https://github.com/Screampie333/alphet/blob/3bb8531d553e5bcc984b13bf802b211ba4dbf5ce/.github/workflows/deploy.yml"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:15.121907+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:27.185792+00:00",
       "repo_id": 1364861324,
       "file_cursor": 0,
       "claims": [],
@@ -9074,8 +9074,8 @@
           "url": "https://github.com/never-agent/zcash-launchpad/blob/f8b27a89d7433b7b6236b20747f4ced2c3aa4f7b/docs/adr/004-unified-deposit-address.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:17.069241+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:29.125222+00:00",
       "repo_id": 1377488227,
       "file_cursor": 0,
       "claims": [],
@@ -9097,8 +9097,8 @@
           "url": "https://github.com/zyn-io/zec-multisig/blob/9609baeb3f86d4d1b9366fba4b007031274b59a2/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:18.440639+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:30.195084+00:00",
       "repo_id": 1377449135,
       "file_cursor": 0,
       "claims": [],
@@ -9145,10 +9145,10 @@
           "url": "https://github.com/drekal0/zcoops/blob/8e87537099fe48778d3205a4cc2a0256480486b3/docs/deploy-vercel.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:19.301160+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:31.105161+00:00",
       "repo_id": 1377762863,
-      "file_cursor": 1,
+      "file_cursor": 4,
       "claims": [],
       "claims_fingerprint": "dbe991416e88d38f232001b21cc777aa075cf5f41b5edb004d9dd00d0dc100d5",
       "verified_fingerprint": "dbe991416e88d38f232001b21cc777aa075cf5f41b5edb004d9dd00d0dc100d5"
@@ -9168,8 +9168,8 @@
           "url": "https://github.com/penumbrafi/frostito/blob/c0dad6d459059312f5e98918ea6cae1a840a66c5/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:20.388025+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:32.345167+00:00",
       "repo_id": 1378293249,
       "file_cursor": 0,
       "claims": [],
@@ -9257,8 +9257,8 @@
           "url": "https://github.com/ojotunn/loop/blob/2401656071934698bb7fc7e5933ea3491a0e9aea/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:10.465328+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:22.709721+00:00",
       "repo_id": 1365046839,
       "file_cursor": 0,
       "claims": [],
@@ -9440,10 +9440,10 @@
           "url": "https://github.com/fruitflycap/fruitflycapital/blob/a337fd1da78907d4855d8cdf46ecdc5fec73cf5b/third_party/flybody/flybody/fruitfly/build_fruitfly/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:11.532619+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:23.781955+00:00",
       "repo_id": 1365249473,
-      "file_cursor": 12,
+      "file_cursor": 30,
       "claims": [],
       "claims_fingerprint": "91be2fb9ab2776536742dc5d912de92405a9a537459cbaec783b12cbfbe9ab63",
       "verified_fingerprint": "91be2fb9ab2776536742dc5d912de92405a9a537459cbaec783b12cbfbe9ab63"
@@ -9492,8 +9492,8 @@
       "registered_at": "2026-11-05T10:52:17.515539+00:00",
       "first_report_sha256": "44d3a7400c7c423cba9999f57feb1c20e2ca27e65402c7c5604411f404aabbee",
       "files": {},
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:12.781684+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:24.863653+00:00",
       "linked_repositories": {
         "zyn-io/zec-multisig": {
           "repo": "zyn-io/zec-multisig",
@@ -9532,8 +9532,8 @@
           "url": "https://github.com/cryptohodler115-cmyk/whip-duel-arena/blob/c97627adf5270b7d679a22ede1c8422c8093bb55/scripts/deploy.js"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:05.206163+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:17.406433+00:00",
       "repo_id": 1365303002,
       "file_cursor": 0,
       "claims": [],
@@ -9679,10 +9679,10 @@
           "url": "https://github.com/stonkcoder/signet/blob/1071e0418385400260cf704635bbe25aef3d7f0b/docs/superpowers/specs/2026-09-14-autopilot-design.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:06.278035+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:18.616551+00:00",
       "repo_id": 1366461680,
-      "file_cursor": 4,
+      "file_cursor": 2,
       "claims": [],
       "claims_fingerprint": "89902221a79be79e88f1d5605b06095e191801790c585702bd74e0c68e5f6638",
       "verified_fingerprint": "89902221a79be79e88f1d5605b06095e191801790c585702bd74e0c68e5f6638"
@@ -9724,8 +9724,8 @@
           "url": "https://github.com/LoxleyAgents/loxley-agents/blob/75466694a318b02dca2b28f5392e82fe49dd1403/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:07.419737+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:19.677186+00:00",
       "repo_id": 1366353420,
       "file_cursor": 0,
       "claims": [],
@@ -9837,10 +9837,10 @@
           "url": "https://github.com/shawkkkkk/zapp-protocol/blob/a7236c85d8a7065fc4567b02b0048d16126fd8ea/docs/THREAT_MODEL.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:08.355321+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:20.677142+00:00",
       "repo_id": 1378706079,
-      "file_cursor": 2
+      "file_cursor": 6
     },
     "repo:0xramp-labs/0xramp-sdk": {
       "source": "repo",
@@ -9918,10 +9918,10 @@
           "url": "https://github.com/zucchini-wallet/open-zcash-merchant-payments/blob/3a9030e34b7c927110a6ee14ba2ce5f2f654aef7/portal/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:09.481532+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:21.711079+00:00",
       "repo_id": 1381551361,
-      "file_cursor": 4,
+      "file_cursor": 2,
       "claims": [],
       "claims_fingerprint": "264e7a248464e1de952b1c54201cfd33e18ddee3ea8bfc23241a89d2b57d93b1",
       "verified_fingerprint": "264e7a248464e1de952b1c54201cfd33e18ddee3ea8bfc23241a89d2b57d93b1"
@@ -9963,8 +9963,8 @@
           "url": "https://github.com/neolakseri-commits/shrimp-terminal/blob/ab89b58a7de6838e10316dc13c068f540183691a/docs/ascii/shrimp.txt"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:58.508880+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:10.989332+00:00",
       "repo_id": 1366539639,
       "file_cursor": 0,
       "claims": [],
@@ -10017,10 +10017,10 @@
           "url": "https://github.com/pftperry/ai-nvda-monitor/blob/8e0fc83b3bc2507aefd00cd2d3e3be5d14d5047d/tools/cards/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:59.526634+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:11.920442+00:00",
       "repo_id": 1366705106,
-      "file_cursor": 2,
+      "file_cursor": 0,
       "claims": [],
       "claims_fingerprint": "6480900ff75aa642866c598cc4de7ffc58cd223f9837a944531e8dffe8a029aa",
       "verified_fingerprint": "6480900ff75aa642866c598cc4de7ffc58cd223f9837a944531e8dffe8a029aa"
@@ -10177,8 +10177,8 @@
           "url": "https://github.com/DavidYashar/Smart-Alert-Robin/blob/50d910cc119c12799e2d21fa48f369ba18bb527d/docs/fomo-kol-pipeline.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:00.420191+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:12.824066+00:00",
       "repo_id": 1367210088,
       "file_cursor": 0,
       "claims": [],
@@ -10282,10 +10282,10 @@
           "url": "https://github.com/novenrizkia856-ui/dort-contract/blob/4f982652532c447da859531b6a049c7457184013/script/DeployTestnet.s.sol"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:01.706489+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:14.192345+00:00",
       "repo_id": 1367257252,
-      "file_cursor": 6,
+      "file_cursor": 0,
       "claims": [],
       "claims_fingerprint": "f451f467a399cf51d5a5294774fd848ddb94d63a0749a73d5f744de1d9103519",
       "verified_fingerprint": "f451f467a399cf51d5a5294774fd848ddb94d63a0749a73d5f744de1d9103519"
@@ -10347,10 +10347,10 @@
           "url": "https://github.com/vaultarh/vaulta/blob/3788ea3651c3af52a5bd70f2dbd6c07110ded3f3/contracts/script/DeployTestnet.s.sol"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:02.804082+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:15.239561+00:00",
       "repo_id": 1367455032,
-      "file_cursor": 2,
+      "file_cursor": 0,
       "claims": [],
       "claims_fingerprint": "a5841e6c0449fa8f60f69452899c366931540dc7dde7135c0391a04f44ba9c87",
       "verified_fingerprint": "a5841e6c0449fa8f60f69452899c366931540dc7dde7135c0391a04f44ba9c87"
@@ -10475,10 +10475,10 @@
           "url": "https://github.com/Pranav-1116/ZWA-protocol/blob/b01796228199ec824ce4a85c8fffe0386bc50d12/scripts/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:03.811739+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:16.189486+00:00",
       "repo_id": 1381975433,
-      "file_cursor": 12,
+      "file_cursor": 9,
       "claims": [],
       "claims_fingerprint": "c47216fe30404794c9024a4e4a2bba6e5bfba9fdcfbe3e56cb58d4e08e48b5bc",
       "verified_fingerprint": "c47216fe30404794c9024a4e4a2bba6e5bfba9fdcfbe3e56cb58d4e08e48b5bc"
@@ -10550,8 +10550,8 @@
       "registered_at": "2026-12-01T21:24:30.585991+00:00",
       "first_report_sha256": "8746339475311a9def5ceb64ea2fcd1c52dd828874dc89978d139a4bd8603666",
       "files": {},
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:06:05.037636+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:17.295955+00:00",
       "last_error": "HTTP Error 404: Not Found: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/issues/issues#get-an-issue\",\"status\":\"404\"}"
     },
     "repo:divs-protocol/divs-protocol": {
@@ -10635,8 +10635,8 @@
           "url": "https://github.com/Gildsterling/hashbroker-miner/blob/97af0f6051c492fc9b34306a66f4ed865a272f88/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:49.857312+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:02.449209+00:00",
       "repo_id": 1367519112,
       "file_cursor": 0,
       "claims": [],
@@ -10716,10 +10716,10 @@
           "url": "https://github.com/Dolaporr/Launchapad/blob/ec612a032f533f06df6eb03da0a2805c29c69a6e/docs/verification-and-product-layer.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:50.914985+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:03.357077+00:00",
       "repo_id": 1367677210,
-      "file_cursor": 3,
+      "file_cursor": 1,
       "claims": [],
       "claims_fingerprint": "80d4630ec5a8370a53301b56075494949074eb34f2e5917adf9a4bf17b054ebf",
       "verified_fingerprint": "80d4630ec5a8370a53301b56075494949074eb34f2e5917adf9a4bf17b054ebf"
@@ -10834,10 +10834,10 @@
           "url": "https://github.com/Kingnanaweb3/tenore/blob/1f962ff8085caaf5fe652236e5af99eb3296ff95/script/DeployToken.s.sol"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:52.094004+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:04.497163+00:00",
       "repo_id": 1367707775,
-      "file_cursor": 9,
+      "file_cursor": 8,
       "claims": [],
       "claims_fingerprint": "e9ee2274fead397b9a27caec07884d68e41a6a676dc14b03d3cc9f6d861dd7d3",
       "verified_fingerprint": "e9ee2274fead397b9a27caec07884d68e41a6a676dc14b03d3cc9f6d861dd7d3"
@@ -10901,8 +10901,8 @@
           "url": "https://github.com/fins-family/eve/blob/be60b1888f03da6bdc8da3ede13c0aa35d7c42ed/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:53.067485+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:05.573950+00:00",
       "repo_id": 1368241032,
       "file_cursor": 0,
       "claims": [],
@@ -10989,10 +10989,10 @@
           "url": "https://github.com/rayAritra/agentArena/blob/f262ddd63ea496ac8fccd871005645a6766a71d7/docs/security.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:54.121041+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:06.644204+00:00",
       "repo_id": 1368378621,
-      "file_cursor": 1,
+      "file_cursor": 6,
       "claims": [],
       "claims_fingerprint": "5e133e17ba3b00d098db9776ebdb31a04523c0cbb3d4692c14a4292562739745",
       "verified_fingerprint": "5e133e17ba3b00d098db9776ebdb31a04523c0cbb3d4692c14a4292562739745"
@@ -11029,8 +11029,8 @@
       "registered_at": "2026-12-01T22:24:27.648309+00:00",
       "first_report_sha256": "318db35704970d462a0c3a8f9fc9bed8294a5aebcde3aa1fe3ca0f62b2607f85",
       "files": {},
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:55.304298+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:07.733418+00:00",
       "linked_repositories": {}
     },
     "repo:saplingcash/zsa": {
@@ -11065,8 +11065,8 @@
       "registered_at": "2026-12-01T22:24:28.556797+00:00",
       "first_report_sha256": "6ee32a9b05c7c76060eef15a7c0cb96563d95bb76b0726aa9fe37a7efc620706",
       "files": {},
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:55.683311+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:08.098285+00:00",
       "linked_repositories": {},
       "claims": [],
       "claims_fingerprint": "093bb7ba55c62c9475994e3bb6ca6f4221f44df7d205382f9c179b3f10ca780b",
@@ -11423,10 +11423,10 @@
           "url": "https://github.com/tamnys/ZECret-service/blob/9c4ef14c417905d87f4fe3cac4e8822fd7657fc6/ui/public/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:56.434440+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:08.845047+00:00",
       "repo_id": 1389457244,
-      "file_cursor": 35,
+      "file_cursor": 53,
       "claims": [],
       "claims_fingerprint": "bea87fd2d2ec0c133412cac5a755de1d853753e001c7c46b121b8e01cf5c5d00",
       "verified_fingerprint": "bea87fd2d2ec0c133412cac5a755de1d853753e001c7c46b121b8e01cf5c5d00"
@@ -11451,8 +11451,8 @@
           "url": "https://github.com/Harshvardhan-18/ziva/blob/a555c3e65236f099ad0dc4f93748aafd96a5a7c5/dashboard/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:57.584068+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:09.986252+00:00",
       "repo_id": 1390135861,
       "file_cursor": 0,
       "claims": [],
@@ -11495,8 +11495,8 @@
           "url": "https://github.com/MarginCalledG/RACKS-contracts/blob/f86b4d899cb370da9026c49e4034e773dc39fd09/script/Deploy.s.sol"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:41.193861+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:19:54.164406+00:00",
       "repo_id": 1368760725,
       "file_cursor": 0,
       "failed_fingerprints": {
@@ -11788,10 +11788,10 @@
           "url": "https://github.com/gossip-dev/gossip/blob/dcfad0f2af20afdbb5597f20acfb7172e77f6707/docs/standards.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:42.397609+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:19:55.248726+00:00",
       "repo_id": 1368846476,
-      "file_cursor": 0,
+      "file_cursor": 18,
       "failed_fingerprints": {
         "afe32ffeccc12f93641859a07341885df864f7843c98d0e82715a0bcaf0d4a55": 3
       },
@@ -11827,8 +11827,8 @@
           "url": "https://github.com/Lumynthic/fox-styler-contracts/blob/b6973fc3fd260ce7c3625707b908b678d84fb5f7/script/DeployTestnetSandbox.s.sol"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:43.498541+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:19:56.183983+00:00",
       "repo_id": 1368951901,
       "file_cursor": 0,
       "failed_fingerprints": {
@@ -11862,8 +11862,8 @@
           "url": "https://github.com/PenguinSwapRobinhood/Penguin-Swap/blob/3c252f100aa141fa3e626da75178d12f00a16ce2/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:44.540385+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:19:57.183459+00:00",
       "repo_id": 1368948291,
       "file_cursor": 0,
       "failed_fingerprints": {
@@ -11947,10 +11947,10 @@
           "url": "https://github.com/rhansdar-coder/ruido/blob/f2aae05d5c526dca53efbc09574ac189fce75202/docs/TOKEN.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:45.529090+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:19:58.133864+00:00",
       "repo_id": 1368937026,
-      "file_cursor": 0,
+      "file_cursor": 8,
       "failed_fingerprints": {
         "c9aca7ddf79b85ae598c561fa4b36d527585c5c2f84fc007f0e6fe076b65c2f7": 3
       },
@@ -11971,8 +11971,8 @@
           "url": "https://github.com/okhaimie-dev/emissary/blob/481f16e79ac238f8094ab354b60fe4f77ddc53d7/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:46.598573+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:19:59.207209+00:00",
       "repo_id": 1369087611,
       "file_cursor": 0,
       "failed_fingerprints": {
@@ -11995,8 +11995,8 @@
           "url": "https://github.com/mamadmisaghi/Zecrelay/blob/b446e01568c5dc5cc6a7287148f1c7d744fdb428/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:47.788886+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:00.262443+00:00",
       "repo_id": 1391487586,
       "file_cursor": 0,
       "failed_fingerprints": {
@@ -12034,8 +12034,8 @@
           "url": "https://github.com/0scan/zakura-grpc/blob/a1ac864a764d356e7a7e9e747a2aa5c518258ddc/examples/typescript/README.md"
         }
       },
-      "next_check_at": "2026-12-06T18:00:00+00:00",
-      "last_check_at": "2026-12-06T17:05:48.814008+00:00",
+      "next_check_at": "2026-12-07T00:00:00+00:00",
+      "last_check_at": "2026-12-06T23:20:01.323250+00:00",
       "repo_id": 1391914433,
       "file_cursor": 0,
       "failed_fingerprints": {
@@ -12055,7 +12055,7 @@
       "next_check_at": null
     }
   },
-  "last_collect_at": "2026-12-06T17:07:36.269066+00:00",
+  "last_collect_at": "2026-12-06T23:21:44.198751+00:00",
   "last_errors": [
     "zcg:5577254752: HTTP Error 404: Not Found: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/issues/issues#get-an-issue\",\"status\":\"404\"}",
     "zcg:5494790128: HTTP Error 404: Not Found: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/issues/issues#get-an-issue\",\"status\":\"404\"}"
