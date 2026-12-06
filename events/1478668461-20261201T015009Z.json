@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T01:47:08Z",
+    "description": "Gasless EIP-3009 (x402) buyer agent & relayer CLI for Stoa Agent Services on Robinhood Chain",
+    "detected_at": "2026-12-01T01:50:09Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "itsolaph/stoa-x402-agent",
+    "homepage": null,
+    "html_url": "https://github.com/itsolaph/stoa-x402-agent",
+    "pushed_at": "2026-12-01T01:47:14Z",
+    "repo_id": 1478668461,
+    "score": 7,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
