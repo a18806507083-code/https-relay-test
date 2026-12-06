@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-11-28T19:22:46Z",
+    "detected_at": "2026-11-28T19:23:15Z",
+    "display": "kritarth1107/pockethunter",
+    "key": "repo:1475926179",
+    "metadata": {
+      "description": "Pen-drive cryptocurrency forensics for Windows and Linux: collect crypto evidence without installing anything, analyse it on the investigator's PC.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "kritarth1107/pockethunter",
+      "homepage": null,
+      "pushed_at": "2026-11-28T19:22:52Z",
+      "tech_signals": [
+        "wallet/payment",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1475926179,
+    "url": "https://github.com/kritarth1107/pockethunter"
+  },
+  "schema": "zcash-fast-event/1"
+}
