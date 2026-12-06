@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T18:08:01Z",
+    "description": "Guides for agents, merchants, data and data providers on Aphrodel",
+    "detected_at": "2026-11-29T18:11:48Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663"
+    ],
+    "full_name": "aphrodelme/docs",
+    "homepage": "https://aphrodel.me",
+    "html_url": "https://github.com/aphrodelme/docs",
+    "pushed_at": "2026-11-29T18:08:11Z",
+    "repo_id": 1476917244,
+    "score": 10,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
