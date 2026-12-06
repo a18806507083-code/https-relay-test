@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T20:46:13Z",
+    "detected_at": "2026-12-01T20:51:10Z",
+    "display": "devfola/zcash-wallet-spendability",
+    "key": "repo:1479863053",
+    "metadata": {
+      "description": "Tests whether Zcash wallets can spend transparent deposits from v5 and v6 transactions. Includes a Zebra regtest pilot for ShapeShift and zecd, plus an offline verifier for the recorded payments.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "devfola/zcash-wallet-spendability",
+      "homepage": null,
+      "pushed_at": "2026-12-01T20:48:36Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1479863053,
+    "url": "https://github.com/devfola/zcash-wallet-spendability"
+  },
+  "schema": "zcash-fast-event/1"
+}
