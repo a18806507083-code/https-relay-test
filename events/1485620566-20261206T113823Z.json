@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T10:01:25Z",
+    "description": "Public signs on Robinhood Chain, each with the link that proves it. Post-quantum signed verdicts and hourly anchors (ML-DSA-65 + SLH-DSA).",
+    "detected_at": "2026-12-06T11:38:23Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH Blockscout"
+    ],
+    "full_name": "auspexagent/auspex",
+    "homepage": "https://auspexagent.com",
+    "html_url": "https://github.com/auspexagent/auspex",
+    "pushed_at": "2026-12-06T11:04:43Z",
+    "repo_id": 1485620566,
+    "score": 10,
+    "tech_signals": [
+      "RWA/stock",
+      "Oracle",
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
