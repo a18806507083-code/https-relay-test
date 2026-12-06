@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T17:37:09Z",
+    "description": null,
+    "detected_at": "2026-12-06T19:29:13Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "safequantcrypto-bot/safequantcrypto-bot",
+    "homepage": null,
+    "html_url": "https://github.com/safequantcrypto-bot/safequantcrypto-bot",
+    "pushed_at": "2026-12-06T19:24:25Z",
+    "repo_id": 1486044257,
+    "score": 6,
+    "tech_signals": [
+      "Agent/MCP",
+      "Launchpad"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
