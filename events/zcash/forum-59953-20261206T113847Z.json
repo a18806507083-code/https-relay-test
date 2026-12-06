@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T08:07:35.970Z",
+    "detected_at": "2026-12-06T11:38:47Z",
+    "display": "59953 Why is ZODL censoring coinholder voting for Quantum upgrades?",
+    "key": "forum:59953",
+    "metadata": {
+      "category_id": 25,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "why-is-zodl-censoring-coinholder-voting-for-quantum-upgrades",
+      "title": "Why is ZODL censoring coinholder voting for Quantum upgrades?",
+      "topic_id": 59953
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59953,
+    "url": "https://forum.zcashcommunity.com/t/why-is-zodl-censoring-coinholder-voting-for-quantum-upgrades/59953"
+  },
+  "schema": "zcash-fast-event/1"
+}
