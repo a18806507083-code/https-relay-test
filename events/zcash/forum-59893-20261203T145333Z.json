@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T14:33:13.387Z",
+    "detected_at": "2026-12-03T14:53:33Z",
+    "display": "59893 Delta Execution Arguments: Adding programmability to Zcash, now formally verified!",
+    "key": "forum:59893",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "delta-execution-arguments-adding-programmability-to-zcash-now-formally-verified",
+      "title": "Delta Execution Arguments: Adding programmability to Zcash, now formally verified!",
+      "topic_id": 59893
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59893,
+    "url": "https://forum.zcashcommunity.com/t/delta-execution-arguments-adding-programmability-to-zcash-now-formally-verified/59893"
+  },
+  "schema": "zcash-fast-event/1"
+}
