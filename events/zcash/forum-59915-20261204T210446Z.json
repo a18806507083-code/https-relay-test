@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-04T21:04:53.471Z",
+    "detected_at": "2026-12-04T21:04:46Z",
+    "display": "59915 Zcash’s Transition to Post-Quantum Security",
+    "key": "forum:59915",
+    "metadata": {
+      "category_id": 23,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zcash-s-transition-to-post-quantum-security",
+      "title": "Zcash’s Transition to Post-Quantum Security",
+      "topic_id": 59915
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59915,
+    "url": "https://forum.zcashcommunity.com/t/zcash-s-transition-to-post-quantum-security/59915"
+  },
+  "schema": "zcash-fast-event/1"
+}
