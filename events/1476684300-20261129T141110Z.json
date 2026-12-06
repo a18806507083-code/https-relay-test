@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T14:03:12Z",
+    "description": "TypeScript SDK, GPU hardware normalizer, OpenAPI 3.1 schema, and deterministic compute rental calculator for LATENS Agent API v1",
+    "detected_at": "2026-11-29T14:11:10Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663"
+    ],
+    "full_name": "LatensRbh/latens-sdk",
+    "homepage": "https://latens.trade/docs",
+    "html_url": "https://github.com/LatensRbh/latens-sdk",
+    "pushed_at": "2026-11-29T14:03:38Z",
+    "repo_id": 1476684300,
+    "score": 10,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
