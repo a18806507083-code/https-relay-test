@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T21:27:38Z",
+    "detected_at": "2026-12-02T21:43:26Z",
+    "display": "aswanthbabu01/top-10-crypto-market-monitor",
+    "key": "repo:1481319681",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "aswanthbabu01/top-10-crypto-market-monitor",
+      "homepage": null,
+      "pushed_at": "2026-12-02T21:38:15Z",
+      "tech_signals": [
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1481319681,
+    "url": "https://github.com/aswanthbabu01/top-10-crypto-market-monitor"
+  },
+  "schema": "zcash-fast-event/1"
+}
