@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T12:33:59.532Z",
+    "detected_at": "2026-12-06T19:29:33Z",
+    "display": "59956 Grant Application - zip321-kit: ZIP-321 payment URI library and web tool (EN + Bahasa Indonesia)",
+    "key": "forum:59956",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-zip321-kit-zip-321-payment-uri-library-and-web-tool-en-bahasa-indonesia",
+      "title": "Grant Application - zip321-kit: ZIP-321 payment URI library and web tool (EN + Bahasa Indonesia)",
+      "topic_id": 59956
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59956,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-zip321-kit-zip-321-payment-uri-library-and-web-tool-en-bahasa-indonesia/59956"
+  },
+  "schema": "zcash-fast-event/1"
+}
