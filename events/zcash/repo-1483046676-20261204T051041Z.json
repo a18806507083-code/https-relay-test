@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-04T05:02:37Z",
+    "detected_at": "2026-12-04T05:10:41Z",
+    "display": "nyapicom/fhe-demo",
+    "key": "repo:1483046676",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "nyapicom/fhe-demo",
+      "homepage": null,
+      "pushed_at": "2026-12-04T05:04:23Z",
+      "tech_signals": [
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1483046676,
+    "url": "https://github.com/nyapicom/fhe-demo"
+  },
+  "schema": "zcash-fast-event/1"
+}
