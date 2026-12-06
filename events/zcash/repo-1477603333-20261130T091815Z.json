@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-11-30T08:59:29Z",
+    "detected_at": "2026-11-30T09:18:15Z",
+    "display": "FENGJIA666/breadthline",
+    "key": "repo:1477603333",
+    "metadata": {
+      "description": "A 25-asset crypto market attribution desk built with CoinMarketCap data.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "FENGJIA666/breadthline",
+      "homepage": null,
+      "pushed_at": "2026-11-30T08:59:39Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1477603333,
+    "url": "https://github.com/FENGJIA666/breadthline"
+  },
+  "schema": "zcash-fast-event/1"
+}
