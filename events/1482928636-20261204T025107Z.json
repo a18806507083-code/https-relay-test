@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-04T02:34:01Z",
+    "description": null,
+    "detected_at": "2026-12-04T02:51:07Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet 46630"
+    ],
+    "full_name": "davidaimgmt-cyber/nexoura-sdk",
+    "homepage": null,
+    "html_url": "https://github.com/davidaimgmt-cyber/nexoura-sdk",
+    "pushed_at": "2026-12-04T02:46:55Z",
+    "repo_id": 1482928636,
+    "score": 13,
+    "tech_signals": [
+      "Uniswap",
+      "Hook",
+      "Oracle",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
