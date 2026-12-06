@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-11-30T15:10:10.401Z",
+    "detected_at": "2026-11-30T15:13:53Z",
+    "display": "59793 RFC: Shielded Dollar Protocol, a design for private dollars and shielded DeFi on Zcash",
+    "key": "forum:59793",
+    "metadata": {
+      "category_id": 24,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "rfc-shielded-dollar-protocol-a-design-for-private-dollars-and-shielded-defi-on-zcash",
+      "title": "RFC: Shielded Dollar Protocol, a design for private dollars and shielded DeFi on Zcash",
+      "topic_id": 59793
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59793,
+    "url": "https://forum.zcashcommunity.com/t/rfc-shielded-dollar-protocol-a-design-for-private-dollars-and-shielded-defi-on-zcash/59793"
+  },
+  "schema": "zcash-fast-event/1"
+}
