@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-11-30T16:46:29Z",
+    "description": null,
+    "detected_at": "2026-11-30T16:49:25Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "keel-finance-rh/.github",
+    "homepage": null,
+    "html_url": "https://github.com/keel-finance-rh/.github",
+    "pushed_at": "2026-11-30T16:46:57Z",
+    "repo_id": 1478146267,
+    "score": 10,
+    "tech_signals": [
+      "Lending/Vault",
+      "Agent/MCP",
+      "Bridge",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
