@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T20:04:23Z",
+    "description": "KOL API for Solana and multichain \u2014 track 2,900+ KOL wallets and 3,000+ smart money wallets in real time on Solana, Ethereum, BNB Chain, Base and Robinhood Chain. REST, WebSocket, SDKs and MCP.",
+    "detected_at": "2026-12-03T20:16:19Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "CabalSpy/kol-api",
+    "homepage": "https://www.cabalspy.xyz/kol-api/",
+    "html_url": "https://github.com/CabalSpy/kol-api",
+    "pushed_at": "2026-12-03T20:04:29Z",
+    "repo_id": 1482626507,
+    "score": 7,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
