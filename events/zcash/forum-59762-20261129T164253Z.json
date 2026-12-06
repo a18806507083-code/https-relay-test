@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T16:37:23.353Z",
+    "detected_at": "2026-11-29T16:42:53Z",
+    "display": "59762 Grant Application - CertCheck-Zcash: certificates for Sapling spend-authorization verification",
+    "key": "forum:59762",
+    "metadata": {
+      "category_id": 33,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-certcheck-zcash-certificates-for-sapling-spend-authorization-verification",
+      "title": "Grant Application - CertCheck-Zcash: certificates for Sapling spend-authorization verification",
+      "topic_id": 59762
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59762,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-certcheck-zcash-certificates-for-sapling-spend-authorization-verification/59762"
+  },
+  "schema": "zcash-fast-event/1"
+}
