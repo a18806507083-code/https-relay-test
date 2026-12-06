@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-04T02:33:02Z",
+    "detected_at": "2026-12-04T02:39:28Z",
+    "display": "ryansgao/x.com-zec",
+    "key": "repo:1482927814",
+    "metadata": {
+      "description": "Pay ZEC to an X handle: Zcash payment links sealed so only one X account can claim them. Prototype (Blockchain at Berkeley).",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "librustzcash"
+      ],
+      "full_name": "ryansgao/x.com-zec",
+      "homepage": null,
+      "pushed_at": "2026-12-04T02:33:33Z",
+      "tech_signals": [
+        "wallet/payment",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1482927814,
+    "url": "https://github.com/ryansgao/x.com-zec"
+  },
+  "schema": "zcash-fast-event/1"
+}
