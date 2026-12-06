@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-04T19:10:54Z",
+    "detected_at": "2026-12-04T19:14:09Z",
+    "display": "LazaroQueiroz/trd-lab",
+    "key": "repo:1483910152",
+    "metadata": {
+      "description": "Blockchain do zero em Python (PoW, PoS, PBFT) e DApp de certificados em Solidity, cobrindo a ementa da TECC 1411388 (UFCG)",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "LazaroQueiroz/trd-lab",
+      "homepage": null,
+      "pushed_at": "2026-12-04T19:11:01Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1483910152,
+    "url": "https://github.com/LazaroQueiroz/trd-lab"
+  },
+  "schema": "zcash-fast-event/1"
+}
