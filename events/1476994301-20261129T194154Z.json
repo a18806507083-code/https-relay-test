@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T19:39:35Z",
+    "description": "Check the Calyx Shield deployment on Robinhood Chain (4663) against its source",
+    "detected_at": "2026-11-29T19:41:54Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "calyxmarkets/verify",
+    "homepage": "https://calyx.markets",
+    "html_url": "https://github.com/calyxmarkets/verify",
+    "pushed_at": "2026-11-29T19:39:41Z",
+    "repo_id": 1476994301,
+    "score": 7,
+    "tech_signals": [
+      "Derivatives"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
