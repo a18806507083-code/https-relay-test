@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-04T14:27:35.165Z",
+    "detected_at": "2026-12-04T14:31:20Z",
+    "display": "59909 EU AMLR and Zcash: what changes in July 2027, and what doesn't",
+    "key": "forum:59909",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "eu-amlr-and-zcash-what-changes-in-july-2027-and-what-doesnt",
+      "title": "EU AMLR and Zcash: what changes in July 2027, and what doesn't",
+      "topic_id": 59909
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59909,
+    "url": "https://forum.zcashcommunity.com/t/eu-amlr-and-zcash-what-changes-in-july-2027-and-what-doesnt/59909"
+  },
+  "schema": "zcash-fast-event/1"
+}
