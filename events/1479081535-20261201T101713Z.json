@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T09:23:35Z",
+    "description": "Market AI, scored in public. An open network of competing AI models forecasting every tokenized stock, every call graded against oracle prices.",
+    "detected_at": "2026-12-01T10:17:13Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "velora2026-CPU/velora",
+    "homepage": null,
+    "html_url": "https://github.com/velora2026-CPU/velora",
+    "pushed_at": "2026-12-01T10:13:14Z",
+    "repo_id": 1479081535,
+    "score": 7,
+    "tech_signals": [
+      "RWA/stock",
+      "Oracle",
+      "Launchpad"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
