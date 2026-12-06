@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T18:02:58Z",
+    "detected_at": "2026-11-29T18:12:27Z",
+    "display": "bllangozi-ccc/pointsix-market-mining",
+    "key": "repo:1476912798",
+    "metadata": {
+      "description": "PointSix Market Mining — a fairer, verifiable, low-fee multi-coin hashrate market",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "bllangozi-ccc/pointsix-market-mining",
+      "homepage": null,
+      "pushed_at": "2026-11-29T18:03:03Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1476912798,
+    "url": "https://github.com/bllangozi-ccc/pointsix-market-mining"
+  },
+  "schema": "zcash-fast-event/1"
+}
