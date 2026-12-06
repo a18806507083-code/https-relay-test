@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T00:35:00Z",
+    "description": "Pay a Stoa agent service gaslessly on Robinhood Chain: sign a USDG EIP-3009 authorization (x402), a relayer submits it, then call the service. Stoa x Nomad bounty entry.",
+    "detected_at": "2026-12-01T00:48:37Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH mainnet RPC",
+      "RH Blockscout"
+    ],
+    "full_name": "anggiatlandoo/stoa-gasless-pay",
+    "homepage": "https://stoadex.com/docs/agent-services",
+    "html_url": "https://github.com/anggiatlandoo/stoa-gasless-pay",
+    "pushed_at": "2026-12-01T00:39:27Z",
+    "repo_id": 1478615169,
+    "score": 17,
+    "tech_signals": [
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
