@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T16:39:22Z",
+    "description": "Private perps on Robinhood Chain. Zero-knowledge proofs (Noir/UltraHonk) made in the browser, shielded USDG pool.",
+    "detected_at": "2026-12-01T16:43:53Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "xenonitetrade/xenonite",
+    "homepage": "https://xenonite.trade",
+    "html_url": "https://github.com/xenonitetrade/xenonite",
+    "pushed_at": "2026-12-01T16:40:50Z",
+    "repo_id": 1479592104,
+    "score": 10,
+    "tech_signals": [
+      "Oracle",
+      "Lending/Vault",
+      "Derivatives",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
