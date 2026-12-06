@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T07:50:22.798Z",
+    "detected_at": "2026-12-06T11:38:47Z",
+    "display": "59952 ZODL's Position on the Independent Coinholder Poll",
+    "key": "forum:59952",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster",
+        "Frequent Poster",
+        "Frequent Poster",
+        "Recent Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "zodls-position-on-the-independent-coinholder-poll",
+      "title": "ZODL's Position on the Independent Coinholder Poll",
+      "topic_id": 59952
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59952,
+    "url": "https://forum.zcashcommunity.com/t/zodls-position-on-the-independent-coinholder-poll/59952"
+  },
+  "schema": "zcash-fast-event/1"
+}
