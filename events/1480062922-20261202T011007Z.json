@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T01:00:43Z",
+    "description": "AI risk agent for tokenized-stock lending on Robinhood Chain: watches health factor, off-hours premium vs last close, and liquidation distance, then defends positions from a pre-funded reserve.",
+    "detected_at": "2026-12-02T01:10:07Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet RPC",
+      "RH testnet 46630"
+    ],
+    "full_name": "museweilejing923/stocktoken-sentinel",
+    "homepage": null,
+    "html_url": "https://github.com/museweilejing923/stocktoken-sentinel",
+    "pushed_at": "2026-12-02T01:00:54Z",
+    "repo_id": 1480062922,
+    "score": 17,
+    "tech_signals": [
+      "RWA/stock",
+      "Oracle",
+      "Lending/Vault",
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
