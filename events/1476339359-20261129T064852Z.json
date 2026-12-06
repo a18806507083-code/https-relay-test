@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T06:45:37Z",
+    "description": "GPU prices across clouds and pay-per-output AI, paid in USDG over x402 on Robinhood Chain. Public API, MCP and examples.",
+    "detected_at": "2026-11-29T06:48:52Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "runtensorgrid/tensorgrid",
+    "homepage": "https://docs.tensorgrid.run",
+    "html_url": "https://github.com/runtensorgrid/tensorgrid",
+    "pushed_at": "2026-11-29T06:45:55Z",
+    "repo_id": 1476339359,
+    "score": 7,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
