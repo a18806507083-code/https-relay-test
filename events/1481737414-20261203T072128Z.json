@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T06:26:00Z",
+    "description": null,
+    "detected_at": "2026-12-03T07:21:28Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH mainnet RPC"
+    ],
+    "full_name": "leonfancy/robbinmain-mev",
+    "homepage": null,
+    "html_url": "https://github.com/leonfancy/robbinmain-mev",
+    "pushed_at": "2026-12-03T07:18:21Z",
+    "repo_id": 1481737414,
+    "score": 17,
+    "tech_signals": [
+      "Morpho",
+      "Uniswap",
+      "Hook",
+      "RWA/stock",
+      "Lending/Vault",
+      "Launchpad",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
