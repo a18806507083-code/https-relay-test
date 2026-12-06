@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T01:23:35Z",
+    "description": "Pay a Stoa agent service gaslessly with USDG via x402 / EIP-3009 on Robinhood Chain",
+    "detected_at": "2026-12-01T01:32:29Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663"
+    ],
+    "full_name": "GHEA12/stoa-gasless-usdg-payment",
+    "homepage": null,
+    "html_url": "https://github.com/GHEA12/stoa-gasless-usdg-payment",
+    "pushed_at": "2026-12-01T01:25:16Z",
+    "repo_id": 1478650810,
+    "score": 10,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
