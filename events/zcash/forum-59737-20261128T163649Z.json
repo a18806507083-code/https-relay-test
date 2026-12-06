@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-11-28T16:32:08.873Z",
+    "detected_at": "2026-11-28T16:36:49Z",
+    "display": "59737 Zcash Grant Accountability Tracker — Weekly Reports",
+    "key": "forum:59737",
+    "metadata": {
+      "category_id": 7,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zcash-grant-accountability-tracker-weekly-reports",
+      "title": "Zcash Grant Accountability Tracker — Weekly Reports",
+      "topic_id": 59737
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59737,
+    "url": "https://forum.zcashcommunity.com/t/zcash-grant-accountability-tracker-weekly-reports/59737"
+  },
+  "schema": "zcash-fast-event/1"
+}
