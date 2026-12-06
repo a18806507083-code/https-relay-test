@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T01:30:12Z",
+    "description": "Pump Fun Alternative: Launchpad or Exchange? Fees per Trade, Graduation Rules, and Who Should Skip Launching Altogether",
+    "detected_at": "2026-11-29T01:35:45Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "iqe2717/pump-fun-launchpad-fees",
+    "homepage": "",
+    "html_url": "https://github.com/iqe2717/pump-fun-launchpad-fees",
+    "pushed_at": "2026-11-29T01:30:30Z",
+    "repo_id": 1476153917,
+    "score": 9,
+    "tech_signals": [
+      "RWA/stock",
+      "Launchpad",
+      "Derivatives"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
