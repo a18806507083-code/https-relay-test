@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T12:20:28Z",
+    "detected_at": "2026-12-02T12:21:30Z",
+    "display": "luigi9097-cmd/sovietic-extraction-zombie",
+    "key": "repo:1480694475",
+    "metadata": {
+      "description": "Sparatutto di sopravvivenza con zombie in una citta' sovietica, stile cartoon, multiplayer. Gratis per Windows. Di Ciulla Studio Games.",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "luigi9097-cmd/sovietic-extraction-zombie",
+      "homepage": null,
+      "pushed_at": "2026-12-02T12:20:54Z",
+      "tech_signals": [
+        "node/indexer",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1480694475,
+    "url": "https://github.com/luigi9097-cmd/sovietic-extraction-zombie"
+  },
+  "schema": "zcash-fast-event/1"
+}
