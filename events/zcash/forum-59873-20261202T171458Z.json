@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T17:06:04.816Z",
+    "detected_at": "2026-12-02T17:14:58Z",
+    "display": "59873 ZCG just became a finite fund, what does the 2026 data say we need to change?",
+    "key": "forum:59873",
+    "metadata": {
+      "category_id": 25,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zcg-just-became-a-finite-fund-what-does-the-2026-data-say-we-need-to-change",
+      "title": "ZCG just became a finite fund, what does the 2026 data say we need to change?",
+      "topic_id": 59873
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59873,
+    "url": "https://forum.zcashcommunity.com/t/zcg-just-became-a-finite-fund-what-does-the-2026-data-say-we-need-to-change/59873"
+  },
+  "schema": "zcash-fast-event/1"
+}
