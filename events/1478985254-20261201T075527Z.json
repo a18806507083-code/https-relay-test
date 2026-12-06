@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T07:51:50Z",
+    "description": "AETHER-CORE: four-agent on-chain intelligence for Solana, Base, Ethereum and Robinhood Chain. Web terminal, CLI and MCP server.",
+    "detected_at": "2026-12-01T07:55:27Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "aethercore-ai/aether",
+    "homepage": "https://aether.203-194-113-116.sslip.io",
+    "html_url": "https://github.com/aethercore-ai/aether",
+    "pushed_at": "2026-12-01T07:52:07Z",
+    "repo_id": 1478985254,
+    "score": 8,
+    "tech_signals": [
+      "RWA/stock",
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
