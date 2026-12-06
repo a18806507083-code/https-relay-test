@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-11-30T05:35:30Z",
+    "description": null,
+    "detected_at": "2026-11-30T05:53:54Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "bystray/cryptanbaleen",
+    "homepage": null,
+    "html_url": "https://github.com/bystray/cryptanbaleen",
+    "pushed_at": "2026-11-30T05:50:41Z",
+    "repo_id": 1477411589,
+    "score": 7,
+    "tech_signals": [
+      "Uniswap"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
