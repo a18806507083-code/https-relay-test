@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T03:47:03.817Z",
+    "detected_at": "2026-12-01T03:53:28Z",
+    "display": "59825 Grant Application - Speeding up and Formally Verifiying the Nym Mixnet: Harder, Better, Faster, Stronger",
+    "key": "forum:59825",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-speeding-up-and-formally-verifiying-the-nym-mixnet-harder-better-faster-stronger",
+      "title": "Grant Application - Speeding up and Formally Verifiying the Nym Mixnet: Harder, Better, Faster, Stronger",
+      "topic_id": 59825
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59825,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-speeding-up-and-formally-verifiying-the-nym-mixnet-harder-better-faster-stronger/59825"
+  },
+  "schema": "zcash-fast-event/1"
+}
