@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T18:45:57Z",
+    "description": "RobinHood Chain Bundler Bot: Community-Friendly Desktop Tool with Rich Features",
+    "detected_at": "2026-12-06T19:29:13Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "nishadkamal143-afk/robinhood-chain-bundler-bot",
+    "homepage": null,
+    "html_url": "https://github.com/nishadkamal143-afk/robinhood-chain-bundler-bot",
+    "pushed_at": "2026-12-06T18:47:44Z",
+    "repo_id": 1486108731,
+    "score": 6,
+    "tech_signals": [
+      "Launchpad",
+      "Derivatives"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
