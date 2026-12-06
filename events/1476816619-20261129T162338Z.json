@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T16:18:14Z",
+    "description": "Mad Check on Robinhood Chain \u2014 ERC-8004 #26,409 \u00b7 26,308 agents graded \u00b7 witness ledger anchored daily \u00b7 MCP door",
+    "detected_at": "2026-11-29T16:23:38Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663"
+    ],
+    "full_name": "madcheck/mad-check-robinhood",
+    "homepage": null,
+    "html_url": "https://github.com/madcheck/mad-check-robinhood",
+    "pushed_at": "2026-11-29T16:18:22Z",
+    "repo_id": 1476816619,
+    "score": 11,
+    "tech_signals": [
+      "Morpho",
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
