@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T11:35:48Z",
+    "detected_at": "2026-12-03T11:43:45Z",
+    "display": "wadezigh96/QBC",
+    "key": "repo:1482052158",
+    "metadata": {
+      "description": "QBC — post-quantum vault and authorization layer for BNB New L1",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "wadezigh96/QBC",
+      "homepage": null,
+      "pushed_at": "2026-12-03T11:43:39Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1482052158,
+    "url": "https://github.com/wadezigh96/QBC"
+  },
+  "schema": "zcash-fast-event/1"
+}
