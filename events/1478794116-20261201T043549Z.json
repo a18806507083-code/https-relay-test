@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T04:23:38Z",
+    "description": "Gasless EIP-3009 USDG payments for Stoa agent services on Robinhood Chain (Stoa x Nomad bounty)",
+    "detected_at": "2026-12-01T04:35:49Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH Blockscout"
+    ],
+    "full_name": "sarjitos/stoa-gasless-agent",
+    "homepage": null,
+    "html_url": "https://github.com/sarjitos/stoa-gasless-agent",
+    "pushed_at": "2026-12-01T04:23:45Z",
+    "repo_id": 1478794116,
+    "score": 10,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
