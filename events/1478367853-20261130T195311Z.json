@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-11-30T19:50:22Z",
+    "description": null,
+    "detected_at": "2026-11-30T19:53:11Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH Blockscout"
+    ],
+    "full_name": "AZERINVEST/stoa-gasless-agent",
+    "homepage": null,
+    "html_url": "https://github.com/AZERINVEST/stoa-gasless-agent",
+    "pushed_at": "2026-11-30T19:51:04Z",
+    "repo_id": 1478367853,
+    "score": 13,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
