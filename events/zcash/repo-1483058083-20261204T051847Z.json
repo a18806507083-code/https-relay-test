@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-04T05:17:09Z",
+    "detected_at": "2026-12-04T05:18:47Z",
+    "display": "haishmg/zec-nanos-sweep",
+    "key": "repo:1483058083",
+    "metadata": {
+      "description": "Sweep transparent ZEC from an original Ledger Nano S (Zcash app 2.4.2) when Ledger Wallet/Live and Zkool fail. ZIP-244 v5, NU7-ready, seed stays on the device.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "haishmg/zec-nanos-sweep",
+      "homepage": null,
+      "pushed_at": "2026-12-04T05:17:23Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1483058083,
+    "url": "https://github.com/haishmg/zec-nanos-sweep"
+  },
+  "schema": "zcash-fast-event/1"
+}
