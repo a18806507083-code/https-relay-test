@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T22:27:36.793Z",
+    "detected_at": "2026-12-01T22:31:27Z",
+    "display": "59850 Grant Application - Zcash Wallet Spendability Test Kit",
+    "key": "forum:59850",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-zcash-wallet-spendability-test-kit",
+      "title": "Grant Application - Zcash Wallet Spendability Test Kit",
+      "topic_id": 59850
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59850,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-zcash-wallet-spendability-test-kit/59850"
+  },
+  "schema": "zcash-fast-event/1"
+}
