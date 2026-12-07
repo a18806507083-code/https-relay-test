@@ -1,0 +1,18 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T23:37:11Z",
+    "detected_at": "2026-12-07T01:23:35Z",
+    "display": "#625 Grant Application - zecwear: watch-only Zcash companion for Wear OS",
+    "key": "zcg:6834639231",
+    "metadata": {
+      "author": "acxxcxx",
+      "issue_number": 625,
+      "labels": [],
+      "title": "Grant Application - zecwear: watch-only Zcash companion for Wear OS"
+    },
+    "source": "ZCG_NEW_ISSUE",
+    "stable_id": 6834639231,
+    "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/625"
+  },
+  "schema": "zcash-fast-event/1"
+}
