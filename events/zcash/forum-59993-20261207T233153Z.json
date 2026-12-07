@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-07T20:38:11.308Z",
+    "detected_at": "2026-12-07T23:31:53Z",
+    "display": "59993 ZecHub 2027",
+    "key": "forum:59993",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zechub-2027",
+      "title": "ZecHub 2027",
+      "topic_id": 59993
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59993,
+    "url": "https://forum.zcashcommunity.com/t/zechub-2027/59993"
+  },
+  "schema": "zcash-fast-event/1"
+}
