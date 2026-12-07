@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-07T09:58:24Z",
+  "last_run_at": "2026-12-07T23:31:53Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-07T00:53:35Z",
+      "cutoff": "2026-12-07T09:28:24Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-07T00:53:35Z",
-      "matches": 0,
+      "cutoff": "2026-12-07T09:28:24Z",
+      "matches": 4,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-07T00:53:35Z",
-      "matches": 3,
+      "cutoff": "2026-12-07T09:28:24Z",
+      "matches": 7,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-07T00:53:35Z",
-      "matches": 0,
+      "cutoff": "2026-12-07T09:28:24Z",
+      "matches": 4,
       "status": "PASS"
     }
   },
@@ -4597,6 +4597,38 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4917",
       "first_seen_at": "2026-12-07T01:23:35Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:59981": {
+      "created_at": "2026-12-07T14:01:51.145Z",
+      "display": "59981 Grant Application - Mosaec: borrow against ZEC without liquidation",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4938",
+      "first_seen_at": "2026-12-07T23:31:53Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:59982": {
+      "created_at": "2026-12-07T15:41:51.579Z",
+      "display": "59982 Zcash Wallet Adapter — Milestones 2–6 Completion Report and Funding Request",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4937",
+      "first_seen_at": "2026-12-07T23:31:53Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:59985": {
+      "created_at": "2026-12-07T16:59:20.042Z",
+      "display": "59985 Grant Application - Mitsu 3D PUF: Zero-Power Tamper-Responsive Hardware Cold Storage Core (<$2 BOM)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4935",
+      "first_seen_at": "2026-12-07T23:31:53Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:59993": {
+      "created_at": "2026-12-07T20:38:11.308Z",
+      "display": "59993 ZecHub 2027",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4927",
+      "first_seen_at": "2026-12-07T23:31:53Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -14903,6 +14935,46 @@
       "first_seen_at": "2026-12-07T09:58:24Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1487448254": {
+      "created_at": "2026-12-07T18:26:18Z",
+      "display": "Stylenecy/allpaid",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4934",
+      "first_seen_at": "2026-12-07T23:31:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1487450409": {
+      "created_at": "2026-12-07T18:28:20Z",
+      "display": "Stylenecy/Stylenexy",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4933",
+      "first_seen_at": "2026-12-07T23:31:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1487478828": {
+      "created_at": "2026-12-07T18:54:30Z",
+      "display": "Blackholesurfer/wild-coach",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4932",
+      "first_seen_at": "2026-12-07T23:31:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1487483132": {
+      "created_at": "2026-12-07T18:58:38Z",
+      "display": "Sayanjzk/ZecRequest",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4931",
+      "first_seen_at": "2026-12-07T23:31:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1487526903": {
+      "created_at": "2026-12-07T19:41:15Z",
+      "display": "valargroup/pq-fuzz",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4929",
+      "first_seen_at": "2026-12-07T23:31:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -16406,14 +16478,38 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4918",
       "first_seen_at": "2026-12-07T01:23:35Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:6850205822": {
+      "created_at": "2026-12-07T15:55:37Z",
+      "display": "#627 Grant Application - Mitsu 3D PUF: Zero-Power Tamper-Responsive Hardware Cold Storage Core (<$2 BOM)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4936",
+      "first_seen_at": "2026-12-07T23:31:53Z",
+      "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:6854127039": {
+      "created_at": "2026-12-07T19:10:56Z",
+      "display": "#628 Changerella — Expanding Shielded Zcash Adoption Through Cross-Chain Swaps",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4930",
+      "first_seen_at": "2026-12-07T23:31:53Z",
+      "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:6855400106": {
+      "created_at": "2026-12-07T20:23:43Z",
+      "display": "#629 Grant Application - ZecHub 2027",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4928",
+      "first_seen_at": "2026-12-07T23:31:53Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-07T09:58:24Z",
-    "forum": "2026-12-07T09:58:24Z",
-    "github": "2026-12-07T09:58:24Z",
-    "zcg": "2026-12-07T09:58:24Z"
+    "fixed_orgs": "2026-12-07T23:31:53Z",
+    "forum": "2026-12-07T23:31:53Z",
+    "github": "2026-12-07T23:31:53Z",
+    "zcg": "2026-12-07T23:31:53Z"
   }
 }
