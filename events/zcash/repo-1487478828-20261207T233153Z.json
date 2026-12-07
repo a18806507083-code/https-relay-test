@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-07T18:54:30Z",
+    "detected_at": "2026-12-07T23:31:53Z",
+    "display": "Blackholesurfer/wild-coach",
+    "key": "repo:1487478828",
+    "metadata": {
+      "description": "Local macOS overlay for Hearthstone: reads the game log and suggests one play per turn",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Blackholesurfer/wild-coach",
+      "homepage": null,
+      "pushed_at": "2026-12-07T19:26:17Z",
+      "tech_signals": [
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1487478828,
+    "url": "https://github.com/Blackholesurfer/wild-coach"
+  },
+  "schema": "zcash-fast-event/1"
+}
