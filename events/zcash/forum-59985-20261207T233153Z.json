@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-07T16:59:20.042Z",
+    "detected_at": "2026-12-07T23:31:53Z",
+    "display": "59985 Grant Application - Mitsu 3D PUF: Zero-Power Tamper-Responsive Hardware Cold Storage Core (<$2 BOM)",
+    "key": "forum:59985",
+    "metadata": {
+      "category_id": 33,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "grant-application-mitsu-3d-puf-zero-power-tamper-responsive-hardware-cold-storage-core-2-bom",
+      "title": "Grant Application - Mitsu 3D PUF: Zero-Power Tamper-Responsive Hardware Cold Storage Core (<$2 BOM)",
+      "topic_id": 59985
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59985,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-mitsu-3d-puf-zero-power-tamper-responsive-hardware-cold-storage-core-2-bom/59985"
+  },
+  "schema": "zcash-fast-event/1"
+}
