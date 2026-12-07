@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T22:38:27Z",
+    "detected_at": "2026-12-07T01:23:35Z",
+    "display": "nextsigner/turf",
+    "key": "repo:1486291303",
+    "metadata": {
+      "description": "Juego multijugador de carreras de caballo para jugar en runik de nextsigner.",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "nextsigner/turf",
+      "homepage": null,
+      "pushed_at": "2026-12-07T01:21:30Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1486291303,
+    "url": "https://github.com/nextsigner/turf"
+  },
+  "schema": "zcash-fast-event/1"
+}
