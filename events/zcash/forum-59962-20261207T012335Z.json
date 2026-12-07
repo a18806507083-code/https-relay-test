@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T21:52:28.505Z",
+    "detected_at": "2026-12-07T01:23:35Z",
+    "display": "59962 Club Zcash Guayaquil: Our First Meetup",
+    "key": "forum:59962",
+    "metadata": {
+      "category_id": 10,
+      "posters": [
+        "Original Poster",
+        "Recent Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "club-zcash-guayaquil-our-first-meetup",
+      "title": "Club Zcash Guayaquil: Our First Meetup",
+      "topic_id": 59962
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59962,
+    "url": "https://forum.zcashcommunity.com/t/club-zcash-guayaquil-our-first-meetup/59962"
+  },
+  "schema": "zcash-fast-event/1"
+}
