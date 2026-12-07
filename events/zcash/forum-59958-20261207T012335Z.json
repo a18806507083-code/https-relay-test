@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T19:54:39.010Z",
+    "detected_at": "2026-12-07T01:23:35Z",
+    "display": "59958 Real-World Zcash Adoption in Türkiye: Our Second Business Now Accepts $ZEC!",
+    "key": "forum:59958",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster",
+        "Recent Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "real-world-zcash-adoption-in-turkiye-our-second-business-now-accepts-zec",
+      "title": "Real-World Zcash Adoption in Türkiye: Our Second Business Now Accepts $ZEC!",
+      "topic_id": 59958
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59958,
+    "url": "https://forum.zcashcommunity.com/t/real-world-zcash-adoption-in-turkiye-our-second-business-now-accepts-zec/59958"
+  },
+  "schema": "zcash-fast-event/1"
+}
