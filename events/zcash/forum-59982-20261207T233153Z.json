@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-07T15:41:51.579Z",
+    "detected_at": "2026-12-07T23:31:53Z",
+    "display": "59982 Zcash Wallet Adapter — Milestones 2–6 Completion Report and Funding Request",
+    "key": "forum:59982",
+    "metadata": {
+      "category_id": 34,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "zcash-wallet-adapter-milestones-2-6-completion-report-and-funding-request",
+      "title": "Zcash Wallet Adapter — Milestones 2–6 Completion Report and Funding Request",
+      "topic_id": 59982
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59982,
+    "url": "https://forum.zcashcommunity.com/t/zcash-wallet-adapter-milestones-2-6-completion-report-and-funding-request/59982"
+  },
+  "schema": "zcash-fast-event/1"
+}
