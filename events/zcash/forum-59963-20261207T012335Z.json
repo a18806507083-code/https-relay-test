@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T23:55:12.792Z",
+    "detected_at": "2026-12-07T01:23:35Z",
+    "display": "59963 Grant Application - zecwear: watch-only Zcash companion for Wear OS",
+    "key": "forum:59963",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-zecwear-watch-only-zcash-companion-for-wear-os",
+      "title": "Grant Application - zecwear: watch-only Zcash companion for Wear OS",
+      "topic_id": 59963
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59963,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-zecwear-watch-only-zcash-companion-for-wear-os/59963"
+  },
+  "schema": "zcash-fast-event/1"
+}
