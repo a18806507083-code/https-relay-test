@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-08T08:29:24Z",
+  "last_run_at": "2026-12-08T20:42:46Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-07T23:01:53Z",
+      "cutoff": "2026-12-08T07:59:24Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-07T23:01:53Z",
-      "matches": 1,
+      "cutoff": "2026-12-08T07:59:24Z",
+      "matches": 3,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-07T23:01:53Z",
-      "matches": 6,
+      "cutoff": "2026-12-08T07:59:24Z",
+      "matches": 11,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-07T23:01:53Z",
-      "matches": 1,
+      "cutoff": "2026-12-08T07:59:24Z",
+      "matches": 0,
       "status": "PASS"
     }
   },
@@ -4637,6 +4637,30 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4945",
       "first_seen_at": "2026-12-08T08:29:24Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60013": {
+      "created_at": "2026-12-08T13:40:08.733Z",
+      "display": "60013 Zcash in Hong Kong?",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4956",
+      "first_seen_at": "2026-12-08T20:42:46Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60015": {
+      "created_at": "2026-12-08T15:00:07.599Z",
+      "display": "60015 Zcash Community Grants (ZCG) Meeting Minutes 12/8/2026",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4954",
+      "first_seen_at": "2026-12-08T20:42:46Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60017": {
+      "created_at": "2026-12-08T16:26:14.986Z",
+      "display": "60017 An open call for Zcash Foundation to Resign",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4952",
+      "first_seen_at": "2026-12-08T20:42:46Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -15031,6 +15055,78 @@
       "first_seen_at": "2026-12-08T08:29:24Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1488230319": {
+      "created_at": "2026-12-08T09:23:51Z",
+      "display": "zcashswap/.github",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4960",
+      "first_seen_at": "2026-12-08T20:42:46Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1488270297": {
+      "created_at": "2026-12-08T09:59:04Z",
+      "display": "apeirs/vk-inspector",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4959",
+      "first_seen_at": "2026-12-08T20:42:46Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1488277149": {
+      "created_at": "2026-12-08T10:05:16Z",
+      "display": "apeirs/ua-builder",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4958",
+      "first_seen_at": "2026-12-08T20:42:46Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1488495277": {
+      "created_at": "2026-12-08T13:21:33Z",
+      "display": "Louay0007/zaino-app-desktop",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4957",
+      "first_seen_at": "2026-12-08T20:42:46Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1488531628": {
+      "created_at": "2026-12-08T13:50:59Z",
+      "display": "apeirs/memo-inspector",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4955",
+      "first_seen_at": "2026-12-08T20:42:46Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1488713844": {
+      "created_at": "2026-12-08T16:13:06Z",
+      "display": "jtoba66/speakeasy",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4953",
+      "first_seen_at": "2026-12-08T20:42:46Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1488792151": {
+      "created_at": "2026-12-08T17:18:23Z",
+      "display": "MopMeep/defillama-hacks",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4951",
+      "first_seen_at": "2026-12-08T20:42:46Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1488889316": {
+      "created_at": "2026-12-08T18:43:58Z",
+      "display": "tamiyanoiacat01-coder/taminator.finance",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4950",
+      "first_seen_at": "2026-12-08T20:42:46Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1488962912": {
+      "created_at": "2026-12-08T19:53:16Z",
+      "display": "techloverhd/piratechain.com",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4949",
+      "first_seen_at": "2026-12-08T20:42:46Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -16571,9 +16667,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-08T08:29:24Z",
-    "forum": "2026-12-08T08:29:24Z",
-    "github": "2026-12-08T08:29:24Z",
-    "zcg": "2026-12-08T08:29:24Z"
+    "fixed_orgs": "2026-12-08T20:42:46Z",
+    "forum": "2026-12-08T20:42:46Z",
+    "github": "2026-12-08T20:42:46Z",
+    "zcg": "2026-12-08T20:42:46Z"
   }
 }
