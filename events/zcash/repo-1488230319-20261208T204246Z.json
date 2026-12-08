@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-08T09:23:51Z",
+    "detected_at": "2026-12-08T20:42:46Z",
+    "display": "zcashswap/.github",
+    "key": "repo:1488230319",
+    "metadata": {
+      "description": "Profile of the zcash swap organization: no KYC crypto swaps at zcashswap.app",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "zcashswap/.github",
+      "homepage": "https://zcashswap.app",
+      "pushed_at": "2026-12-08T13:48:49Z",
+      "tech_signals": [
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1488230319,
+    "url": "https://github.com/zcashswap/.github"
+  },
+  "schema": "zcash-fast-event/1"
+}
