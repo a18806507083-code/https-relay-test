@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-07T23:31:53Z",
+  "last_run_at": "2026-12-08T08:29:24Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-07T09:28:24Z",
+      "cutoff": "2026-12-07T23:01:53Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-07T09:28:24Z",
-      "matches": 4,
+      "cutoff": "2026-12-07T23:01:53Z",
+      "matches": 1,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-07T09:28:24Z",
-      "matches": 7,
+      "cutoff": "2026-12-07T23:01:53Z",
+      "matches": 6,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-07T09:28:24Z",
-      "matches": 4,
+      "cutoff": "2026-12-07T23:01:53Z",
+      "matches": 1,
       "status": "PASS"
     }
   },
@@ -4629,6 +4629,14 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4927",
       "first_seen_at": "2026-12-07T23:31:53Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60009": {
+      "created_at": "2026-12-08T01:05:46.375Z",
+      "display": "60009 Zcash Brazil | 2027",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4945",
+      "first_seen_at": "2026-12-08T08:29:24Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -14975,6 +14983,54 @@
       "first_seen_at": "2026-12-07T23:31:53Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1487729729": {
+      "created_at": "2026-12-07T23:40:07Z",
+      "display": "Solizardking/pqai",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4948",
+      "first_seen_at": "2026-12-08T08:29:24Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1487736321": {
+      "created_at": "2026-12-07T23:49:37Z",
+      "display": "Louay0007/zaino-mobile",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4947",
+      "first_seen_at": "2026-12-08T08:29:24Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1487837715": {
+      "created_at": "2026-12-08T02:05:38Z",
+      "display": "530btc/epoch",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4944",
+      "first_seen_at": "2026-12-08T08:29:24Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1487953804": {
+      "created_at": "2026-12-08T04:30:29Z",
+      "display": "n1ktit0v/eiquidus-v1.99",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4943",
+      "first_seen_at": "2026-12-08T08:29:24Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1487974569": {
+      "created_at": "2026-12-08T04:56:41Z",
+      "display": "n1ktit0v/eiquidus",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4942",
+      "first_seen_at": "2026-12-08T08:29:24Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1488168287": {
+      "created_at": "2026-12-08T08:27:13Z",
+      "display": "ilovecrypt0/zcash-swap",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4941",
+      "first_seen_at": "2026-12-08T08:29:24Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -16502,14 +16558,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4928",
       "first_seen_at": "2026-12-07T23:31:53Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:6859706751": {
+      "created_at": "2026-12-08T00:58:09Z",
+      "display": "#630 Grant Application - Zcash Brazil 2027",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4946",
+      "first_seen_at": "2026-12-08T08:29:24Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-07T23:31:53Z",
-    "forum": "2026-12-07T23:31:53Z",
-    "github": "2026-12-07T23:31:53Z",
-    "zcg": "2026-12-07T23:31:53Z"
+    "fixed_orgs": "2026-12-08T08:29:24Z",
+    "forum": "2026-12-08T08:29:24Z",
+    "github": "2026-12-08T08:29:24Z",
+    "zcg": "2026-12-08T08:29:24Z"
   }
 }
