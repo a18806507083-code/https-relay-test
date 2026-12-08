@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-08T01:05:46.375Z",
+    "detected_at": "2026-12-08T08:29:24Z",
+    "display": "60009 Zcash Brazil | 2027",
+    "key": "forum:60009",
+    "metadata": {
+      "category_id": 33,
+      "posters": [
+        "Original Poster",
+        "Frequent Poster",
+        "Recent Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "zcash-brazil-2027",
+      "title": "Zcash Brazil | 2027",
+      "topic_id": 60009
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60009,
+    "url": "https://forum.zcashcommunity.com/t/zcash-brazil-2027/60009"
+  },
+  "schema": "zcash-fast-event/1"
+}
