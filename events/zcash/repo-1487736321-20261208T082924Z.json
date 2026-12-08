@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-07T23:49:37Z",
+    "detected_at": "2026-12-08T08:29:24Z",
+    "display": "Louay0007/zaino-mobile",
+    "key": "repo:1487736321",
+    "metadata": {
+      "description": "Zaino AI — native iOS and Android client for the Zaino Gateway (api.zaino-ai.com). Flutter, GPL-3.0, derived from Conduit.",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "Louay0007/zaino-mobile",
+      "homepage": null,
+      "pushed_at": "2026-12-07T23:50:25Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1487736321,
+    "url": "https://github.com/Louay0007/zaino-mobile"
+  },
+  "schema": "zcash-fast-event/1"
+}
