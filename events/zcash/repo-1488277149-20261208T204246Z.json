@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-08T10:05:16Z",
+    "detected_at": "2026-12-08T20:42:46Z",
+    "display": "apeirs/ua-builder",
+    "key": "repo:1488277149",
+    "metadata": {
+      "description": "Zcash unified address builder: drop the transparent receiver or combine addresses (ZIP 316, in-browser)",
+      "direct_signals": [
+        "Zcash",
+        "librustzcash"
+      ],
+      "full_name": "apeirs/ua-builder",
+      "homepage": null,
+      "pushed_at": "2026-12-08T10:05:23Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1488277149,
+    "url": "https://github.com/apeirs/ua-builder"
+  },
+  "schema": "zcash-fast-event/1"
+}
