@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-08T09:59:04Z",
+    "detected_at": "2026-12-08T20:42:46Z",
+    "display": "apeirs/vk-inspector",
+    "key": "repo:1488270297",
+    "metadata": {
+      "description": "Zcash viewing key inspector: see what a UFVK/UIVK/zxviews key reveals before you share it (ZIP 316, ZIP 32)",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "apeirs/vk-inspector",
+      "homepage": null,
+      "pushed_at": "2026-12-08T10:00:09Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1488270297,
+    "url": "https://github.com/apeirs/vk-inspector"
+  },
+  "schema": "zcash-fast-event/1"
+}
