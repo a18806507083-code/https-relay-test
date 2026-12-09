@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-08T23:29:59Z",
+    "detected_at": "2026-12-09T05:03:52Z",
+    "display": "roguezerobackups-ui/zcash-pool-failover",
+    "key": "repo:1489149645",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "roguezerobackups-ui/zcash-pool-failover",
+      "homepage": null,
+      "pushed_at": "2026-12-09T02:54:08Z",
+      "tech_signals": [
+        "wallet/payment",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1489149645,
+    "url": "https://github.com/roguezerobackups-ui/zcash-pool-failover"
+  },
+  "schema": "zcash-fast-event/1"
+}
