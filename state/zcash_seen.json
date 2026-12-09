@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-08T20:42:46Z",
+  "last_run_at": "2026-12-09T05:03:52Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-08T07:59:24Z",
+      "cutoff": "2026-12-08T20:12:46Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-08T07:59:24Z",
-      "matches": 3,
+      "cutoff": "2026-12-08T20:12:46Z",
+      "matches": 1,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-08T07:59:24Z",
-      "matches": 11,
+      "cutoff": "2026-12-08T20:12:46Z",
+      "matches": 4,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-08T07:59:24Z",
+      "cutoff": "2026-12-08T20:12:46Z",
       "matches": 0,
       "status": "PASS"
     }
@@ -4661,6 +4661,14 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4952",
       "first_seen_at": "2026-12-08T20:42:46Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60022": {
+      "created_at": "2026-12-09T00:07:10.296Z",
+      "display": "60022 Gleyo Month 2 Update: Regional Chapter Adoption, Confluence 2.0 & Direct ZEC-to-Naira Off-Ramping",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4962",
+      "first_seen_at": "2026-12-09T05:03:52Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -15127,6 +15135,38 @@
       "first_seen_at": "2026-12-08T20:42:46Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1489038833": {
+      "created_at": "2026-12-08T21:13:05Z",
+      "display": "apollonianascent-lgtm/crypto-news",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4966",
+      "first_seen_at": "2026-12-09T05:03:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1489068114": {
+      "created_at": "2026-12-08T21:46:19Z",
+      "display": "codician-team/zapping",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4965",
+      "first_seen_at": "2026-12-09T05:03:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1489149645": {
+      "created_at": "2026-12-08T23:29:59Z",
+      "display": "roguezerobackups-ui/zcash-pool-failover",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4964",
+      "first_seen_at": "2026-12-09T05:03:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1489162761": {
+      "created_at": "2026-12-08T23:48:11Z",
+      "display": "blockblanc/pawpaw-wallet",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4963",
+      "first_seen_at": "2026-12-09T05:03:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -16667,9 +16707,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-08T20:42:46Z",
-    "forum": "2026-12-08T20:42:46Z",
-    "github": "2026-12-08T20:42:46Z",
-    "zcg": "2026-12-08T20:42:46Z"
+    "fixed_orgs": "2026-12-09T05:03:52Z",
+    "forum": "2026-12-09T05:03:52Z",
+    "github": "2026-12-09T05:03:52Z",
+    "zcg": "2026-12-09T05:03:52Z"
   }
 }
