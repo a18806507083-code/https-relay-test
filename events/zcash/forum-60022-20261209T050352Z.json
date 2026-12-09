@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-09T00:07:10.296Z",
+    "detected_at": "2026-12-09T05:03:52Z",
+    "display": "60022 Gleyo Month 2 Update: Regional Chapter Adoption, Confluence 2.0 & Direct ZEC-to-Naira Off-Ramping",
+    "key": "forum:60022",
+    "metadata": {
+      "category_id": 33,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "gleyo-month-2-update-regional-chapter-adoption-confluence-2-0-direct-zec-to-naira-off-ramping",
+      "title": "Gleyo Month 2 Update: Regional Chapter Adoption, Confluence 2.0 & Direct ZEC-to-Naira Off-Ramping",
+      "topic_id": 60022
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60022,
+    "url": "https://forum.zcashcommunity.com/t/gleyo-month-2-update-regional-chapter-adoption-confluence-2-0-direct-zec-to-naira-off-ramping/60022"
+  },
+  "schema": "zcash-fast-event/1"
+}
