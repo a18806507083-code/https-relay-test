@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-09T15:47:43.212Z",
+    "detected_at": "2026-12-09T18:47:49Z",
+    "display": "60038 What I'm hearing from Zcash users (Nov 22 to Dec 5), and how we can help",
+    "key": "forum:60038",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "what-im-hearing-from-zcash-users-nov-22-to-dec-5-and-how-we-can-help",
+      "title": "What I'm hearing from Zcash users (Nov 22 to Dec 5), and how we can help",
+      "topic_id": 60038
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60038,
+    "url": "https://forum.zcashcommunity.com/t/what-im-hearing-from-zcash-users-nov-22-to-dec-5-and-how-we-can-help/60038"
+  },
+  "schema": "zcash-fast-event/1"
+}
