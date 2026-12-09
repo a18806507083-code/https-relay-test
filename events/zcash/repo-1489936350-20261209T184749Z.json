@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-09T13:31:03Z",
+    "detected_at": "2026-12-09T18:47:49Z",
+    "display": "kevin21121956-bot/zip2005-recovery",
+    "key": "repo:1489936350",
+    "metadata": {
+      "description": "Runnable reference for the ZIP 2005 Recovery Statement: STARK receipts + offline verifier",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "kevin21121956-bot/zip2005-recovery",
+      "homepage": null,
+      "pushed_at": "2026-12-09T15:44:44Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1489936350,
+    "url": "https://github.com/kevin21121956-bot/zip2005-recovery"
+  },
+  "schema": "zcash-fast-event/1"
+}
