@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-09T05:03:52Z",
+  "last_run_at": "2026-12-09T18:47:49Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-08T20:12:46Z",
+      "cutoff": "2026-12-09T04:33:52Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-08T20:12:46Z",
+      "cutoff": "2026-12-09T04:33:52Z",
       "matches": 1,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-08T20:12:46Z",
-      "matches": 4,
+      "cutoff": "2026-12-09T04:33:52Z",
+      "matches": 6,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-08T20:12:46Z",
+      "cutoff": "2026-12-09T04:33:52Z",
       "matches": 0,
       "status": "PASS"
     }
@@ -4669,6 +4669,14 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4962",
       "first_seen_at": "2026-12-09T05:03:52Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60038": {
+      "created_at": "2026-12-09T15:47:43.212Z",
+      "display": "60038 What I'm hearing from Zcash users (Nov 22 to Dec 5), and how we can help",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4970",
+      "first_seen_at": "2026-12-09T18:47:49Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -15167,6 +15175,54 @@
       "first_seen_at": "2026-12-09T05:03:52Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1489511100": {
+      "created_at": "2026-12-09T07:00:22Z",
+      "display": "Oxchanger/oxwallet-security-proof",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4976",
+      "first_seen_at": "2026-12-09T18:47:49Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1489518791": {
+      "created_at": "2026-12-09T07:08:05Z",
+      "display": "arbuthnot-eth/arbuthnot-eth",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4975",
+      "first_seen_at": "2026-12-09T18:47:49Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1489656803": {
+      "created_at": "2026-12-09T09:20:03Z",
+      "display": "OmegaSyntax/walletgate",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4974",
+      "first_seen_at": "2026-12-09T18:47:49Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1489723052": {
+      "created_at": "2026-12-09T10:19:42Z",
+      "display": "amiabix/zcash-docs",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4973",
+      "first_seen_at": "2026-12-09T18:47:49Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1489936350": {
+      "created_at": "2026-12-09T13:31:03Z",
+      "display": "kevin21121956-bot/zip2005-recovery",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4972",
+      "first_seen_at": "2026-12-09T18:47:49Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1489965609": {
+      "created_at": "2026-12-09T13:54:39Z",
+      "display": "zcashbr/zona-z",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4971",
+      "first_seen_at": "2026-12-09T18:47:49Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -16707,9 +16763,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-09T05:03:52Z",
-    "forum": "2026-12-09T05:03:52Z",
-    "github": "2026-12-09T05:03:52Z",
-    "zcg": "2026-12-09T05:03:52Z"
+    "fixed_orgs": "2026-12-09T18:47:49Z",
+    "forum": "2026-12-09T18:47:49Z",
+    "github": "2026-12-09T18:47:49Z",
+    "zcg": "2026-12-09T18:47:49Z"
   }
 }
