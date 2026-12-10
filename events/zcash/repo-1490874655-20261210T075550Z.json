@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-10T06:02:57Z",
+    "detected_at": "2026-12-10T07:55:50Z",
+    "display": "Emc4life/markwr-watcher",
+    "key": "repo:1490874655",
+    "metadata": {
+      "description": "Live 15 crypto crypto and commodities ",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Emc4life/markwr-watcher",
+      "homepage": null,
+      "pushed_at": "2026-12-10T07:52:02Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1490874655,
+    "url": "https://github.com/Emc4life/markwr-watcher"
+  },
+  "schema": "zcash-fast-event/1"
+}
