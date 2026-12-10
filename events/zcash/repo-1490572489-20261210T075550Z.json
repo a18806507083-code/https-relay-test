@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-09T23:37:46Z",
+    "detected_at": "2026-12-10T07:55:50Z",
+    "display": "michel996/ultron-dinero",
+    "key": "repo:1490572489",
+    "metadata": {
+      "description": "ai",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "michel996/ultron-dinero",
+      "homepage": null,
+      "pushed_at": "2026-12-09T23:40:13Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1490572489,
+    "url": "https://github.com/michel996/ultron-dinero"
+  },
+  "schema": "zcash-fast-event/1"
+}
