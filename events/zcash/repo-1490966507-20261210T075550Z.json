@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-10T07:39:37Z",
+    "detected_at": "2026-12-10T07:55:50Z",
+    "display": "verifyhash/bls12-381-addition-chains",
+    "key": "repo:1490966507",
+    "metadata": {
+      "description": "Constant-time addition chains for BLS12-381 Fp/Fr inversion and square root: fewer S and M than blst and zkcrypto; zero-dependency verifier",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "verifyhash/bls12-381-addition-chains",
+      "homepage": "https://verifyhash.com/research/bls12-381-addition-chains/",
+      "pushed_at": "2026-12-10T07:39:43Z",
+      "tech_signals": [
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1490966507,
+    "url": "https://github.com/verifyhash/bls12-381-addition-chains"
+  },
+  "schema": "zcash-fast-event/1"
+}
