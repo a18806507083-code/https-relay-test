@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-10T23:00:38Z",
+    "detected_at": "2026-12-11T00:49:00Z",
+    "display": "Meyse/credential-lab",
+    "key": "repo:1491940122",
+    "metadata": {
+      "description": "Local VRSCTEST test tool for Valu Wallet credential flows: makes signed test credentials, passes and data requests as QR codes and deeplinks, and checks the wallet's share responses",
+      "direct_signals": [
+        "librustzcash"
+      ],
+      "full_name": "Meyse/credential-lab",
+      "homepage": null,
+      "pushed_at": "2026-12-10T23:00:44Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1491940122,
+    "url": "https://github.com/Meyse/credential-lab"
+  },
+  "schema": "zcash-fast-event/1"
+}
