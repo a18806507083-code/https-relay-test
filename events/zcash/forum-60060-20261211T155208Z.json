@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-11T08:46:05.359Z",
+    "detected_at": "2026-12-11T15:52:08Z",
+    "display": "60060 NU8 readiness: which wallets, signers and libraries know the new branch ID",
+    "key": "forum:60060",
+    "metadata": {
+      "category_id": 16,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "nu8-readiness-which-wallets-signers-and-libraries-know-the-new-branch-id",
+      "title": "NU8 readiness: which wallets, signers and libraries know the new branch ID",
+      "topic_id": 60060
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60060,
+    "url": "https://forum.zcashcommunity.com/t/nu8-readiness-which-wallets-signers-and-libraries-know-the-new-branch-id/60060"
+  },
+  "schema": "zcash-fast-event/1"
+}
