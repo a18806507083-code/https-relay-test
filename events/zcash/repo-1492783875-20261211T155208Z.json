@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-11T14:37:51Z",
+    "detected_at": "2026-12-11T15:52:08Z",
+    "display": "zerodartz/fast-transcriber-gui",
+    "key": "repo:1492783875",
+    "metadata": {
+      "description": "Open source GUI audio-video transcription tool using Parakeet AI transcription model",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "zerodartz/fast-transcriber-gui",
+      "homepage": null,
+      "pushed_at": "2026-12-11T15:04:48Z",
+      "tech_signals": [
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1492783875,
+    "url": "https://github.com/zerodartz/fast-transcriber-gui"
+  },
+  "schema": "zcash-fast-event/1"
+}
