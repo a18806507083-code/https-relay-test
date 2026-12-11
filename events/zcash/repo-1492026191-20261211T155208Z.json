@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-11T01:04:50Z",
+    "detected_at": "2026-12-11T15:52:08Z",
+    "display": "erenyegit/zallet-listtx-bench",
+    "key": "repo:1492026191",
+    "metadata": {
+      "description": "Benchmark and verification harness for z_listtransactions in Zallet (regtest)",
+      "direct_signals": [
+        "Zcash",
+        "node/indexer"
+      ],
+      "full_name": "erenyegit/zallet-listtx-bench",
+      "homepage": null,
+      "pushed_at": "2026-12-11T01:41:56Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1492026191,
+    "url": "https://github.com/erenyegit/zallet-listtx-bench"
+  },
+  "schema": "zcash-fast-event/1"
+}
