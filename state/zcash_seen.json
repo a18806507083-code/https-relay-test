@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-11T00:49:00Z",
+  "last_run_at": "2026-12-11T15:52:08Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-10T07:25:50Z",
+      "cutoff": "2026-12-11T00:19:00Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-10T07:25:50Z",
-      "matches": 8,
+      "cutoff": "2026-12-11T00:19:00Z",
+      "matches": 3,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-10T07:25:50Z",
-      "matches": 17,
+      "cutoff": "2026-12-11T00:19:00Z",
+      "matches": 5,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-10T07:25:50Z",
+      "cutoff": "2026-12-11T00:19:00Z",
       "matches": 1,
       "status": "PASS"
     }
@@ -4733,6 +4733,30 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/4994",
       "first_seen_at": "2026-12-11T00:49:00Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60060": {
+      "created_at": "2026-12-11T08:46:05.359Z",
+      "display": "60060 NU8 readiness: which wallets, signers and libraries know the new branch ID",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5013",
+      "first_seen_at": "2026-12-11T15:52:08Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60062": {
+      "created_at": "2026-12-11T14:47:59.994Z",
+      "display": "60062 Grant Application: PHFD Shielded Payments Lab ($9,600)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5009",
+      "first_seen_at": "2026-12-11T15:52:08Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60063": {
+      "created_at": "2026-12-11T14:51:55.683Z",
+      "display": "60063 NU8 update",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5008",
+      "first_seen_at": "2026-12-11T15:52:08Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -15391,6 +15415,46 @@
       "first_seen_at": "2026-12-11T00:49:00Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1492026191": {
+      "created_at": "2026-12-11T01:04:50Z",
+      "display": "erenyegit/zallet-listtx-bench",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5016",
+      "first_seen_at": "2026-12-11T15:52:08Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1492215025": {
+      "created_at": "2026-12-11T05:07:56Z",
+      "display": "BAESY2/BAESY2",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5015",
+      "first_seen_at": "2026-12-11T15:52:08Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1492405318": {
+      "created_at": "2026-12-11T08:40:12Z",
+      "display": "cryppit/nu8-readiness",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5014",
+      "first_seen_at": "2026-12-11T15:52:08Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1492734212": {
+      "created_at": "2026-12-11T13:56:19Z",
+      "display": "Sapo2k3/progetti-acquisti",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5011",
+      "first_seen_at": "2026-12-11T15:52:08Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1492783875": {
+      "created_at": "2026-12-11T14:37:51Z",
+      "display": "zerodartz/fast-transcriber-gui",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5010",
+      "first_seen_at": "2026-12-11T15:52:08Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -16942,14 +17006,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5000",
       "first_seen_at": "2026-12-11T00:49:00Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:6940819805": {
+      "created_at": "2026-12-11T08:54:42Z",
+      "display": "#633 Grant Application: Aster ZEC Deposits, Withdrawals and Collateral Integration",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5012",
+      "first_seen_at": "2026-12-11T15:52:08Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-11T00:49:00Z",
-    "forum": "2026-12-11T00:49:00Z",
-    "github": "2026-12-11T00:49:00Z",
-    "zcg": "2026-12-11T00:49:00Z"
+    "fixed_orgs": "2026-12-11T15:52:08Z",
+    "forum": "2026-12-11T15:52:08Z",
+    "github": "2026-12-11T15:52:08Z",
+    "zcg": "2026-12-11T15:52:08Z"
   }
 }
