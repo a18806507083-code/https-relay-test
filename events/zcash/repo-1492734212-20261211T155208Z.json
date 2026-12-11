@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-11T13:56:19Z",
+    "detected_at": "2026-12-11T15:52:08Z",
+    "display": "Sapo2k3/progetti-acquisti",
+    "key": "repo:1492734212",
+    "metadata": {
+      "description": "App locale Python per trasformare i progetti in liste della spesa ottimizzate su Amazon.it (score qualità/prezzo, modalità budget)",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "Sapo2k3/progetti-acquisti",
+      "homepage": null,
+      "pushed_at": "2026-12-11T13:56:26Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1492734212,
+    "url": "https://github.com/Sapo2k3/progetti-acquisti"
+  },
+  "schema": "zcash-fast-event/1"
+}
