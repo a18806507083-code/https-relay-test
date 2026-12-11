@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-10T22:27:48.234Z",
+    "detected_at": "2026-12-11T00:49:00Z",
+    "display": "60057 ChloHen-PQ: quantum-safe key backup and K-of-N approval, alongside Bonsai",
+    "key": "forum:60057",
+    "metadata": {
+      "category_id": 23,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "chlohen-pq-quantum-safe-key-backup-and-k-of-n-approval-alongside-bonsai",
+      "title": "ChloHen-PQ: quantum-safe key backup and K-of-N approval, alongside Bonsai",
+      "topic_id": 60057
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60057,
+    "url": "https://forum.zcashcommunity.com/t/chlohen-pq-quantum-safe-key-backup-and-k-of-n-approval-alongside-bonsai/60057"
+  },
+  "schema": "zcash-fast-event/1"
+}
