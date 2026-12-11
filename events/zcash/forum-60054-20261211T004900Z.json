@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-10T21:33:27.318Z",
+    "detected_at": "2026-12-11T00:49:00Z",
+    "display": "60054 Zec Post quantum",
+    "key": "forum:60054",
+    "metadata": {
+      "category_id": 31,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "zec-post-quantum",
+      "title": "Zec Post quantum",
+      "topic_id": 60054
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60054,
+    "url": "https://forum.zcashcommunity.com/t/zec-post-quantum/60054"
+  },
+  "schema": "zcash-fast-event/1"
+}
