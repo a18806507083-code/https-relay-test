@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-10T20:27:23.373Z",
+    "detected_at": "2026-12-11T00:49:00Z",
+    "display": "60052 Zcash Nigeria 2027: Accelerating Real-World Adoption & Ecosystem Growth",
+    "key": "forum:60052",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster",
+        "Frequent Poster",
+        "Recent Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "zcash-nigeria-2027-accelerating-real-world-adoption-ecosystem-growth",
+      "title": "Zcash Nigeria 2027: Accelerating Real-World Adoption & Ecosystem Growth",
+      "topic_id": 60052
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60052,
+    "url": "https://forum.zcashcommunity.com/t/zcash-nigeria-2027-accelerating-real-world-adoption-ecosystem-growth/60052"
+  },
+  "schema": "zcash-fast-event/1"
+}
