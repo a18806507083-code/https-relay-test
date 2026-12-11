@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-11T15:05:50Z",
+    "description": null,
+    "detected_at": "2026-12-11T15:51:42Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH mainnet RPC",
+      "RH Blockscout"
+    ],
+    "full_name": "usequantsecurity/usequantsecurity",
+    "homepage": null,
+    "html_url": "https://github.com/usequantsecurity/usequantsecurity",
+    "pushed_at": "2026-12-11T15:32:35Z",
+    "repo_id": 1492816927,
+    "score": 16,
+    "tech_signals": [
+      "RWA/stock",
+      "Oracle",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
