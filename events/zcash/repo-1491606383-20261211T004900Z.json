@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-10T17:08:02Z",
+    "detected_at": "2026-12-11T00:49:00Z",
+    "display": "claytonralph/EVA-Galaxy--VAULT",
+    "key": "repo:1491606383",
+    "metadata": {
+      "description": "EVA-Galaxy--VAULT",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "claytonralph/EVA-Galaxy--VAULT",
+      "homepage": null,
+      "pushed_at": "2026-12-10T19:30:18Z",
+      "tech_signals": [
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1491606383,
+    "url": "https://github.com/claytonralph/EVA-Galaxy--VAULT"
+  },
+  "schema": "zcash-fast-event/1"
+}
