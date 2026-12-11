@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-11T14:48:42Z",
+    "description": "Yield-powered AI on Robinhood Chain. Deposit USDG into a non-upgradeable vault and let daily realized yield pay for AI models, GPUs, and Agent Cards.",
+    "detected_at": "2026-12-11T15:51:42Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "inletrun/inlet",
+    "homepage": null,
+    "html_url": "https://github.com/inletrun/inlet",
+    "pushed_at": "2026-12-11T14:58:29Z",
+    "repo_id": 1492796534,
+    "score": 8,
+    "tech_signals": [
+      "Morpho",
+      "Lending/Vault",
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
