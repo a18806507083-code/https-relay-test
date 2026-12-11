@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-10T22:11:05Z",
+    "detected_at": "2026-12-11T00:49:00Z",
+    "display": "usezigs/zigs-seeker-submission",
+    "key": "repo:1491902896",
+    "metadata": {
+      "description": "Zigs Seeker Edition submission for the Solana Mobile and CoinGecko Long Tail hackathon",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "usezigs/zigs-seeker-submission",
+      "homepage": null,
+      "pushed_at": "2026-12-10T22:12:03Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1491902896,
+    "url": "https://github.com/usezigs/zigs-seeker-submission"
+  },
+  "schema": "zcash-fast-event/1"
+}
