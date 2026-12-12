@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-12T02:18:33Z",
+    "detected_at": "2026-12-12T07:53:31Z",
+    "display": "Sovelo-dev/pivx-revival-proposal",
+    "key": "repo:1493404867",
+    "metadata": {
+      "description": "Personal open proposal by one masternode operator. Not affiliated with or endorsed by PIVX-Project. A strategy to revive PIVX: scarcity, AI-accelerated development and actual utility.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Sovelo-dev/pivx-revival-proposal",
+      "homepage": null,
+      "pushed_at": "2026-12-12T02:18:39Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1493404867,
+    "url": "https://github.com/Sovelo-dev/pivx-revival-proposal"
+  },
+  "schema": "zcash-fast-event/1"
+}
