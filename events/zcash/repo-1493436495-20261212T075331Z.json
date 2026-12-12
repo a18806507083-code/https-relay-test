@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-12T03:05:15Z",
+    "detected_at": "2026-12-12T07:53:31Z",
+    "display": "deyman12/zcash-transparent",
+    "key": "repo:1493436495",
+    "metadata": {
+      "description": "Zcash transparent addresses and Sapling key hierarchy, offline.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "deyman12/zcash-transparent",
+      "homepage": null,
+      "pushed_at": "2026-12-12T03:09:27Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "SDK/library",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1493436495,
+    "url": "https://github.com/deyman12/zcash-transparent"
+  },
+  "schema": "zcash-fast-event/1"
+}
