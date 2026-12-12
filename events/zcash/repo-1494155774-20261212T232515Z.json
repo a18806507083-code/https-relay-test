@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-12T17:08:37Z",
+    "detected_at": "2026-12-12T23:25:15Z",
+    "display": "mordiem-mdm/SillyTavern-Mordiem",
+    "key": "repo:1494155774",
+    "metadata": {
+      "description": "Official Mordiem provider extension for SillyTavern (1.20.0+)",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "mordiem-mdm/SillyTavern-Mordiem",
+      "homepage": "https://mordiem.com/docs/silly",
+      "pushed_at": "2026-12-12T17:44:54Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "SDK/library",
+        "DeFi/asset",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1494155774,
+    "url": "https://github.com/mordiem-mdm/SillyTavern-Mordiem"
+  },
+  "schema": "zcash-fast-event/1"
+}
