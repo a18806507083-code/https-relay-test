@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-12T21:14:19.767Z",
+    "detected_at": "2026-12-12T23:25:15Z",
+    "display": "60099 Zecky: calm self-custody Zcash wallets, with your own node built in",
+    "key": "forum:60099",
+    "metadata": {
+      "category_id": 16,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zecky-calm-self-custody-zcash-wallets-with-your-own-node-built-in",
+      "title": "Zecky: calm self-custody Zcash wallets, with your own node built in",
+      "topic_id": 60099
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60099,
+    "url": "https://forum.zcashcommunity.com/t/zecky-calm-self-custody-zcash-wallets-with-your-own-node-built-in/60099"
+  },
+  "schema": "zcash-fast-event/1"
+}
