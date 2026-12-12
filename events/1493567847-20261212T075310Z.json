@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-12T06:07:24Z",
+    "description": "Rug-check any Pons CA, then an AI agent with its own key trades only inside your rules on Robinhood Chain. Every move signed.",
+    "detected_at": "2026-12-12T07:53:10Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663"
+    ],
+    "full_name": "fathomping/fathomping",
+    "homepage": null,
+    "html_url": "https://github.com/fathomping/fathomping",
+    "pushed_at": "2026-12-12T06:12:30Z",
+    "repo_id": 1493567847,
+    "score": 10,
+    "tech_signals": [
+      "Agent/MCP",
+      "Launchpad",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
