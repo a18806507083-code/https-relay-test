@@ -1,0 +1,18 @@
+{
+  "candidate": {
+    "created_at": "2026-12-12T21:38:12Z",
+    "detected_at": "2026-12-12T23:25:15Z",
+    "display": "#639 Zcash Peshawar: privacy workshop and Pashto/Urdu translation sprint (5 Feb 2027)",
+    "key": "zcg:6971430753",
+    "metadata": {
+      "author": "muhammaduzair11",
+      "issue_number": 639,
+      "labels": [],
+      "title": "Zcash Peshawar: privacy workshop and Pashto/Urdu translation sprint (5 Feb 2027)"
+    },
+    "source": "ZCG_NEW_ISSUE",
+    "stable_id": 6971430753,
+    "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/639"
+  },
+  "schema": "zcash-fast-event/1"
+}
