@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-12T01:58:31Z",
+    "detected_at": "2026-12-12T07:53:31Z",
+    "display": "oneagentcat/veilswap-api-examples",
+    "key": "repo:1493391651",
+    "metadata": {
+      "description": "curl examples for the keyless VeilSwap quote API (no account, no KYC at normal limits)",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "oneagentcat/veilswap-api-examples",
+      "homepage": null,
+      "pushed_at": "2026-12-12T01:58:36Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "DeFi/asset"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1493391651,
+    "url": "https://github.com/oneagentcat/veilswap-api-examples"
+  },
+  "schema": "zcash-fast-event/1"
+}
