@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-13T02:56:00.417Z",
+    "detected_at": "2026-12-13T10:05:32Z",
+    "display": "60102 No Take-Backs: Crosslink",
+    "key": "forum:60102",
+    "metadata": {
+      "category_id": 17,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "no-take-backs-crosslink",
+      "title": "No Take-Backs: Crosslink",
+      "topic_id": 60102
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60102,
+    "url": "https://forum.zcashcommunity.com/t/no-take-backs-crosslink/60102"
+  },
+  "schema": "zcash-fast-event/1"
+}
