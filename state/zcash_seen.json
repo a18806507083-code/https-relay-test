@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-12T23:25:15Z",
+  "last_run_at": "2026-12-13T10:05:32Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-12T07:23:31Z",
-      "matches": 1,
+      "cutoff": "2026-12-12T22:55:15Z",
+      "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-12T07:23:31Z",
-      "matches": 6,
+      "cutoff": "2026-12-12T22:55:15Z",
+      "matches": 2,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-12T07:23:31Z",
-      "matches": 8,
+      "cutoff": "2026-12-12T22:55:15Z",
+      "matches": 7,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-12T07:23:31Z",
-      "matches": 3,
+      "cutoff": "2026-12-12T22:55:15Z",
+      "matches": 1,
       "status": "PASS"
     }
   },
@@ -4797,6 +4797,22 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5038",
       "first_seen_at": "2026-12-12T23:25:15Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60102": {
+      "created_at": "2026-12-13T02:56:00.417Z",
+      "display": "60102 No Take-Backs: Crosslink",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5054",
+      "first_seen_at": "2026-12-13T10:05:32Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60103": {
+      "created_at": "2026-12-13T07:44:47.659Z",
+      "display": "60103 Zcash (ZEC) Technical Analysis – Market Trends, Key Levels & Price Outlook",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5052",
+      "first_seen_at": "2026-12-13T10:05:32Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -15623,6 +15639,62 @@
       "first_seen_at": "2026-12-12T23:25:15Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1494510362": {
+      "created_at": "2026-12-13T01:03:13Z",
+      "display": "babylonrocker-76/ombre-su-ashgrove",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5058",
+      "first_seen_at": "2026-12-13T10:05:32Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1494527300": {
+      "created_at": "2026-12-13T01:33:34Z",
+      "display": "Kab1r-Admin/dep-review",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5057",
+      "first_seen_at": "2026-12-13T10:05:32Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1494534009": {
+      "created_at": "2026-12-13T01:45:29Z",
+      "display": "ashhik28-rgb/Auris-Jiosaavn",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5056",
+      "first_seen_at": "2026-12-13T10:05:32Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1494541318": {
+      "created_at": "2026-12-13T01:58:03Z",
+      "display": "Supercoolkayy/zcash-nu9-note-encryption",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5055",
+      "first_seen_at": "2026-12-13T10:05:32Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1494742199": {
+      "created_at": "2026-12-13T07:12:23Z",
+      "display": "alihanzhakenov1305/memo-relay-lab",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5053",
+      "first_seen_at": "2026-12-13T10:05:32Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1494785497": {
+      "created_at": "2026-12-13T08:12:54Z",
+      "display": "star5188/sugar-sugarchain",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5051",
+      "first_seen_at": "2026-12-13T10:05:32Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1494845633": {
+      "created_at": "2026-12-13T09:29:32Z",
+      "display": "albertod12-ops/zec-endpoint-pulse",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5050",
+      "first_seen_at": "2026-12-13T10:05:32Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -17206,14 +17278,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5037",
       "first_seen_at": "2026-12-12T23:25:15Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:6978524873": {
+      "created_at": "2026-12-13T09:30:08Z",
+      "display": "#640 Grant Application - zec-endpoint-pulse: public health checker and status history for Zcash light-client endpoints",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5049",
+      "first_seen_at": "2026-12-13T10:05:32Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-12T23:25:15Z",
-    "forum": "2026-12-12T23:25:15Z",
-    "github": "2026-12-12T23:25:15Z",
-    "zcg": "2026-12-12T23:25:15Z"
+    "fixed_orgs": "2026-12-13T10:05:32Z",
+    "forum": "2026-12-13T10:05:32Z",
+    "github": "2026-12-13T10:05:32Z",
+    "zcg": "2026-12-13T10:05:32Z"
   }
 }
