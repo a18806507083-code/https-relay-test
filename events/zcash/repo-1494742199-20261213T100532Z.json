@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-13T07:12:23Z",
+    "detected_at": "2026-12-13T10:05:32Z",
+    "display": "alihanzhakenov1305/memo-relay-lab",
+    "key": "repo:1494742199",
+    "metadata": {
+      "description": "Local QA workbench for verifying Zcash ZIP-321 shielded memo delivery and exporting redacted bug reports.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "alihanzhakenov1305/memo-relay-lab",
+      "homepage": null,
+      "pushed_at": "2026-12-13T09:25:40Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1494742199,
+    "url": "https://github.com/alihanzhakenov1305/memo-relay-lab"
+  },
+  "schema": "zcash-fast-event/1"
+}
