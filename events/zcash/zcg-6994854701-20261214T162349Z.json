@@ -1,0 +1,18 @@
+{
+  "candidate": {
+    "created_at": "2026-12-14T07:28:02Z",
+    "detected_at": "2026-12-14T16:23:49Z",
+    "display": "#644 Grant Application - Differential Fuzzing and Edge-Case Test Vectors for Zcash Cryptography",
+    "key": "zcg:6994854701",
+    "metadata": {
+      "author": "nihat99",
+      "issue_number": 644,
+      "labels": [],
+      "title": "Grant Application - Differential Fuzzing and Edge-Case Test Vectors for Zcash Cryptography"
+    },
+    "source": "ZCG_NEW_ISSUE",
+    "stable_id": 6994854701,
+    "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/644"
+  },
+  "schema": "zcash-fast-event/1"
+}
