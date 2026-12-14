@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-14T14:46:03Z",
+    "description": "Launch an AI agent, publish it to the network and earn Spore Points. Live AI model prices, Robinhood Chain and USDG stats, wallet sign-in, and the Sporelink Gateway.",
+    "detected_at": "2026-12-14T16:22:56Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH mainnet RPC",
+      "RH Blockscout"
+    ],
+    "full_name": "usesporelink/Sporelink",
+    "homepage": "https://www.usesporelink.com",
+    "html_url": "https://github.com/usesporelink/Sporelink",
+    "pushed_at": "2026-12-14T16:15:29Z",
+    "repo_id": 1496471084,
+    "score": 15,
+    "tech_signals": [
+      "Agent/MCP",
+      "Derivatives"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
