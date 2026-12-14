@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-14T14:54:07Z",
+    "description": "Owner-only Telegram bot for multi-chain Uniswap v3/v4 LP (Robinhood Chain, Elysium, Base, Arc, BSC) + Meteora DLMM on Solana",
+    "detected_at": "2026-12-14T16:22:56Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "xbujangga/borison-lp-bot-public",
+    "homepage": "",
+    "html_url": "https://github.com/xbujangga/borison-lp-bot-public",
+    "pushed_at": "2026-12-14T15:14:21Z",
+    "repo_id": 1496481865,
+    "score": 7,
+    "tech_signals": [
+      "Uniswap",
+      "Bridge",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
