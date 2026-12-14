@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-14T03:04:30.416Z",
+    "detected_at": "2026-12-14T16:23:49Z",
+    "display": "60125 Grant Application - zec-endpoint-pulse: public health checker and status history for Zcash light-client endpoints",
+    "key": "forum:60125",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "grant-application-zec-endpoint-pulse-public-health-checker-and-status-history-for-zcash-light-client-endpoints",
+      "title": "Grant Application - zec-endpoint-pulse: public health checker and status history for Zcash light-client endpoints",
+      "topic_id": 60125
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60125,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-zec-endpoint-pulse-public-health-checker-and-status-history-for-zcash-light-client-endpoints/60125"
+  },
+  "schema": "zcash-fast-event/1"
+}
