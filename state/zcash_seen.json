@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-13T10:05:32Z",
+  "last_run_at": "2026-12-14T01:46:09Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-12T22:55:15Z",
+      "cutoff": "2026-12-13T09:35:32Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-12T22:55:15Z",
+      "cutoff": "2026-12-13T09:35:32Z",
       "matches": 2,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-12T22:55:15Z",
-      "matches": 7,
+      "cutoff": "2026-12-13T09:35:32Z",
+      "matches": 6,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-12T22:55:15Z",
+      "cutoff": "2026-12-13T09:35:32Z",
       "matches": 1,
       "status": "PASS"
     }
@@ -4813,6 +4813,22 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5052",
       "first_seen_at": "2026-12-13T10:05:32Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60115": {
+      "created_at": "2026-12-13T14:31:16.695Z",
+      "display": "60115 Zenzcash.com updates",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5068",
+      "first_seen_at": "2026-12-14T01:46:09Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60117": {
+      "created_at": "2026-12-13T15:36:59.034Z",
+      "display": "60117 Keal: Formal verification of Rust in Lean 4",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5066",
+      "first_seen_at": "2026-12-14T01:46:09Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -15695,6 +15711,54 @@
       "first_seen_at": "2026-12-13T10:05:32Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1495131297": {
+      "created_at": "2026-12-13T14:39:18Z",
+      "display": "beriktassuly/xiphos-zcash-prototype",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5067",
+      "first_seen_at": "2026-12-14T01:46:09Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1495221829": {
+      "created_at": "2026-12-13T16:05:33Z",
+      "display": "amrhamdy3/XZprv",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5065",
+      "first_seen_at": "2026-12-14T01:46:09Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1495225087": {
+      "created_at": "2026-12-13T16:08:40Z",
+      "display": "nikkolasg/sumi",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5064",
+      "first_seen_at": "2026-12-14T01:46:09Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1495259121": {
+      "created_at": "2026-12-13T16:41:25Z",
+      "display": "chromelevatorxkynix/Kyn-x-Stealer-27",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5063",
+      "first_seen_at": "2026-12-14T01:46:09Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1495422871": {
+      "created_at": "2026-12-13T19:35:08Z",
+      "display": "ocminer/supr-eqminer",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5062",
+      "first_seen_at": "2026-12-14T01:46:09Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1495449852": {
+      "created_at": "2026-12-13T20:07:42Z",
+      "display": "gacanga/TCashMiner",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5061",
+      "first_seen_at": "2026-12-14T01:46:09Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -17286,14 +17350,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5049",
       "first_seen_at": "2026-12-13T10:05:32Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:6980484435": {
+      "created_at": "2026-12-13T12:39:41Z",
+      "display": "#641 Grant Application - Compact-block retry tests for Zcash light wallets",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5069",
+      "first_seen_at": "2026-12-14T01:46:09Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-13T10:05:32Z",
-    "forum": "2026-12-13T10:05:32Z",
-    "github": "2026-12-13T10:05:32Z",
-    "zcg": "2026-12-13T10:05:32Z"
+    "fixed_orgs": "2026-12-14T01:46:09Z",
+    "forum": "2026-12-14T01:46:09Z",
+    "github": "2026-12-14T01:46:09Z",
+    "zcg": "2026-12-14T01:46:09Z"
   }
 }
