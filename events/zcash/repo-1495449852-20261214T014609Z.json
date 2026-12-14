@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-13T20:07:42Z",
+    "detected_at": "2026-12-14T01:46:09Z",
+    "display": "gacanga/TCashMiner",
+    "key": "repo:1495449852",
+    "metadata": {
+      "description": "No-fee open-source NVIDIA GPU miner for TCASH (TCSH), Equihash 200,9 BLAKE3. Pool and solo, multi-GPU, Windows, Linux, HiveOS. Maxwell to RTX 50xx.",
+      "direct_signals": [
+        "Zcash",
+        "node/indexer"
+      ],
+      "full_name": "gacanga/TCashMiner",
+      "homepage": null,
+      "pushed_at": "2026-12-13T23:04:25Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1495449852,
+    "url": "https://github.com/gacanga/TCashMiner"
+  },
+  "schema": "zcash-fast-event/1"
+}
