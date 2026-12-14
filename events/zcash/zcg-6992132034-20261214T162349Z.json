@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-14T04:17:05Z",
+    "detected_at": "2026-12-14T16:23:49Z",
+    "display": "#643 XZprv: a Python-first self-custody wallet for native Monero and shielded Zcash",
+    "key": "zcg:6992132034",
+    "metadata": {
+      "author": "amrhamdy3",
+      "issue_number": 643,
+      "labels": [
+        "📋 Grant Application",
+        "👀 Ready For ZCG Review"
+      ],
+      "title": "XZprv: a Python-first self-custody wallet for native Monero and shielded Zcash"
+    },
+    "source": "ZCG_NEW_ISSUE",
+    "stable_id": 6992132034,
+    "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/643"
+  },
+  "schema": "zcash-fast-event/1"
+}
