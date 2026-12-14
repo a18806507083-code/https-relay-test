@@ -1,0 +1,18 @@
+{
+  "candidate": {
+    "created_at": "2026-12-14T14:36:01Z",
+    "detected_at": "2026-12-14T16:23:49Z",
+    "display": "#646 Grant Application - ZecGuard-402: Strict ZIP-321 Parser, Transparent-Downgrade Firewall, 10K Differential Fuzzer & Shielded x402 Agent Payment SDK",
+    "key": "zcg:7003216381",
+    "metadata": {
+      "author": "webinstudio-plugins",
+      "issue_number": 646,
+      "labels": [],
+      "title": "Grant Application - ZecGuard-402: Strict ZIP-321 Parser, Transparent-Downgrade Firewall, 10K Differential Fuzzer & Shielded x402 Agent Payment SDK"
+    },
+    "source": "ZCG_NEW_ISSUE",
+    "stable_id": 7003216381,
+    "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/646"
+  },
+  "schema": "zcash-fast-event/1"
+}
