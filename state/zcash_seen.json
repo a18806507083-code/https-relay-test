@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-14T01:46:09Z",
+  "last_run_at": "2026-12-14T16:23:49Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-13T09:35:32Z",
+      "cutoff": "2026-12-14T01:16:09Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-13T09:35:32Z",
-      "matches": 2,
-      "status": "PASS"
-    },
-    "github": {
-      "cutoff": "2026-12-13T09:35:32Z",
+      "cutoff": "2026-12-14T01:16:09Z",
       "matches": 6,
       "status": "PASS"
     },
+    "github": {
+      "cutoff": "2026-12-14T01:16:09Z",
+      "error": "GitHub HTTP 403: https://api.github.com/search/repositories?q=%22cash.z.ecc.android.sdk%22+in%3Areadme+created%3A%3E%3D2026-12-14+fork%3Afalse+archived%3Afalse&sort=updated&order=desc&per_page=50: {\n\t\"message\": \"API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID F976:8AD52:9402E:E6075:6B20181A and timestamp 2026-12-14 16:23:55 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https:\\/\\/docs.github.com\\/en\\/site-policy\\/github-terms\\/github-terms-of-service)\",\n\t\"documentation_url\": \"https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting\",\n\t\"status\": \"403\"\n}\n",
+      "status": "FAIL"
+    },
     "zcg": {
-      "cutoff": "2026-12-13T09:35:32Z",
-      "matches": 1,
+      "cutoff": "2026-12-14T01:16:09Z",
+      "matches": 5,
       "status": "PASS"
     }
   },
@@ -4829,6 +4829,54 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5066",
       "first_seen_at": "2026-12-14T01:46:09Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60125": {
+      "created_at": "2026-12-14T03:04:30.416Z",
+      "display": "60125 Grant Application - zec-endpoint-pulse: public health checker and status history for Zcash light-client endpoints",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5089",
+      "first_seen_at": "2026-12-14T16:23:49Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60126": {
+      "created_at": "2026-12-14T04:58:59.333Z",
+      "display": "60126 Styx Playground: Programs on Zcash, now with a completed language!",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5086",
+      "first_seen_at": "2026-12-14T16:23:49Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60127": {
+      "created_at": "2026-12-14T07:46:11.824Z",
+      "display": "60127 Grant Application - zip321-kit: ZIP-321 payment URI library and web tool (EN + Bahasa Indonesia) (Resubmission)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5084",
+      "first_seen_at": "2026-12-14T16:23:49Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60128": {
+      "created_at": "2026-12-14T11:08:08.196Z",
+      "display": "60128 Pay With Zcash via 0xramp: a 1 ZEC Community Content Contest",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5083",
+      "first_seen_at": "2026-12-14T16:23:49Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60137": {
+      "created_at": "2026-12-14T14:49:47.065Z",
+      "display": "60137 Grant Application - PlayLearn: Bahasa Indonesia Zcash Privacy & Wallet-Safety Education",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5080",
+      "first_seen_at": "2026-12-14T16:23:49Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60148": {
+      "created_at": "2026-12-14T15:42:47.771Z",
+      "display": "60148 Grant Application - XZprv: a Python-first self-custody wallet for native Monero and shielded Zcash",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5079",
+      "first_seen_at": "2026-12-14T16:23:49Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -17358,14 +17406,54 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5069",
       "first_seen_at": "2026-12-14T01:46:09Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:6991316619": {
+      "created_at": "2026-12-14T03:12:06Z",
+      "display": "#642 zip321-kit: ZIP-321 payment URI library and web tool (EN + Bahasa Indonesia) — Resubmission of #623",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5088",
+      "first_seen_at": "2026-12-14T16:23:49Z",
+      "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:6992132034": {
+      "created_at": "2026-12-14T04:17:05Z",
+      "display": "#643 XZprv: a Python-first self-custody wallet for native Monero and shielded Zcash",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5087",
+      "first_seen_at": "2026-12-14T16:23:49Z",
+      "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:6994854701": {
+      "created_at": "2026-12-14T07:28:02Z",
+      "display": "#644 Grant Application - Differential Fuzzing and Edge-Case Test Vectors for Zcash Cryptography",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5085",
+      "first_seen_at": "2026-12-14T16:23:49Z",
+      "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7001994387": {
+      "created_at": "2026-12-14T13:42:09Z",
+      "display": "#645 Grant Application - PlayLearn: Bahasa Indonesia Zcash Privacy & Wallet-Safety Education",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5082",
+      "first_seen_at": "2026-12-14T16:23:49Z",
+      "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7003216381": {
+      "created_at": "2026-12-14T14:36:01Z",
+      "display": "#646 Grant Application - ZecGuard-402: Strict ZIP-321 Parser, Transparent-Downgrade Firewall, 10K Differential Fuzzer & Shielded x402 Agent Payment SDK",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5081",
+      "first_seen_at": "2026-12-14T16:23:49Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-14T01:46:09Z",
-    "forum": "2026-12-14T01:46:09Z",
+    "fixed_orgs": "2026-12-14T16:23:49Z",
+    "forum": "2026-12-14T16:23:49Z",
     "github": "2026-12-14T01:46:09Z",
-    "zcg": "2026-12-14T01:46:09Z"
+    "zcg": "2026-12-14T16:23:49Z"
   }
 }
