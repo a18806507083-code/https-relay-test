@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-14T15:03:17Z",
+    "description": "CYIN: post-quantum security for Robinhood Chain wallets. Scanner, ML-DSA-44 identity, proofs and a quantum-safe vault.",
+    "detected_at": "2026-12-14T16:22:56Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet 46630"
+    ],
+    "full_name": "Larpradarbot/cyin",
+    "homepage": null,
+    "html_url": "https://github.com/Larpradarbot/cyin",
+    "pushed_at": "2026-12-14T15:05:32Z",
+    "repo_id": 1496494035,
+    "score": 9,
+    "tech_signals": [
+      "Lending/Vault",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
