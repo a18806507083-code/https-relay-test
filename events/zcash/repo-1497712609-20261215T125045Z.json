@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-15T11:52:23Z",
+    "detected_at": "2026-12-15T12:50:45Z",
+    "display": "regnatech/primiero-gateway-php",
+    "key": "repo:1497712609",
+    "metadata": {
+      "description": "Client PHP di Primiero Payments: pagamenti online, terminali in negozio (Cloud API), rimborsi e webhook. Con integrazione Laravel.",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "regnatech/primiero-gateway-php",
+      "homepage": "https://primiero-payments.com",
+      "pushed_at": "2026-12-15T11:52:31Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "SDK/library",
+        "application"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1497712609,
+    "url": "https://github.com/regnatech/primiero-gateway-php"
+  },
+  "schema": "zcash-fast-event/1"
+}
