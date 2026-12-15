@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-15T12:22:28Z",
+    "detected_at": "2026-12-15T12:50:45Z",
+    "display": "Dazn1/test6",
+    "key": "repo:1497746610",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "Dazn1/test6",
+      "homepage": null,
+      "pushed_at": "2026-12-15T12:23:19Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1497746610,
+    "url": "https://github.com/Dazn1/test6"
+  },
+  "schema": "zcash-fast-event/1"
+}
