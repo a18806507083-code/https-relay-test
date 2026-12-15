@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-15T11:28:27.932Z",
+    "detected_at": "2026-12-15T12:50:45Z",
+    "display": "60181 Can you convince zug to give you his zec?",
+    "key": "forum:60181",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "can-you-convince-zug-to-give-you-his-zec",
+      "title": "Can you convince zug to give you his zec?",
+      "topic_id": 60181
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60181,
+    "url": "https://forum.zcashcommunity.com/t/can-you-convince-zug-to-give-you-his-zec/60181"
+  },
+  "schema": "zcash-fast-event/1"
+}
