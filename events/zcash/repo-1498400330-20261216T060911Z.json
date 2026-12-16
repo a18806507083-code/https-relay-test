@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-15T21:47:28Z",
+    "detected_at": "2026-12-16T06:09:11Z",
+    "display": "giotto-84/SHGame",
+    "key": "repo:1498400330",
+    "metadata": {
+      "description": "Survival su mappa reale - beta",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "giotto-84/SHGame",
+      "homepage": null,
+      "pushed_at": "2026-12-16T05:47:30Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1498400330,
+    "url": "https://github.com/giotto-84/SHGame"
+  },
+  "schema": "zcash-fast-event/1"
+}
