@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T13:42:19Z",
+    "detected_at": "2026-12-16T17:04:40Z",
+    "display": "bllangozi-ccc/chlohen-tnwg",
+    "key": "repo:1499293919",
+    "metadata": {
+      "description": "ChloHen TNWG: Zcash Testnet wallet generator. Offline page, dice/coins/group randomness, K-of-N backup sections, printable cards. Testnet only, not audited.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "bllangozi-ccc/chlohen-tnwg",
+      "homepage": null,
+      "pushed_at": "2026-12-16T13:42:49Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1499293919,
+    "url": "https://github.com/bllangozi-ccc/chlohen-tnwg"
+  },
+  "schema": "zcash-fast-event/1"
+}
