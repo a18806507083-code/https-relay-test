@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-16T17:04:40Z",
+  "last_run_at": "2026-12-16T23:24:20Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-16T05:39:11Z",
+      "cutoff": "2026-12-16T16:34:40Z",
       "matches": 1,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-16T05:39:11Z",
-      "matches": 8,
+      "cutoff": "2026-12-16T16:34:40Z",
+      "matches": 4,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-16T05:39:11Z",
-      "matches": 15,
-      "status": "PASS"
+      "cutoff": "2026-12-16T16:34:40Z",
+      "error": "GitHub HTTP 403: https://api.github.com/search/repositories?q=%22cash.z.ecc.android.sdk%22+in%3Areadme+created%3A%3E%3D2026-12-16+fork%3Afalse+archived%3Afalse&sort=updated&order=desc&per_page=50: {\n\t\"message\": \"API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID 186A:873B6:61C363:117882C:6B231DA9 and timestamp 2026-12-16 23:24:25 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https:\\/\\/docs.github.com\\/en\\/site-policy\\/github-terms\\/github-terms-of-service)\",\n\t\"documentation_url\": \"https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting\",\n\t\"status\": \"403\"\n}\n",
+      "status": "FAIL"
     },
     "zcg": {
-      "cutoff": "2026-12-16T05:39:11Z",
-      "matches": 0,
+      "cutoff": "2026-12-16T16:34:40Z",
+      "matches": 1,
       "status": "PASS"
     }
   },
@@ -4925,6 +4925,30 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5125",
       "first_seen_at": "2026-12-16T17:04:40Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60237": {
+      "created_at": "2026-12-16T19:47:03.633Z",
+      "display": "60237 Grant Application - Independent conformance and differential testing of Bonsai post-quantum signatures",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5151",
+      "first_seen_at": "2026-12-16T23:24:20Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60238": {
+      "created_at": "2026-12-16T19:49:28.216Z",
+      "display": "60238 Gleyo: From a ZecHub Hackathon Project to a Colosseum Crypto World's Fair Winner",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5150",
+      "first_seen_at": "2026-12-16T23:24:20Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60247": {
+      "created_at": "2026-12-16T21:25:11.371Z",
+      "display": "60247 Grant Application: zec-endpoint-check — light-client endpoint privacy & reliability checker + open dataset",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5147",
+      "first_seen_at": "2026-12-16T23:24:20Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -16055,6 +16079,14 @@
       "first_seen_at": "2026-12-16T17:04:40Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1499752545": {
+      "created_at": "2026-12-16T20:11:57Z",
+      "display": "ShieldedLabs/epoch-joinsplit",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5149",
+      "first_seen_at": "2026-12-16T23:24:20Z",
+      "source": "FIXED_ORG_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -17734,14 +17766,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5109",
       "first_seen_at": "2026-12-16T06:09:11Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7062154425": {
+      "created_at": "2026-12-16T20:23:05Z",
+      "display": "#661 Grant Application - {Application Name}",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5148",
+      "first_seen_at": "2026-12-16T23:24:20Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-16T17:04:40Z",
-    "forum": "2026-12-16T17:04:40Z",
+    "fixed_orgs": "2026-12-16T23:24:20Z",
+    "forum": "2026-12-16T23:24:20Z",
     "github": "2026-12-16T17:04:40Z",
-    "zcg": "2026-12-16T17:04:40Z"
+    "zcg": "2026-12-16T23:24:20Z"
   }
 }
