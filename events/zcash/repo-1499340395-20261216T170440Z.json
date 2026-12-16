@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T14:18:26Z",
+    "detected_at": "2026-12-16T17:04:40Z",
+    "display": "Dazn1/test21",
+    "key": "repo:1499340395",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "Dazn1/test21",
+      "homepage": null,
+      "pushed_at": "2026-12-16T14:19:39Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1499340395,
+    "url": "https://github.com/Dazn1/test21"
+  },
+  "schema": "zcash-fast-event/1"
+}
