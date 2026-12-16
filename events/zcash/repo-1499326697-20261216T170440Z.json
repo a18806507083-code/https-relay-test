@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T14:07:31Z",
+    "detected_at": "2026-12-16T17:04:40Z",
+    "display": "assemdido/zecaudit",
+    "key": "repo:1499326697",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "librustzcash",
+        "node/indexer"
+      ],
+      "full_name": "assemdido/zecaudit",
+      "homepage": null,
+      "pushed_at": "2026-12-16T14:30:07Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1499326697,
+    "url": "https://github.com/assemdido/zecaudit"
+  },
+  "schema": "zcash-fast-event/1"
+}
