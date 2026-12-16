@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T15:10:44Z",
+    "description": "Quantum randomness oracle, quantum compute market and Lamport post-quantum vault for Robinhood Chain. Entropy and jobs run on IBM quantum hardware.",
+    "detected_at": "2026-12-16T17:04:08Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH mainnet RPC",
+      "RH Blockscout",
+      "RH testnet 46630"
+    ],
+    "full_name": "quditlive/qudit",
+    "homepage": "https://qudit.live",
+    "html_url": "https://github.com/quditlive/qudit",
+    "pushed_at": "2026-12-16T16:29:18Z",
+    "repo_id": 1499408477,
+    "score": 16,
+    "tech_signals": [
+      "Oracle",
+      "Lending/Vault",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
