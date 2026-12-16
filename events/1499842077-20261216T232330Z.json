@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T21:46:47Z",
+    "description": "Minimum MCAP, volume and transactions for 18 crypto trending lists (DexScreener, GeckoTerminal, Phantom, CoinGecko, CoinMarketCap...). By SolanaMaker.",
+    "detected_at": "2026-12-16T23:23:30Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "Tabaza/crypto-trending-requirements",
+    "homepage": "https://solanamaker.com/services/",
+    "html_url": "https://github.com/Tabaza/crypto-trending-requirements",
+    "pushed_at": "2026-12-16T21:47:02Z",
+    "repo_id": 1499842077,
+    "score": 6,
+    "tech_signals": [
+      "Uniswap",
+      "Derivatives"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
