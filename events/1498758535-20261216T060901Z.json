@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T05:19:05Z",
+    "description": "Private vault, swaps, pools, staking and perpetuals with zero-knowledge proofs",
+    "detected_at": "2026-12-16T06:09:01Z",
+    "direct_signals": [
+      "chainId 4663"
+    ],
+    "full_name": "nightvault-team/nightvault",
+    "homepage": "https://nightvault.uk",
+    "html_url": "https://github.com/nightvault-team/nightvault",
+    "pushed_at": "2026-12-16T05:35:55Z",
+    "repo_id": 1498758535,
+    "score": 9,
+    "tech_signals": [
+      "RWA/stock",
+      "Oracle",
+      "Lending/Vault",
+      "Derivatives",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
