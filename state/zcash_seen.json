@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-16T23:24:20Z",
+  "last_run_at": "2026-12-17T03:20:34Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-16T16:34:40Z",
+      "cutoff": "2026-12-16T22:54:20Z",
       "matches": 1,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-16T16:34:40Z",
-      "matches": 4,
+      "cutoff": "2026-12-16T22:54:20Z",
+      "matches": 3,
       "status": "PASS"
     },
     "github": {
       "cutoff": "2026-12-16T16:34:40Z",
-      "error": "GitHub HTTP 403: https://api.github.com/search/repositories?q=%22cash.z.ecc.android.sdk%22+in%3Areadme+created%3A%3E%3D2026-12-16+fork%3Afalse+archived%3Afalse&sort=updated&order=desc&per_page=50: {\n\t\"message\": \"API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID 186A:873B6:61C363:117882C:6B231DA9 and timestamp 2026-12-16 23:24:25 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https:\\/\\/docs.github.com\\/en\\/site-policy\\/github-terms\\/github-terms-of-service)\",\n\t\"documentation_url\": \"https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting\",\n\t\"status\": \"403\"\n}\n",
-      "status": "FAIL"
+      "matches": 12,
+      "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-16T16:34:40Z",
-      "matches": 1,
+      "cutoff": "2026-12-16T22:54:20Z",
+      "matches": 2,
       "status": "PASS"
     }
   },
@@ -4949,6 +4949,30 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5147",
       "first_seen_at": "2026-12-16T23:24:20Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60249": {
+      "created_at": "2026-12-16T23:34:39.510Z",
+      "display": "60249 Grant Application - Zcash Indonesia Pilot: Bahasa Indonesia ZecHub Pages + Short Explainer Videos",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5158",
+      "first_seen_at": "2026-12-17T03:20:34Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60254": {
+      "created_at": "2026-12-17T00:23:45.366Z",
+      "display": "60254 Grant Application - Amanah Shielded: Privacy-Preserving Community Trust Funds with Zcash ($7,800)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5156",
+      "first_seen_at": "2026-12-17T03:20:34Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60255": {
+      "created_at": "2026-12-17T01:52:30.229Z",
+      "display": "60255 Engineering Behind Ironwood and Beyond",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5153",
+      "first_seen_at": "2026-12-17T03:20:34Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -16087,6 +16111,62 @@
       "first_seen_at": "2026-12-16T23:24:20Z",
       "source": "FIXED_ORG_NEW_REPO"
     },
+    "repo:1499781067": {
+      "created_at": "2026-12-16T20:40:47Z",
+      "display": "PhucPM89/zeroline-bnb",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5163",
+      "first_seen_at": "2026-12-17T03:20:34Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1499875285": {
+      "created_at": "2026-12-16T22:25:52Z",
+      "display": "fabiofurini/capital-budgeting-dp",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5162",
+      "first_seen_at": "2026-12-17T03:20:34Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1499881533": {
+      "created_at": "2026-12-16T22:33:34Z",
+      "display": "E-zec/online-activities-support",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5161",
+      "first_seen_at": "2026-12-17T03:20:34Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1499886272": {
+      "created_at": "2026-12-16T22:39:30Z",
+      "display": "koba4real/zaino-01-programmazione-dinamica",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5160",
+      "first_seen_at": "2026-12-17T03:20:34Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1499923088": {
+      "created_at": "2026-12-16T23:31:18Z",
+      "display": "Feeeerro/instagram-agent-skill-it",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5159",
+      "first_seen_at": "2026-12-17T03:20:34Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1500008182": {
+      "created_at": "2026-12-17T01:28:04Z",
+      "display": "zodl-inc/zakura-distroless",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5154",
+      "first_seen_at": "2026-12-17T03:20:34Z",
+      "source": "FIXED_ORG_NEW_REPO"
+    },
+    "repo:1500039263": {
+      "created_at": "2026-12-17T02:07:56Z",
+      "display": "sorukumar/bls12381-subgroup-pairing-lean",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5152",
+      "first_seen_at": "2026-12-17T03:20:34Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -17774,14 +17854,30 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5148",
       "first_seen_at": "2026-12-16T23:24:20Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7065998068": {
+      "created_at": "2026-12-17T00:07:20Z",
+      "display": "#662 Grant Application - Amanah Shielded",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5157",
+      "first_seen_at": "2026-12-17T03:20:34Z",
+      "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7067011387": {
+      "created_at": "2026-12-17T01:18:19Z",
+      "display": "#663 Grant Application - StableWallet Shielded Zcash Wallet",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5155",
+      "first_seen_at": "2026-12-17T03:20:34Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-16T23:24:20Z",
-    "forum": "2026-12-16T23:24:20Z",
-    "github": "2026-12-16T17:04:40Z",
-    "zcg": "2026-12-16T23:24:20Z"
+    "fixed_orgs": "2026-12-17T03:20:34Z",
+    "forum": "2026-12-17T03:20:34Z",
+    "github": "2026-12-17T03:20:34Z",
+    "zcg": "2026-12-17T03:20:34Z"
   }
 }
