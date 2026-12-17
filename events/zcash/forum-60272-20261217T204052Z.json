@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-17T19:16:36.945Z",
+    "detected_at": "2026-12-17T20:40:52Z",
+    "display": "60272 Q4 2026 Coinholder-Directed Retroactive Grant Program (CDRGP) Voting Now Open!",
+    "key": "forum:60272",
+    "metadata": {
+      "category_id": 54,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "q4-2026-coinholder-directed-retroactive-grant-program-cdrgp-voting-now-open",
+      "title": "Q4 2026 Coinholder-Directed Retroactive Grant Program (CDRGP) Voting Now Open!",
+      "topic_id": 60272
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60272,
+    "url": "https://forum.zcashcommunity.com/t/q4-2026-coinholder-directed-retroactive-grant-program-cdrgp-voting-now-open/60272"
+  },
+  "schema": "zcash-fast-event/1"
+}
