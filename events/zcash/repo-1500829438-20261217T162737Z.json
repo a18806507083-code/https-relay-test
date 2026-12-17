@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-17T15:05:43Z",
+    "detected_at": "2026-12-17T16:27:37Z",
+    "display": "sambenedetto/inv-locker",
+    "key": "repo:1500829438",
+    "metadata": {
+      "description": "Mod Fabric per Minecraft 26.3: ordina inventario e casse e blocca gli slot",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "sambenedetto/inv-locker",
+      "homepage": null,
+      "pushed_at": "2026-12-17T15:12:00Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1500829438,
+    "url": "https://github.com/sambenedetto/inv-locker"
+  },
+  "schema": "zcash-fast-event/1"
+}
