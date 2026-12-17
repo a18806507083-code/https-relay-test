@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-17T16:50:32.554Z",
+    "detected_at": "2026-12-17T20:40:52Z",
+    "display": "60268 Zebra Nu8.0 Pros and Problems (Mining issues)",
+    "key": "forum:60268",
+    "metadata": {
+      "category_id": 12,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zebra-nu8-0-pros-and-problems-mining-issues",
+      "title": "Zebra Nu8.0 Pros and Problems (Mining issues)",
+      "topic_id": 60268
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60268,
+    "url": "https://forum.zcashcommunity.com/t/zebra-nu8-0-pros-and-problems-mining-issues/60268"
+  },
+  "schema": "zcash-fast-event/1"
+}
