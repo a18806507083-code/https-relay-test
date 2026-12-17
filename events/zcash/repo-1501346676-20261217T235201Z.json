@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-17T23:50:47Z",
+    "detected_at": "2026-12-17T23:52:01Z",
+    "display": "sayfmuhammad863/zec-topup-bnb",
+    "key": "repo:1501346676",
+    "metadata": {
+      "description": "ZecTopUpBNB: fund a fresh BNB Chain wallet with shielded ZEC via Noir Wallet - private memo carries the payout address (BNB Privacy Hackathon, Shielded Labs x NoirWallet track)",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "sayfmuhammad863/zec-topup-bnb",
+      "homepage": null,
+      "pushed_at": "2026-12-17T23:51:37Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "protocol/ZK",
+        "application"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1501346676,
+    "url": "https://github.com/sayfmuhammad863/zec-topup-bnb"
+  },
+  "schema": "zcash-fast-event/1"
+}
