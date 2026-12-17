@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-17T03:20:34Z",
+  "last_run_at": "2026-12-17T10:06:06Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-16T22:54:20Z",
-      "matches": 1,
+      "cutoff": "2026-12-17T02:50:34Z",
+      "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-16T22:54:20Z",
-      "matches": 3,
+      "cutoff": "2026-12-17T02:50:34Z",
+      "matches": 1,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-16T16:34:40Z",
-      "matches": 12,
+      "cutoff": "2026-12-17T02:50:34Z",
+      "matches": 3,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-16T22:54:20Z",
-      "matches": 2,
+      "cutoff": "2026-12-17T02:50:34Z",
+      "matches": 0,
       "status": "PASS"
     }
   },
@@ -4973,6 +4973,14 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5153",
       "first_seen_at": "2026-12-17T03:20:34Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60258": {
+      "created_at": "2026-12-17T10:03:01.297Z",
+      "display": "60258 NU8 is live: post-quantum signatures arrive on Zcash Mainnet",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5165",
+      "first_seen_at": "2026-12-17T10:06:06Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -16167,6 +16175,30 @@
       "first_seen_at": "2026-12-17T03:20:34Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1500158125": {
+      "created_at": "2026-12-17T04:37:15Z",
+      "display": "logicvoid0x/frost-go",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5168",
+      "first_seen_at": "2026-12-17T10:06:06Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1500402143": {
+      "created_at": "2026-12-17T08:53:55Z",
+      "display": "ishandutta2007/Awesome-Payment-Processing",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5167",
+      "first_seen_at": "2026-12-17T10:06:06Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1500410891": {
+      "created_at": "2026-12-17T09:01:41Z",
+      "display": "makkentoshi/ledgerproof-z",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5166",
+      "first_seen_at": "2026-12-17T10:06:06Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -17875,9 +17907,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-17T03:20:34Z",
-    "forum": "2026-12-17T03:20:34Z",
-    "github": "2026-12-17T03:20:34Z",
-    "zcg": "2026-12-17T03:20:34Z"
+    "fixed_orgs": "2026-12-17T10:06:06Z",
+    "forum": "2026-12-17T10:06:06Z",
+    "github": "2026-12-17T10:06:06Z",
+    "zcg": "2026-12-17T10:06:06Z"
   }
 }
