@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-17T14:45:10Z",
+    "description": null,
+    "detected_at": "2026-12-17T16:27:09Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "Dickybima/voda",
+    "homepage": "https://voda-one.vercel.app",
+    "html_url": "https://github.com/Dickybima/voda",
+    "pushed_at": "2026-12-17T15:50:01Z",
+    "repo_id": 1500803603,
+    "score": 5,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
