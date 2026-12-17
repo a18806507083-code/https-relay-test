@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T20:40:47Z",
+    "detected_at": "2026-12-17T03:20:34Z",
+    "display": "PhucPM89/zeroline-bnb",
+    "key": "repo:1499781067",
+    "metadata": {
+      "description": "Compliant Maker-Blind ZK-HTLC bringing Shielded ZEC to BNB Chain via NoirWallet SDK, Zcash OP_SHA256 P2SH, and Dual-Root BN254 Groth16 Proof-of-Innocence",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "PhucPM89/zeroline-bnb",
+      "homepage": null,
+      "pushed_at": "2026-12-16T20:52:27Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1499781067,
+    "url": "https://github.com/PhucPM89/zeroline-bnb"
+  },
+  "schema": "zcash-fast-event/1"
+}
