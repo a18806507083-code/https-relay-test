@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-17T13:17:30Z",
+    "detected_at": "2026-12-17T16:27:37Z",
+    "display": "wwh001217/shieldlens-anomapay",
+    "key": "repo:1500694453",
+    "metadata": {
+      "description": "ShieldLens - AnomaPay privacy made easy",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "wwh001217/shieldlens-anomapay",
+      "homepage": null,
+      "pushed_at": "2026-12-17T15:38:15Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1500694453,
+    "url": "https://github.com/wwh001217/shieldlens-anomapay"
+  },
+  "schema": "zcash-fast-event/1"
+}
