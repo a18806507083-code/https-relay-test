@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-17T08:53:55Z",
+    "detected_at": "2026-12-17T10:06:06Z",
+    "display": "ishandutta2007/Awesome-Payment-Processing",
+    "key": "repo:1500402143",
+    "metadata": {
+      "description": "Top Payment Processing (Opensource)  Star if you like it! ",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "ishandutta2007/Awesome-Payment-Processing",
+      "homepage": null,
+      "pushed_at": "2026-12-17T09:08:01Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1500402143,
+    "url": "https://github.com/ishandutta2007/Awesome-Payment-Processing"
+  },
+  "schema": "zcash-fast-event/1"
+}
