@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T22:39:30Z",
+    "detected_at": "2026-12-17T03:20:34Z",
+    "display": "koba4real/zaino-01-programmazione-dinamica",
+    "key": "repo:1499886272",
+    "metadata": {
+      "description": "Elaborato di Algoritmi e Strutture Dati (a.a. 2025-26): il problema dello zaino 0/1 con la programmazione dinamica, varianti a memoria ridotta e sperimentazione",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "koba4real/zaino-01-programmazione-dinamica",
+      "homepage": null,
+      "pushed_at": "2026-12-16T22:44:05Z",
+      "tech_signals": [
+        "node/indexer",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1499886272,
+    "url": "https://github.com/koba4real/zaino-01-programmazione-dinamica"
+  },
+  "schema": "zcash-fast-event/1"
+}
