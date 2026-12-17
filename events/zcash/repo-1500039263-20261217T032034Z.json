@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-17T02:07:56Z",
+    "detected_at": "2026-12-17T03:20:34Z",
+    "display": "sorukumar/bls12381-subgroup-pairing-lean",
+    "key": "repo:1500039263",
+    "metadata": {
+      "description": "Machine-checked Lean 4 formalization of BLS12-381 fast endomorphism subgroup checks, universal cofactor coprimality, and the sharp G_T unitary-torus parity dichotomy separating BLS12-381 from BLS12-377.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "sorukumar/bls12381-subgroup-pairing-lean",
+      "homepage": null,
+      "pushed_at": "2026-12-17T02:08:01Z",
+      "tech_signals": [
+        "protocol/ZK"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1500039263,
+    "url": "https://github.com/sorukumar/bls12381-subgroup-pairing-lean"
+  },
+  "schema": "zcash-fast-event/1"
+}
