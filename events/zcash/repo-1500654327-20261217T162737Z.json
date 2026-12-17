@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-17T12:43:29Z",
+    "detected_at": "2026-12-17T16:27:37Z",
+    "display": "syk808/zeccollat-bnb",
+    "key": "repo:1500654327",
+    "metadata": {
+      "description": "Shielded ZEC-backed collateral vault on BNB Smart Chain: NoirWallet adapter, on-chain BN254 Sigma-OR range proofs (0x06/0x07), witness-attested zUSD, and SHA-256 atomic HTLC (0x02)",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "syk808/zeccollat-bnb",
+      "homepage": null,
+      "pushed_at": "2026-12-17T12:54:26Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1500654327,
+    "url": "https://github.com/syk808/zeccollat-bnb"
+  },
+  "schema": "zcash-fast-event/1"
+}
