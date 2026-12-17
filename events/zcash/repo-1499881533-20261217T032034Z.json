@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T22:33:34Z",
+    "detected_at": "2026-12-17T03:20:34Z",
+    "display": "E-zec/online-activities-support",
+    "key": "repo:1499881533",
+    "metadata": {
+      "description": "activities in which I participate solely by providing support",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "E-zec/online-activities-support",
+      "homepage": null,
+      "pushed_at": "2026-12-16T22:35:37Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1499881533,
+    "url": "https://github.com/E-zec/online-activities-support"
+  },
+  "schema": "zcash-fast-event/1"
+}
