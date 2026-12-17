@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-17T16:27:37Z",
+  "last_run_at": "2026-12-17T20:40:52Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-17T09:36:06Z",
+      "cutoff": "2026-12-17T15:57:37Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-17T09:36:06Z",
-      "matches": 1,
+      "cutoff": "2026-12-17T15:57:37Z",
+      "matches": 4,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-17T09:36:06Z",
+      "cutoff": "2026-12-17T15:57:37Z",
       "matches": 4,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-17T09:36:06Z",
-      "matches": 0,
+      "cutoff": "2026-12-17T15:57:37Z",
+      "matches": 1,
       "status": "PASS"
     }
   },
@@ -4981,6 +4981,38 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5165",
       "first_seen_at": "2026-12-17T10:06:06Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60268": {
+      "created_at": "2026-12-17T16:50:32.554Z",
+      "display": "60268 Zebra Nu8.0 Pros and Problems (Mining issues)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5190",
+      "first_seen_at": "2026-12-17T20:40:52Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60271": {
+      "created_at": "2026-12-17T19:01:35.475Z",
+      "display": "60271 Zcash India 2027",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5186",
+      "first_seen_at": "2026-12-17T20:40:52Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60272": {
+      "created_at": "2026-12-17T19:16:36.945Z",
+      "display": "60272 Q4 2026 Coinholder-Directed Retroactive Grant Program (CDRGP) Voting Now Open!",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5184",
+      "first_seen_at": "2026-12-17T20:40:52Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60273": {
+      "created_at": "2026-12-17T20:12:08.294Z",
+      "display": "60273 NU8 and Bonsai: a ZEC holder's migration guide",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5183",
+      "first_seen_at": "2026-12-17T20:40:52Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -16231,6 +16263,38 @@
       "first_seen_at": "2026-12-17T16:27:37Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1500950465": {
+      "created_at": "2026-12-17T16:46:03Z",
+      "display": "Moserokak/zcash-build-weekend",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5191",
+      "first_seen_at": "2026-12-17T20:40:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1501013451": {
+      "created_at": "2026-12-17T17:40:06Z",
+      "display": "Cry216/For-tournament-Zcash",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5189",
+      "first_seen_at": "2026-12-17T20:40:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1501057272": {
+      "created_at": "2026-12-17T18:19:04Z",
+      "display": "mndgdd/ZecneroMiner-Linux",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5188",
+      "first_seen_at": "2026-12-17T20:40:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1501107831": {
+      "created_at": "2026-12-17T19:07:16Z",
+      "display": "simsue-labs/zecsettle",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5185",
+      "first_seen_at": "2026-12-17T20:40:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -17934,14 +17998,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5155",
       "first_seen_at": "2026-12-17T03:20:34Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7085610944": {
+      "created_at": "2026-12-17T18:49:51Z",
+      "display": "#664 Grant Application - Zcash India 2027",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5187",
+      "first_seen_at": "2026-12-17T20:40:52Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-17T16:27:37Z",
-    "forum": "2026-12-17T16:27:37Z",
-    "github": "2026-12-17T16:27:37Z",
-    "zcg": "2026-12-17T16:27:37Z"
+    "fixed_orgs": "2026-12-17T20:40:52Z",
+    "forum": "2026-12-17T20:40:52Z",
+    "github": "2026-12-17T20:40:52Z",
+    "zcg": "2026-12-17T20:40:52Z"
   }
 }
