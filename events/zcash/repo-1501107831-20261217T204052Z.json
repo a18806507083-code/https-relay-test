@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-17T19:07:16Z",
+    "detected_at": "2026-12-17T20:40:52Z",
+    "display": "simsue-labs/zecsettle",
+    "key": "repo:1501107831",
+    "metadata": {
+      "description": "ZEC private checkout for BNB Chain merchants: shielded Zcash payment, memo-bound invoice, onchain settlement without linking payer to payment",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "simsue-labs/zecsettle",
+      "homepage": null,
+      "pushed_at": "2026-12-17T20:30:27Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1501107831,
+    "url": "https://github.com/simsue-labs/zecsettle"
+  },
+  "schema": "zcash-fast-event/1"
+}
