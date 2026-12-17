@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2026-12-17T17:40:06Z",
+    "detected_at": "2026-12-17T20:40:52Z",
+    "display": "Cry216/For-tournament-Zcash",
+    "key": "repo:1501013451",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "librustzcash"
+      ],
+      "full_name": "Cry216/For-tournament-Zcash",
+      "homepage": null,
+      "pushed_at": "2026-12-17T18:56:10Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1501013451,
+    "url": "https://github.com/Cry216/For-tournament-Zcash"
+  },
+  "schema": "zcash-fast-event/1"
+}
