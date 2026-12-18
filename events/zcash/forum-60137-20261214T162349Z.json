@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-14T14:49:47.065Z",
+    "detected_at": "2026-12-14T16:23:49Z",
+    "display": "60137 Grant Application - PlayLearn: Bahasa Indonesia Zcash Privacy & Wallet-Safety Education",
+    "key": "forum:60137",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-playlearn-bahasa-indonesia-zcash-privacy-wallet-safety-education",
+      "title": "Grant Application - PlayLearn: Bahasa Indonesia Zcash Privacy & Wallet-Safety Education",
+      "topic_id": 60137
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60137,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-playlearn-bahasa-indonesia-zcash-privacy-wallet-safety-education/60137"
+  },
+  "schema": "zcash-fast-event/1"
+}
