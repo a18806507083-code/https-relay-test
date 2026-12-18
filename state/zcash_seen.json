@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-18T19:53:07Z",
+  "last_run_at": "2026-12-18T23:11:08Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-18T14:55:19Z",
+      "cutoff": "2026-12-18T19:23:07Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-18T14:55:19Z",
-      "matches": 0,
+      "cutoff": "2026-12-18T19:23:07Z",
+      "matches": 4,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-18T14:55:19Z",
-      "matches": 12,
+      "cutoff": "2026-12-18T19:23:07Z",
+      "matches": 3,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-18T14:55:19Z",
+      "cutoff": "2026-12-18T19:23:07Z",
       "matches": 3,
       "status": "PASS"
     }
@@ -5029,6 +5029,38 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5209",
       "first_seen_at": "2026-12-18T15:25:19Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60294": {
+      "created_at": "2026-12-18T20:12:08.780Z",
+      "display": "60294 Grant Application - Zebra and Zakura Consensus Agreement: Differential Testing of Transaction Parsing and Validation",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5237",
+      "first_seen_at": "2026-12-18T23:11:08Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60295": {
+      "created_at": "2026-12-18T20:47:02.011Z",
+      "display": "60295 Navigating NU8 with Zodl",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5235",
+      "first_seen_at": "2026-12-18T23:11:08Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60301": {
+      "created_at": "2026-12-18T21:41:51.804Z",
+      "display": "60301 Grant Application - PharosWatch: light-wallet server health and conformance",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5233",
+      "first_seen_at": "2026-12-18T23:11:08Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60306": {
+      "created_at": "2026-12-18T22:48:57.685Z",
+      "display": "60306 Grant Application - FROST Formal Models for Zcash ($15,000)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5231",
+      "first_seen_at": "2026-12-18T23:11:08Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -16447,6 +16479,14 @@
       "first_seen_at": "2026-12-18T19:53:07Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1502518096": {
+      "created_at": "2026-12-18T20:20:40Z",
+      "display": "patjaeg/all-my-money",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5236",
+      "first_seen_at": "2026-12-18T23:11:08Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -18198,14 +18238,30 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5216",
       "first_seen_at": "2026-12-18T19:53:07Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7111070094": {
+      "created_at": "2026-12-18T20:52:28Z",
+      "display": "#670 Grant Application - PharosWatch: light-wallet server health and conformance",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5234",
+      "first_seen_at": "2026-12-18T23:11:08Z",
+      "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7112474267": {
+      "created_at": "2026-12-18T22:24:02Z",
+      "display": "#671 Grant Application - Norelix: Shielded ZEC Payments in a Multi-Asset Merchant API",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5232",
+      "first_seen_at": "2026-12-18T23:11:08Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-18T19:53:07Z",
-    "forum": "2026-12-18T19:53:07Z",
-    "github": "2026-12-18T19:53:07Z",
-    "zcg": "2026-12-18T19:53:07Z"
+    "fixed_orgs": "2026-12-18T23:11:08Z",
+    "forum": "2026-12-18T23:11:08Z",
+    "github": "2026-12-18T23:11:08Z",
+    "zcg": "2026-12-18T23:11:08Z"
   }
 }
