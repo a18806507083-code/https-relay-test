@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T12:54:47.286Z",
+    "detected_at": "2026-12-03T12:54:36Z",
+    "display": "59890 AI, Quantum Computing & The Future of Zcash",
+    "key": "forum:59890",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "ai-quantum-computing-the-future-of-zcash",
+      "title": "AI, Quantum Computing & The Future of Zcash",
+      "topic_id": 59890
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59890,
+    "url": "https://forum.zcashcommunity.com/t/ai-quantum-computing-the-future-of-zcash/59890"
+  },
+  "schema": "zcash-fast-event/1"
+}
