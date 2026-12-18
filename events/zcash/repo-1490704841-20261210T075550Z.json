@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-10T02:35:09Z",
+    "detected_at": "2026-12-10T07:55:50Z",
+    "display": "p00rtal/p00rtal",
+    "key": "repo:1490704841",
+    "metadata": {
+      "description": "A bridge to shielded ZEC: private testnet snapshot",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "p00rtal/p00rtal",
+      "homepage": null,
+      "pushed_at": "2026-12-10T02:35:35Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1490704841,
+    "url": "https://github.com/p00rtal/p00rtal"
+  },
+  "schema": "zcash-fast-event/1"
+}
