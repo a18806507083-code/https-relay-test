@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T03:43:42Z",
+    "description": "The AI trading desk that shows its work: agent crew, human-approved orders, pre-registered research, guardrails for Robinhood Chain and Solana.",
+    "detected_at": "2026-11-29T03:45:02Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "EnKryptedVentures/neurobroker",
+    "homepage": null,
+    "html_url": "https://github.com/EnKryptedVentures/neurobroker",
+    "pushed_at": "2026-11-29T03:43:46Z",
+    "repo_id": 1476229428,
+    "score": 9,
+    "tech_signals": [
+      "RWA/stock",
+      "Agent/MCP",
+      "Derivatives"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
