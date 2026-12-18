@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-05T17:10:33Z",
+    "detected_at": "2026-12-05T22:00:52Z",
+    "display": "receivify/receivify-sdks",
+    "key": "repo:1484917113",
+    "metadata": {
+      "description": "Official Receivify SDKs for Node.js, Python, PHP, .NET, C++, Go, Ruby, Java/Kotlin and Rust. Accept crypto with one API call: invoices, forwarding addresses and signed webhooks. https://receivify.io",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "receivify/receivify-sdks",
+      "homepage": "https://receivify.io",
+      "pushed_at": "2026-12-05T17:11:39Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1484917113,
+    "url": "https://github.com/receivify/receivify-sdks"
+  },
+  "schema": "zcash-fast-event/1"
+}
