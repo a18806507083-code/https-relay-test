@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-13T16:08:40Z",
+    "detected_at": "2026-12-14T01:46:09Z",
+    "display": "nikkolasg/sumi",
+    "key": "repo:1495225087",
+    "metadata": {
+      "description": "Sumi: a post-quantum vote for Zcash coin holders, explained one screen at a time",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "nikkolasg/sumi",
+      "homepage": null,
+      "pushed_at": "2026-12-13T20:31:03Z",
+      "tech_signals": [
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1495225087,
+    "url": "https://github.com/nikkolasg/sumi"
+  },
+  "schema": "zcash-fast-event/1"
+}
