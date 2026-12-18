@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-17T01:52:30.229Z",
+    "detected_at": "2026-12-17T03:20:34Z",
+    "display": "60255 Engineering Behind Ironwood and Beyond",
+    "key": "forum:60255",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "engineering-behind-ironwood-and-beyond",
+      "title": "Engineering Behind Ironwood and Beyond",
+      "topic_id": 60255
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60255,
+    "url": "https://forum.zcashcommunity.com/t/engineering-behind-ironwood-and-beyond/60255"
+  },
+  "schema": "zcash-fast-event/1"
+}
