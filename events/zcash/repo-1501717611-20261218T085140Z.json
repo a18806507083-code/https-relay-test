@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-18T07:50:19Z",
+    "detected_at": "2026-12-18T08:51:40Z",
+    "display": "pallascash/pallas",
+    "key": "repo:1501717611",
+    "metadata": {
+      "description": "Zcash fork with shielded assets live, bridge any Solana token in fully private",
+      "direct_signals": [
+        "Zcash",
+        "node/indexer"
+      ],
+      "full_name": "pallascash/pallas",
+      "homepage": null,
+      "pushed_at": "2026-12-18T08:00:04Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1501717611,
+    "url": "https://github.com/pallascash/pallas"
+  },
+  "schema": "zcash-fast-event/1"
+}
