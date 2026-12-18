@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T15:21:36Z",
+    "description": "Escrow and delivery-bond contracts behind Shipped, live on Robinhood Chain: the exact source of every mainnet contract, with tests, specification and deployment record.",
+    "detected_at": "2026-11-29T15:23:05Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH mainnet RPC",
+      "RH Blockscout"
+    ],
+    "full_name": "shippedagents/shipped-registry",
+    "homepage": "https://shippedagents.com",
+    "html_url": "https://github.com/shippedagents/shipped-registry",
+    "pushed_at": "2026-11-29T15:21:58Z",
+    "repo_id": 1476761794,
+    "score": 18,
+    "tech_signals": [
+      "Lending/Vault",
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
