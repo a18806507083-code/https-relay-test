@@ -1,0 +1,33 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T22:28:36Z",
+    "detected_at": "2026-12-07T01:23:35Z",
+    "display": "deegalabs/konclave-release-proof-b",
+    "key": "repo:1486284714",
+    "metadata": {
+      "description": "Throwaway repository for a release workflow dry run; deleted after the run",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "librustzcash"
+      ],
+      "full_name": "deegalabs/konclave-release-proof-b",
+      "homepage": null,
+      "pushed_at": "2026-12-06T22:59:26Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1486284714,
+    "url": "https://github.com/deegalabs/konclave-release-proof-b"
+  },
+  "schema": "zcash-fast-event/1"
+}
