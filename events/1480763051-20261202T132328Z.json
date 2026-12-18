@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T13:19:31Z",
+    "description": null,
+    "detected_at": "2026-12-02T13:23:28Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH Blockscout"
+    ],
+    "full_name": "warpdexproject/warpdexproject",
+    "homepage": null,
+    "html_url": "https://github.com/warpdexproject/warpdexproject",
+    "pushed_at": "2026-12-02T13:21:50Z",
+    "repo_id": 1480763051,
+    "score": 13,
+    "tech_signals": [
+      "Lending/Vault",
+      "Agent/MCP",
+      "Launchpad",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
