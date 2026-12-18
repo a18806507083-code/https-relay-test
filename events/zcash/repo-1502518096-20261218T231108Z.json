@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-18T20:20:40Z",
+    "detected_at": "2026-12-18T23:11:08Z",
+    "display": "patjaeg/all-my-money",
+    "key": "repo:1502518096",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "patjaeg/all-my-money",
+      "homepage": null,
+      "pushed_at": "2026-12-18T20:49:05Z",
+      "tech_signals": [
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1502518096,
+    "url": "https://github.com/patjaeg/all-my-money"
+  },
+  "schema": "zcash-fast-event/1"
+}
