@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T23:38:04Z",
+    "description": "USDGRail - PIX-to-USDG Institutional B2B Escrow Rail on Arbitrum & Robinhood Chain (Paxos USDG)",
+    "detected_at": "2026-12-07T01:23:23Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet RPC",
+      "RH testnet 46630"
+    ],
+    "full_name": "briantrivo/usdg-rail-arbitrum",
+    "homepage": null,
+    "html_url": "https://github.com/briantrivo/usdg-rail-arbitrum",
+    "pushed_at": "2026-12-06T23:38:13Z",
+    "repo_id": 1486329595,
+    "score": 11,
+    "tech_signals": [
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
