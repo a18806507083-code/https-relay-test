@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-18T20:12:08.780Z",
+    "detected_at": "2026-12-18T23:11:08Z",
+    "display": "60294 Grant Application - Zebra and Zakura Consensus Agreement: Differential Testing of Transaction Parsing and Validation",
+    "key": "forum:60294",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-zebra-and-zakura-consensus-agreement-differential-testing-of-transaction-parsing-and-validation",
+      "title": "Grant Application - Zebra and Zakura Consensus Agreement: Differential Testing of Transaction Parsing and Validation",
+      "topic_id": 60294
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60294,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-zebra-and-zakura-consensus-agreement-differential-testing-of-transaction-parsing-and-validation/60294"
+  },
+  "schema": "zcash-fast-event/1"
+}
