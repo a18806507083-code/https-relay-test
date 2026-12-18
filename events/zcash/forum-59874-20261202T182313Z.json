@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T18:06:55.956Z",
+    "detected_at": "2026-12-02T18:23:13Z",
+    "display": "59874 Zksnarks_ transparency",
+    "key": "forum:59874",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "zksnarks-transparency",
+      "title": "Zksnarks_ transparency",
+      "topic_id": 59874
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59874,
+    "url": "https://forum.zcashcommunity.com/t/zksnarks-transparency/59874"
+  },
+  "schema": "zcash-fast-event/1"
+}
