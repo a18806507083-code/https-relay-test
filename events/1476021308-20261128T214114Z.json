@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-11-28T21:35:21Z",
+    "description": null,
+    "detected_at": "2026-11-28T21:41:14Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "theeagle2407/fleck",
+    "homepage": null,
+    "html_url": "https://github.com/theeagle2407/fleck",
+    "pushed_at": "2026-11-28T21:35:43Z",
+    "repo_id": 1476021308,
+    "score": 7,
+    "tech_signals": [
+      "RWA/stock"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
