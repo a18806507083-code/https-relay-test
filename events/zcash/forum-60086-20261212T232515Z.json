@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-12T12:25:19.948Z",
+    "detected_at": "2026-12-12T23:25:15Z",
+    "display": "60086 ZecForge Q1 2027: Building the Creator Development and Distribution Layer for Zcash",
+    "key": "forum:60086",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster",
+        "Frequent Poster",
+        "Recent Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "zecforge-q1-2027-building-the-creator-development-and-distribution-layer-for-zcash",
+      "title": "ZecForge Q1 2027: Building the Creator Development and Distribution Layer for Zcash",
+      "topic_id": 60086
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60086,
+    "url": "https://forum.zcashcommunity.com/t/zecforge-q1-2027-building-the-creator-development-and-distribution-layer-for-zcash/60086"
+  },
+  "schema": "zcash-fast-event/1"
+}
