@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T14:29:44.102Z",
+    "detected_at": "2026-12-16T17:04:40Z",
+    "display": "60234 Buy OpenAI Credits with ZEC through an Agent",
+    "key": "forum:60234",
+    "metadata": {
+      "category_id": 16,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "buy-openai-credits-with-zec-through-an-agent",
+      "title": "Buy OpenAI Credits with ZEC through an Agent",
+      "topic_id": 60234
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60234,
+    "url": "https://forum.zcashcommunity.com/t/buy-openai-credits-with-zec-through-an-agent/60234"
+  },
+  "schema": "zcash-fast-event/1"
+}
