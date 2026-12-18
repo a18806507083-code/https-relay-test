@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-07T02:33:58Z",
+    "detected_at": "2026-12-07T09:58:24Z",
+    "display": "luponerd/kakoala",
+    "key": "repo:1486449947",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "luponerd/kakoala",
+      "homepage": null,
+      "pushed_at": "2026-12-07T05:15:15Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1486449947,
+    "url": "https://github.com/luponerd/kakoala"
+  },
+  "schema": "zcash-fast-event/1"
+}
