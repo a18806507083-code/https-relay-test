@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-18T07:23:30Z",
+    "description": "Your own AI router: one local OpenAI- and Anthropic-compatible endpoint, routed through OpenRouter with your own key.",
+    "detected_at": "2026-12-18T08:51:17Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH mainnet RPC"
+    ],
+    "full_name": "aurumnet-xyz/aurum-gateway",
+    "homepage": "https://aurumnet.xyz/hub/gateway",
+    "html_url": "https://github.com/aurumnet-xyz/aurum-gateway",
+    "pushed_at": "2026-12-18T07:48:51Z",
+    "repo_id": 1501692084,
+    "score": 9,
+    "tech_signals": [
+      "Agent/MCP",
+      "Derivatives"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
