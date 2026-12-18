@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-10T21:43:15.491Z",
+    "detected_at": "2026-12-11T00:49:00Z",
+    "display": "60055 Preparing Zodl for NU8",
+    "key": "forum:60055",
+    "metadata": {
+      "category_id": 51,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "preparing-zodl-for-nu8",
+      "title": "Preparing Zodl for NU8",
+      "topic_id": 60055
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60055,
+    "url": "https://forum.zcashcommunity.com/t/preparing-zodl-for-nu8/60055"
+  },
+  "schema": "zcash-fast-event/1"
+}
