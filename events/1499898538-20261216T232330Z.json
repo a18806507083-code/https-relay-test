@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T22:55:36Z",
+    "description": null,
+    "detected_at": "2026-12-16T23:23:30Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "manchesystems/mcp",
+    "homepage": null,
+    "html_url": "https://github.com/manchesystems/mcp",
+    "pushed_at": "2026-12-16T22:58:59Z",
+    "repo_id": 1499898538,
+    "score": 7,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
