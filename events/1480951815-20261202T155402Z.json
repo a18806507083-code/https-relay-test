@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T15:51:13Z",
+    "description": null,
+    "detected_at": "2026-12-02T15:54:02Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH Blockscout"
+    ],
+    "full_name": "taiwofelix35/upoch-seatbelt",
+    "homepage": null,
+    "html_url": "https://github.com/taiwofelix35/upoch-seatbelt",
+    "pushed_at": "2026-12-02T15:53:46Z",
+    "repo_id": 1480951815,
+    "score": 10,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
