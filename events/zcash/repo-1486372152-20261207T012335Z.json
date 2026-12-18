@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-07T00:45:18Z",
+    "detected_at": "2026-12-07T01:23:35Z",
+    "display": "tradertacs/wallet_crypto-propia",
+    "key": "repo:1486372152",
+    "metadata": {
+      "description": "wallet de bnb etc etc, para uso diario recibir y mandar a tus wallets ",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "tradertacs/wallet_crypto-propia",
+      "homepage": null,
+      "pushed_at": "2026-12-07T01:22:41Z",
+      "tech_signals": [
+        "wallet/payment",
+        "application"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1486372152,
+    "url": "https://github.com/tradertacs/wallet_crypto-propia"
+  },
+  "schema": "zcash-fast-event/1"
+}
