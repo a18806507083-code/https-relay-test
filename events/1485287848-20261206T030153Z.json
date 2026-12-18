@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T01:44:23Z",
+    "description": "Proposed Hyperodds holder-reward custody contracts, reproducible builds and tests. Not activated on mainnet; settlement verification is unfinished.",
+    "detected_at": "2026-12-06T03:01:53Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH mainnet RPC",
+      "RH Blockscout"
+    ],
+    "full_name": "usehyperodds/rewards-contracts",
+    "homepage": null,
+    "html_url": "https://github.com/usehyperodds/rewards-contracts",
+    "pushed_at": "2026-12-06T02:40:46Z",
+    "repo_id": 1485287848,
+    "score": 15,
+    "tech_signals": [
+      "Oracle",
+      "Lending/Vault",
+      "Bridge",
+      "Derivatives",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
