@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-18T17:47:47Z",
+    "detected_at": "2026-12-18T19:53:07Z",
+    "display": "0xBadSign/0xBadSign",
+    "key": "repo:1502371557",
+    "metadata": {
+      "description": "Profile README",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "0xBadSign/0xBadSign",
+      "homepage": null,
+      "pushed_at": "2026-12-18T18:33:01Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1502371557,
+    "url": "https://github.com/0xBadSign/0xBadSign"
+  },
+  "schema": "zcash-fast-event/1"
+}
