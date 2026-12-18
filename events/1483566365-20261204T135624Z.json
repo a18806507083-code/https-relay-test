@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-04T13:52:09Z",
+    "description": "An accounts-payable AI agent that falls for invoice-redirect fraud and survives: Upoch Guard blocks the payment on Robinhood Chain and the agent rolls back.",
+    "detected_at": "2026-12-04T13:56:24Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH Blockscout"
+    ],
+    "full_name": "yeziR4/upoch-seatbelt",
+    "homepage": null,
+    "html_url": "https://github.com/yeziR4/upoch-seatbelt",
+    "pushed_at": "2026-12-04T13:52:16Z",
+    "repo_id": 1483566365,
+    "score": 10,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
