@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-18T19:31:44Z",
+    "detected_at": "2026-12-18T19:53:07Z",
+    "display": "MIKARASO-MIKA-MIYA/Obsession",
+    "key": "repo:1502474886",
+    "metadata": {
+      "description": "Obsession is a psychological 2D narrative adventure about ambition, greed, and moral downfall, featuring Zcash Testnet integration. Built with Godot 4 for Zcash Build Weekend.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "MIKARASO-MIKA-MIYA/Obsession",
+      "homepage": null,
+      "pushed_at": "2026-12-18T19:34:00Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1502474886,
+    "url": "https://github.com/MIKARASO-MIKA-MIYA/Obsession"
+  },
+  "schema": "zcash-fast-event/1"
+}
