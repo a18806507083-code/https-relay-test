@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T00:22:26Z",
+    "detected_at": "2026-12-03T00:58:45Z",
+    "display": "MichelePolo/fiuto",
+    "key": "repo:1481452949",
+    "metadata": {
+      "description": "Il radar privato dei tuoi posti (funghi, tartufi, erbe, pesca): PWA e app Android, gratuita, local-first, senza server.",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "MichelePolo/fiuto",
+      "homepage": null,
+      "pushed_at": "2026-12-03T00:46:28Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "node/indexer",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1481452949,
+    "url": "https://github.com/MichelePolo/fiuto"
+  },
+  "schema": "zcash-fast-event/1"
+}
