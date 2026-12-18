@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-05T00:25:25Z",
+    "detected_at": "2026-12-05T00:31:35Z",
+    "display": "Bitdolorian/zcash",
+    "key": "repo:1484148868",
+    "metadata": {
+      "description": "**Coming Soon** zcash node, pool & ckstats ",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Bitdolorian/zcash",
+      "homepage": null,
+      "pushed_at": "2026-12-05T00:25:26Z",
+      "tech_signals": [
+        "node/indexer"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1484148868,
+    "url": "https://github.com/Bitdolorian/zcash"
+  },
+  "schema": "zcash-fast-event/1"
+}
