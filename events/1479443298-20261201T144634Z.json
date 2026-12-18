@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T14:41:21Z",
+    "description": "Self-custody Chrome wallet with rails for AI agents. You set the limits; agents pay, swap and run DCA or limit orders only inside them. 15 EVM networks plus Bitcoin, Solana, Tron and Stellar. Keys stay encrypted in your browser. SDK for Node, Python and MCP. ",
+    "detected_at": "2026-12-01T14:46:34Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "TideEdmund/Tide-Wallet",
+    "homepage": null,
+    "html_url": "https://github.com/TideEdmund/Tide-Wallet",
+    "pushed_at": "2026-12-01T14:44:45Z",
+    "repo_id": 1479443298,
+    "score": 11,
+    "tech_signals": [
+      "Uniswap",
+      "Lending/Vault",
+      "Agent/MCP",
+      "Bridge",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
