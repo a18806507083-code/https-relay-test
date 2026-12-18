@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T12:42:48Z",
+    "description": null,
+    "detected_at": "2026-12-02T12:56:58Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH Blockscout"
+    ],
+    "full_name": "warpdexproject/warpdex-contracts",
+    "homepage": null,
+    "html_url": "https://github.com/warpdexproject/warpdex-contracts",
+    "pushed_at": "2026-12-02T12:46:32Z",
+    "repo_id": 1480720186,
+    "score": 17,
+    "tech_signals": [
+      "Uniswap",
+      "RWA/stock",
+      "Lending/Vault",
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
