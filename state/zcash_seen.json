@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-18T15:25:19Z",
+  "last_run_at": "2026-12-18T19:53:07Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-18T08:21:40Z",
+      "cutoff": "2026-12-18T14:55:19Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-18T08:21:40Z",
-      "matches": 1,
+      "cutoff": "2026-12-18T14:55:19Z",
+      "matches": 0,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-18T08:21:40Z",
-      "matches": 4,
+      "cutoff": "2026-12-18T14:55:19Z",
+      "matches": 12,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-18T08:21:40Z",
-      "matches": 2,
+      "cutoff": "2026-12-18T14:55:19Z",
+      "matches": 3,
       "status": "PASS"
     }
   },
@@ -16375,6 +16375,78 @@
       "first_seen_at": "2026-12-18T15:25:19Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1502299554": {
+      "created_at": "2026-12-18T16:41:17Z",
+      "display": "ugolopez/santa-cloud",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5225",
+      "first_seen_at": "2026-12-18T19:53:07Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1502302849": {
+      "created_at": "2026-12-18T16:44:10Z",
+      "display": "wwwaang3/shroud-agent",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5224",
+      "first_seen_at": "2026-12-18T19:53:07Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1502362641": {
+      "created_at": "2026-12-18T17:39:24Z",
+      "display": "NU8protocol/nu8-protocol",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5223",
+      "first_seen_at": "2026-12-18T19:53:07Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1502366258": {
+      "created_at": "2026-12-18T17:42:52Z",
+      "display": "chukcha908-arch/zk-guard",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5222",
+      "first_seen_at": "2026-12-18T19:53:07Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1502371557": {
+      "created_at": "2026-12-18T17:47:47Z",
+      "display": "0xBadSign/0xBadSign",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5221",
+      "first_seen_at": "2026-12-18T19:53:07Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1502404470": {
+      "created_at": "2026-12-18T18:19:09Z",
+      "display": "wwwaang3/noirfuel-bnb",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5220",
+      "first_seen_at": "2026-12-18T19:53:07Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1502448209": {
+      "created_at": "2026-12-18T19:03:36Z",
+      "display": "janitestkr-collab/zecseal",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5219",
+      "first_seen_at": "2026-12-18T19:53:07Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1502472996": {
+      "created_at": "2026-12-18T19:29:38Z",
+      "display": "atraxsrc/crypto-privacy-map",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5218",
+      "first_seen_at": "2026-12-18T19:53:07Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1502474886": {
+      "created_at": "2026-12-18T19:31:44Z",
+      "display": "MIKARASO-MIKA-MIYA/Obsession",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5217",
+      "first_seen_at": "2026-12-18T19:53:07Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -18102,14 +18174,38 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5211",
       "first_seen_at": "2026-12-18T15:25:19Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7105988441": {
+      "created_at": "2026-12-18T16:04:42Z",
+      "display": "#667 Grant Application - ZecPOS: open-source point of sale for shielded ZEC",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5227",
+      "first_seen_at": "2026-12-18T19:53:07Z",
+      "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7106256455": {
+      "created_at": "2026-12-18T16:18:30Z",
+      "display": "#668 Zcash Migration Check — a public post-quantum migration checker for ZEC holders",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5226",
+      "first_seen_at": "2026-12-18T19:53:07Z",
+      "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7110098848": {
+      "created_at": "2026-12-18T19:51:04Z",
+      "display": "#669 Grant Application - Zebra and Zakura Consensus Agreement: Differential Testing of Transaction Parsing and Validation",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5216",
+      "first_seen_at": "2026-12-18T19:53:07Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-18T15:25:19Z",
-    "forum": "2026-12-18T15:25:19Z",
-    "github": "2026-12-18T15:25:19Z",
-    "zcg": "2026-12-18T15:25:19Z"
+    "fixed_orgs": "2026-12-18T19:53:07Z",
+    "forum": "2026-12-18T19:53:07Z",
+    "github": "2026-12-18T19:53:07Z",
+    "zcg": "2026-12-18T19:53:07Z"
   }
 }
