@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-07T23:40:07Z",
+    "detected_at": "2026-12-08T08:29:24Z",
+    "display": "Solizardking/pqai",
+    "key": "repo:1487729729",
+    "metadata": {
+      "description": "Help build and test a path toward post-quantum authorization for Solana applications.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Solizardking/pqai",
+      "homepage": "https://clawdcompute.us/pq",
+      "pushed_at": "2026-12-08T03:07:02Z",
+      "tech_signals": [
+        "wallet/payment",
+        "SDK/library",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1487729729,
+    "url": "https://github.com/Solizardking/pqai"
+  },
+  "schema": "zcash-fast-event/1"
+}
