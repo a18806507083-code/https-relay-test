@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-13T09:29:32Z",
+    "detected_at": "2026-12-13T10:05:32Z",
+    "display": "albertod12-ops/zec-endpoint-pulse",
+    "key": "repo:1494845633",
+    "metadata": {
+      "description": "Health checker for public Zcash light-client endpoints (lightwalletd/Zaino/zingod): uptime, chain-tip lag, latency, version - JSON output",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "albertod12-ops/zec-endpoint-pulse",
+      "homepage": null,
+      "pushed_at": "2026-12-13T09:29:40Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1494845633,
+    "url": "https://github.com/albertod12-ops/zec-endpoint-pulse"
+  },
+  "schema": "zcash-fast-event/1"
+}
