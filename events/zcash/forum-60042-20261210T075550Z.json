@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-10T00:48:10.423Z",
+    "detected_at": "2026-12-10T07:55:50Z",
+    "display": "60042 A private and post-quantum migration path for Sapling: zero-indexer v0.2.0",
+    "key": "forum:60042",
+    "metadata": {
+      "category_id": 16,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "a-private-and-post-quantum-migration-path-for-sapling-zero-indexer-v0-2-0",
+      "title": "A private and post-quantum migration path for Sapling: zero-indexer v0.2.0",
+      "topic_id": 60042
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60042,
+    "url": "https://forum.zcashcommunity.com/t/a-private-and-post-quantum-migration-path-for-sapling-zero-indexer-v0-2-0/60042"
+  },
+  "schema": "zcash-fast-event/1"
+}
