@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T21:25:11.371Z",
+    "detected_at": "2026-12-16T23:24:20Z",
+    "display": "60247 Grant Application: zec-endpoint-check — light-client endpoint privacy & reliability checker + open dataset",
+    "key": "forum:60247",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "grant-application-zec-endpoint-check-light-client-endpoint-privacy-reliability-checker-open-dataset",
+      "title": "Grant Application: zec-endpoint-check — light-client endpoint privacy & reliability checker + open dataset",
+      "topic_id": 60247
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60247,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-zec-endpoint-check-light-client-endpoint-privacy-reliability-checker-open-dataset/60247"
+  },
+  "schema": "zcash-fast-event/1"
+}
