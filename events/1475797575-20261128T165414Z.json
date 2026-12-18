@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-11-28T16:52:11Z",
+    "description": "Paper wheel agents on Robinhood Chain stock-token Chainlink feeds. Spin desk, Rim test, Spin log, VairaStake and VairaFeeSplitter.",
+    "detected_at": "2026-11-28T16:54:14Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH Blockscout"
+    ],
+    "full_name": "volvaira/volvaira",
+    "homepage": "https://volvaira.xyz",
+    "html_url": "https://github.com/volvaira/volvaira",
+    "pushed_at": "2026-11-28T16:52:18Z",
+    "repo_id": 1475797575,
+    "score": 17,
+    "tech_signals": [
+      "RWA/stock",
+      "Oracle",
+      "Agent/MCP",
+      "Derivatives",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
