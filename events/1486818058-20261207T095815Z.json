@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-07T09:28:18Z",
+    "description": "Hyperloop Awakening Solidity contracts for option-protected fixed-maturity lending",
+    "detected_at": "2026-12-07T09:58:15Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "hyperloop-finance/awakening-contracts",
+    "homepage": null,
+    "html_url": "https://github.com/hyperloop-finance/awakening-contracts",
+    "pushed_at": "2026-12-07T09:33:28Z",
+    "repo_id": 1486818058,
+    "score": 9,
+    "tech_signals": [
+      "Lending/Vault",
+      "Derivatives",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
