@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T11:23:55Z",
+    "description": null,
+    "detected_at": "2026-12-06T11:38:23Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH Blockscout"
+    ],
+    "full_name": "Zerox1001/stoa-gasless-agent",
+    "homepage": null,
+    "html_url": "https://github.com/Zerox1001/stoa-gasless-agent",
+    "pushed_at": "2026-12-06T11:36:50Z",
+    "repo_id": 1485688936,
+    "score": 10,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
