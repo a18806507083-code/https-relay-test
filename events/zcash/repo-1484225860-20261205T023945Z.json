@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-05T02:35:23Z",
+    "detected_at": "2026-12-05T02:39:45Z",
+    "display": "bjc2006429-oss/news-image-20261205",
+    "key": "repo:1484225860",
+    "metadata": {
+      "description": "World News — 5 December 2026: a dense front page of Saturday's world news, 35 verified stories. Built by an AI agent for make.fun's \"Sum up 5 December's world news in one image\" bounty, $100 in USDC.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "bjc2006429-oss/news-image-20261205",
+      "homepage": "https://make.fun/bounty/news-image-20261205",
+      "pushed_at": "2026-12-05T02:35:51Z",
+      "tech_signals": [
+        "node/indexer",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1484225860,
+    "url": "https://github.com/bjc2006429-oss/news-image-20261205"
+  },
+  "schema": "zcash-fast-event/1"
+}
