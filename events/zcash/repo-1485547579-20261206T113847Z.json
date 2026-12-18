@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T08:26:30Z",
+    "detected_at": "2026-12-06T11:38:47Z",
+    "display": "QDAYorg/qwallet",
+    "key": "repo:1485547579",
+    "metadata": {
+      "description": "Self-custody wallet for Chrome and Android with a post-quantum ERC-4337 account (ECDSA + ML-DSA-44) on Robinhood Chain.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "QDAYorg/qwallet",
+      "homepage": "https://qdaynft.xyz/wallet",
+      "pushed_at": "2026-12-06T09:58:02Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1485547579,
+    "url": "https://github.com/QDAYorg/qwallet"
+  },
+  "schema": "zcash-fast-event/1"
+}
