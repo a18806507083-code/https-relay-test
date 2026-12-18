@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-10T22:58:23Z",
+    "description": "Venomeum Wallet \u2014 testnet-first multichain wallet. Clean-room extension shell + Any Wallet Kit core. $VMH / .vmh native. \u270c\ufe0f",
+    "detected_at": "2026-12-11T00:48:49Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "venomeum/venomeum-wallet",
+    "homepage": null,
+    "html_url": "https://github.com/venomeum/venomeum-wallet",
+    "pushed_at": "2026-12-10T23:26:42Z",
+    "repo_id": 1491938454,
+    "score": 5,
+    "tech_signals": [
+      "Lending/Vault"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
