@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-10T02:35:14Z",
+    "detected_at": "2026-12-10T07:55:50Z",
+    "display": "p00rtal/audit-kit",
+    "key": "repo:1490704911",
+    "metadata": {
+      "description": "Audit kit for p00rtal: reproducers, soundness checks, and the open challenge",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "p00rtal/audit-kit",
+      "homepage": null,
+      "pushed_at": "2026-12-10T02:35:51Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1490704911,
+    "url": "https://github.com/p00rtal/audit-kit"
+  },
+  "schema": "zcash-fast-event/1"
+}
