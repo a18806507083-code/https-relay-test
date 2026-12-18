@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T20:26:01.051Z",
+    "detected_at": "2026-12-01T20:31:45Z",
+    "display": "59848 To FPF: An Open Request for Transparency",
+    "key": "forum:59848",
+    "metadata": {
+      "category_id": 25,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "to-fpf-an-open-request-for-transparency",
+      "title": "To FPF: An Open Request for Transparency",
+      "topic_id": 59848
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59848,
+    "url": "https://forum.zcashcommunity.com/t/to-fpf-an-open-request-for-transparency/59848"
+  },
+  "schema": "zcash-fast-event/1"
+}
