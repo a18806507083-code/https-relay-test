@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T20:26:47Z",
+    "detected_at": "2026-12-01T20:31:45Z",
+    "display": "MrCyjaneK/zcash_stressnet_gui",
+    "key": "repo:1479844694",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "MrCyjaneK/zcash_stressnet_gui",
+      "homepage": null,
+      "pushed_at": "2026-12-01T20:28:17Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1479844694,
+    "url": "https://github.com/MrCyjaneK/zcash_stressnet_gui"
+  },
+  "schema": "zcash-fast-event/1"
+}
