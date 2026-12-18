@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T19:16:14Z",
+    "detected_at": "2026-12-06T19:29:33Z",
+    "display": "Sovelo-dev/pivx-assessment-2026",
+    "key": "repo:1486135643",
+    "metadata": {
+      "description": "PIVX at the end of 2026: price, exchange access, emission, treasury, development and privacy technology",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "Sovelo-dev/pivx-assessment-2026",
+      "homepage": null,
+      "pushed_at": "2026-12-06T19:16:20Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1486135643,
+    "url": "https://github.com/Sovelo-dev/pivx-assessment-2026"
+  },
+  "schema": "zcash-fast-event/1"
+}
