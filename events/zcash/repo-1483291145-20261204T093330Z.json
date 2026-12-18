@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-04T09:29:13Z",
+    "detected_at": "2026-12-04T09:33:30Z",
+    "display": "CondomFun/anoncoin-web",
+    "key": "repo:1483291145",
+    "metadata": {
+      "description": "Website, block explorer and operations tooling for Anoncoin (ANON). Deployed at anoncoin.netlify.app.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "CondomFun/anoncoin-web",
+      "homepage": null,
+      "pushed_at": "2026-12-04T09:29:27Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1483291145,
+    "url": "https://github.com/CondomFun/anoncoin-web"
+  },
+  "schema": "zcash-fast-event/1"
+}
