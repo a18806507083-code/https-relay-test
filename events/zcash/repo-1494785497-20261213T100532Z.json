@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-13T08:12:54Z",
+    "detected_at": "2026-12-13T10:05:32Z",
+    "display": "star5188/sugar-sugarchain",
+    "key": "repo:1494785497",
+    "metadata": {
+      "description": "SUGAR | mirror of sugarchain-project/sugarchain | 链核心 sugarchaind/CLI/Qt钱包",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "star5188/sugar-sugarchain",
+      "homepage": null,
+      "pushed_at": "2026-12-13T08:15:30Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1494785497,
+    "url": "https://github.com/star5188/sugar-sugarchain"
+  },
+  "schema": "zcash-fast-event/1"
+}
