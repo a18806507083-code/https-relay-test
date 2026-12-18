@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-18T22:59:17Z",
+    "description": "999 sidekicks on Robinhood Chain",
+    "detected_at": "2026-12-18T23:10:50Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "arayary18/sidekick-cards",
+    "homepage": null,
+    "html_url": "https://github.com/arayary18/sidekick-cards",
+    "pushed_at": "2026-12-18T23:01:38Z",
+    "repo_id": 1502644769,
+    "score": 7,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
