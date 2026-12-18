@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-13T14:31:16.695Z",
+    "detected_at": "2026-12-14T01:46:09Z",
+    "display": "60115 Zenzcash.com updates",
+    "key": "forum:60115",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zenzcash-com-updates",
+      "title": "Zenzcash.com updates",
+      "topic_id": 60115
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60115,
+    "url": "https://forum.zcashcommunity.com/t/zenzcash-com-updates/60115"
+  },
+  "schema": "zcash-fast-event/1"
+}
