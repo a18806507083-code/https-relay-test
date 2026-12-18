@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-17T10:03:01.297Z",
+    "detected_at": "2026-12-17T10:06:06Z",
+    "display": "60258 NU8 is live: post-quantum signatures arrive on Zcash Mainnet",
+    "key": "forum:60258",
+    "metadata": {
+      "category_id": 21,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "nu8-is-live-post-quantum-signatures-arrive-on-zcash-mainnet",
+      "title": "NU8 is live: post-quantum signatures arrive on Zcash Mainnet",
+      "topic_id": 60258
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60258,
+    "url": "https://forum.zcashcommunity.com/t/nu8-is-live-post-quantum-signatures-arrive-on-zcash-mainnet/60258"
+  },
+  "schema": "zcash-fast-event/1"
+}
