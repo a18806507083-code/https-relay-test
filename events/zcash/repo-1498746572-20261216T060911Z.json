@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T05:04:53Z",
+    "detected_at": "2026-12-16T06:09:11Z",
+    "display": "newgodev/veilzec",
+    "key": "repo:1498746572",
+    "metadata": {
+      "description": "VeilZec — Shielded ZEC to BNB Chain private wallet funding, BNB gas-seed & anti-correlation split-ticket router (Shielded Labs x NoirWallet)",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "newgodev/veilzec",
+      "homepage": "https://newgodev.github.io/veilzec/",
+      "pushed_at": "2026-12-16T05:05:07Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1498746572,
+    "url": "https://github.com/newgodev/veilzec"
+  },
+  "schema": "zcash-fast-event/1"
+}
