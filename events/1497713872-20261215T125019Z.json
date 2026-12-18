@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-15T11:53:28Z",
+    "description": "Typed viem client for lavFACTORY: Liquid Account Vaults and PONS v2 adapters on Robinhood Chain",
+    "detected_at": "2026-12-15T12:50:19Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "lavFACTORY/rhc-sdk",
+    "homepage": null,
+    "html_url": "https://github.com/lavFACTORY/rhc-sdk",
+    "pushed_at": "2026-12-15T12:16:07Z",
+    "repo_id": 1497713872,
+    "score": 6,
+    "tech_signals": [
+      "Lending/Vault",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
