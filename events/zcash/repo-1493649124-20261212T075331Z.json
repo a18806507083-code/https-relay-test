@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-12T07:49:29Z",
+    "detected_at": "2026-12-12T07:53:31Z",
+    "display": "ZoeFairclothMarketer/hackathon-rsvp-loop",
+    "key": "repo:1493649124",
+    "metadata": {
+      "description": "One-tap RSVP confirmations from beehiiv polls with a live seat count in Telegram, built on n8n",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "ZoeFairclothMarketer/hackathon-rsvp-loop",
+      "homepage": null,
+      "pushed_at": "2026-12-12T07:50:11Z",
+      "tech_signals": [
+        "SDK/library"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1493649124,
+    "url": "https://github.com/ZoeFairclothMarketer/hackathon-rsvp-loop"
+  },
+  "schema": "zcash-fast-event/1"
+}
