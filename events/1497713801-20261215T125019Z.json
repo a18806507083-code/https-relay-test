@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-15T11:53:24Z",
+    "description": "Typed viem client for lavFACTORY: lavBNKR staking receipts on Base",
+    "detected_at": "2026-12-15T12:50:19Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "lavFACTORY/base-sdk",
+    "homepage": null,
+    "html_url": "https://github.com/lavFACTORY/base-sdk",
+    "pushed_at": "2026-12-15T12:16:05Z",
+    "repo_id": 1497713801,
+    "score": 5,
+    "tech_signals": [
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
