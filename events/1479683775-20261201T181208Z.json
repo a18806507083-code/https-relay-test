@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T17:56:39Z",
+    "description": null,
+    "detected_at": "2026-12-01T18:12:08Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "0xgeeb/bb",
+    "homepage": null,
+    "html_url": "https://github.com/0xgeeb/bb",
+    "pushed_at": "2026-12-01T17:58:41Z",
+    "repo_id": 1479683775,
+    "score": 8,
+    "tech_signals": [
+      "RWA/stock",
+      "Bridge"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
