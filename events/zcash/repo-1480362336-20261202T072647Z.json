@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T07:08:15Z",
+    "detected_at": "2026-12-02T07:26:47Z",
+    "display": "Alike001/Alike001",
+    "key": "repo:1480362336",
+    "metadata": {
+      "description": "GitHub profile of Alike (Hammed Ali Oyeleye)",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Alike001/Alike001",
+      "homepage": null,
+      "pushed_at": "2026-12-02T07:14:37Z",
+      "tech_signals": [
+        "wallet/payment",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1480362336,
+    "url": "https://github.com/Alike001/Alike001"
+  },
+  "schema": "zcash-fast-event/1"
+}
