@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T06:03:43Z",
+    "description": null,
+    "detected_at": "2026-12-02T06:21:22Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH Blockscout"
+    ],
+    "full_name": "unifyWeb3/stoa-payer",
+    "homepage": null,
+    "html_url": "https://github.com/unifyWeb3/stoa-payer",
+    "pushed_at": "2026-12-02T06:03:51Z",
+    "repo_id": 1480303176,
+    "score": 13,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
