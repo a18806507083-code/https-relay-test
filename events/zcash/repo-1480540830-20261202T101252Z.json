@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T09:59:11Z",
+    "detected_at": "2026-12-02T10:12:52Z",
+    "display": "zecbase/zec-base",
+    "key": "repo:1480540830",
+    "metadata": {
+      "description": "Zcash (ZEC) ERC-20 on Base - fixed supply 10,000 ZEC, 8 decimals, 1 token follows 1 ZEC",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "zecbase/zec-base",
+      "homepage": null,
+      "pushed_at": "2026-12-02T09:59:54Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1480540830,
+    "url": "https://github.com/zecbase/zec-base"
+  },
+  "schema": "zcash-fast-event/1"
+}
