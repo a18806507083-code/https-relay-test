@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T18:07:51Z",
+    "description": "The public Aphrodel HTTP API: payer checks, credits, the x402 facilitator and signed data",
+    "detected_at": "2026-11-29T18:11:48Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "aphrodelme/api",
+    "homepage": "https://aphrodel.me",
+    "html_url": "https://github.com/aphrodelme/api",
+    "pushed_at": "2026-11-29T18:07:59Z",
+    "repo_id": 1476917075,
+    "score": 7,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
