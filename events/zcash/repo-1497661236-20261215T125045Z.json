@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-15T11:05:39Z",
+    "detected_at": "2026-12-15T12:50:45Z",
+    "display": "Dazn1/test3",
+    "key": "repo:1497661236",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "Dazn1/test3",
+      "homepage": null,
+      "pushed_at": "2026-12-15T11:06:36Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1497661236,
+    "url": "https://github.com/Dazn1/test3"
+  },
+  "schema": "zcash-fast-event/1"
+}
