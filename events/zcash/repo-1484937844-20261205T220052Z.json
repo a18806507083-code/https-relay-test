@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-05T17:32:14Z",
+    "detected_at": "2026-12-05T22:00:52Z",
+    "display": "95xp4qk8y5-code/diffguard-chain",
+    "key": "repo:1484937844",
+    "metadata": {
+      "description": "Offline-first, zero-dependency PR-Diff Security & Invariant PoC Harness for Solana/Anchor, Rust Cryptography (Zcash/librustzcash), and EVM/Solidity repositories.",
+      "direct_signals": [
+        "Zcash",
+        "librustzcash"
+      ],
+      "full_name": "95xp4qk8y5-code/diffguard-chain",
+      "homepage": null,
+      "pushed_at": "2026-12-05T17:32:20Z",
+      "tech_signals": [
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1484937844,
+    "url": "https://github.com/95xp4qk8y5-code/diffguard-chain"
+  },
+  "schema": "zcash-fast-event/1"
+}
