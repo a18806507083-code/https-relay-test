@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-12T13:58:36.152Z",
+    "detected_at": "2026-12-12T23:25:15Z",
+    "display": "60088 Exploring Verifiable Quantum Entropy for Zcash: Wallet Security, Key Generation and Cryptographic Infrastructure",
+    "key": "forum:60088",
+    "metadata": {
+      "category_id": 33,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "exploring-verifiable-quantum-entropy-for-zcash-wallet-security-key-generation-and-cryptographic-infrastructure",
+      "title": "Exploring Verifiable Quantum Entropy for Zcash: Wallet Security, Key Generation and Cryptographic Infrastructure",
+      "topic_id": 60088
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60088,
+    "url": "https://forum.zcashcommunity.com/t/exploring-verifiable-quantum-entropy-for-zcash-wallet-security-key-generation-and-cryptographic-infrastructure/60088"
+  },
+  "schema": "zcash-fast-event/1"
+}
