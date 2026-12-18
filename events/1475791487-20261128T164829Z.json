@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-11-28T16:45:53Z",
+    "description": "Blockhash's TypeScript SDK for Robinhood Chain: the RPC with viem, the Data API, the Swap API, webhooks, and tools for AI agents",
+    "detected_at": "2026-11-28T16:48:29Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "blockhash-xyz/blockhash-sdk",
+    "homepage": null,
+    "html_url": "https://github.com/blockhash-xyz/blockhash-sdk",
+    "pushed_at": "2026-11-28T16:46:15Z",
+    "repo_id": 1475791487,
+    "score": 8,
+    "tech_signals": [
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
