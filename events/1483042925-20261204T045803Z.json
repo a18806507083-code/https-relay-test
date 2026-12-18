@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-04T04:57:48Z",
+    "description": "Latch: a token launchpad on Elysium where each coin's rules are checked on every transfer. Contracts, site, LatchScan and signed releases.",
+    "detected_at": "2026-12-04T04:58:03Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "psiloceyeben/latchedpad",
+    "homepage": "https://latchedpad.com",
+    "html_url": "https://github.com/psiloceyeben/latchedpad",
+    "pushed_at": "2026-12-04T04:57:55Z",
+    "repo_id": 1483042925,
+    "score": 8,
+    "tech_signals": [
+      "Launchpad",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
