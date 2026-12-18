@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2026-12-18T03:15:10Z",
+    "detected_at": "2026-12-18T08:51:40Z",
+    "display": "Miqbana19/zecfundbnb",
+    "key": "repo:1501489738",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "Miqbana19/zecfundbnb",
+      "homepage": "https://zecfundbnb.vercel.app",
+      "pushed_at": "2026-12-18T03:15:19Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1501489738,
+    "url": "https://github.com/Miqbana19/zecfundbnb"
+  },
+  "schema": "zcash-fast-event/1"
+}
