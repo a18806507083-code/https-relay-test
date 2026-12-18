@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-09T09:20:03Z",
+    "detected_at": "2026-12-09T18:47:49Z",
+    "display": "OmegaSyntax/walletgate",
+    "key": "repo:1489656803",
+    "metadata": {
+      "description": "Self-custody crypto payments for bots and websites (Python, Node.js, PHP): addresses from your own wallet's public keys, no payment server",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "OmegaSyntax/walletgate",
+      "homepage": null,
+      "pushed_at": "2026-12-09T14:25:44Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1489656803,
+    "url": "https://github.com/OmegaSyntax/walletgate"
+  },
+  "schema": "zcash-fast-event/1"
+}
