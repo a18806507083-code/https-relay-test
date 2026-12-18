@@ -1,0 +1,18 @@
+{
+  "candidate": {
+    "created_at": "2026-12-13T12:39:41Z",
+    "detected_at": "2026-12-14T01:46:09Z",
+    "display": "#641 Grant Application - Compact-block retry tests for Zcash light wallets",
+    "key": "zcg:6980484435",
+    "metadata": {
+      "author": "graflab",
+      "issue_number": 641,
+      "labels": [],
+      "title": "Grant Application - Compact-block retry tests for Zcash light wallets"
+    },
+    "source": "ZCG_NEW_ISSUE",
+    "stable_id": 6980484435,
+    "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/641"
+  },
+  "schema": "zcash-fast-event/1"
+}
