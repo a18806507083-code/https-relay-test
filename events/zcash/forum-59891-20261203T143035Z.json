@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T14:22:20.473Z",
+    "detected_at": "2026-12-03T14:30:35Z",
+    "display": "59891 Serving Zcash wallets globally, and across continents",
+    "key": "forum:59891",
+    "metadata": {
+      "category_id": 16,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "serving-zcash-wallets-globally-and-across-continents",
+      "title": "Serving Zcash wallets globally, and across continents",
+      "topic_id": 59891
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59891,
+    "url": "https://forum.zcashcommunity.com/t/serving-zcash-wallets-globally-and-across-continents/59891"
+  },
+  "schema": "zcash-fast-event/1"
+}
