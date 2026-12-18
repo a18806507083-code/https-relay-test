@@ -1,0 +1,18 @@
+{
+  "candidate": {
+    "created_at": "2026-12-18T19:51:04Z",
+    "detected_at": "2026-12-18T19:53:07Z",
+    "display": "#669 Grant Application - Zebra and Zakura Consensus Agreement: Differential Testing of Transaction Parsing and Validation",
+    "key": "zcg:7110098848",
+    "metadata": {
+      "author": "jimb000o",
+      "issue_number": 669,
+      "labels": [],
+      "title": "Grant Application - Zebra and Zakura Consensus Agreement: Differential Testing of Transaction Parsing and Validation"
+    },
+    "source": "ZCG_NEW_ISSUE",
+    "stable_id": 7110098848,
+    "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/669"
+  },
+  "schema": "zcash-fast-event/1"
+}
