@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-13T01:33:34Z",
+    "detected_at": "2026-12-13T10:05:32Z",
+    "display": "Kab1r-Admin/dep-review",
+    "key": "repo:1494527300",
+    "metadata": {
+      "description": "Reviews Renovate pull requests for supply-chain attacks",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Kab1r-Admin/dep-review",
+      "homepage": "",
+      "pushed_at": "2026-12-13T03:53:25Z",
+      "tech_signals": [
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1494527300,
+    "url": "https://github.com/Kab1r-Admin/dep-review"
+  },
+  "schema": "zcash-fast-event/1"
+}
