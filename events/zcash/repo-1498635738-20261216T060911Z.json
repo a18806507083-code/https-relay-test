@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T02:50:08Z",
+    "detected_at": "2026-12-16T06:09:11Z",
+    "display": "wqy2706113/zecmail-wallet",
+    "key": "repo:1498635738",
+    "metadata": {
+      "description": "Rust wallet core and private messaging protocol for ZecMail.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "wqy2706113/zecmail-wallet",
+      "homepage": null,
+      "pushed_at": "2026-12-16T02:50:49Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1498635738,
+    "url": "https://github.com/wqy2706113/zecmail-wallet"
+  },
+  "schema": "zcash-fast-event/1"
+}
