@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-17T09:01:41Z",
+    "detected_at": "2026-12-17T10:06:06Z",
+    "display": "makkentoshi/ledgerproof-z",
+    "key": "repo:1500410891",
+    "metadata": {
+      "description": "Try to hide a payment: check a treasurer's report against a shielded Zcash wallet, with a viewing key only",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "makkentoshi/ledgerproof-z",
+      "homepage": null,
+      "pushed_at": "2026-12-17T09:01:47Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "protocol/ZK",
+        "DeFi/asset",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1500410891,
+    "url": "https://github.com/makkentoshi/ledgerproof-z"
+  },
+  "schema": "zcash-fast-event/1"
+}
