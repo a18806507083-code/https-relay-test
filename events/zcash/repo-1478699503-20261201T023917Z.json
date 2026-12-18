@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T02:25:59Z",
+    "detected_at": "2026-12-01T02:39:17Z",
+    "display": "tesselworksHQ/zcash-cold-storage-cupcake-leekwallet",
+    "key": "repo:1478699503",
+    "metadata": {
+      "description": "Guide: cold storage for ZEC with Cupcake (Cake Labs) or LeekWallet Zcash (DIY hardware wallet), written for ZecHub",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "tesselworksHQ/zcash-cold-storage-cupcake-leekwallet",
+      "homepage": null,
+      "pushed_at": "2026-12-01T02:26:06Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1478699503,
+    "url": "https://github.com/tesselworksHQ/zcash-cold-storage-cupcake-leekwallet"
+  },
+  "schema": "zcash-fast-event/1"
+}
