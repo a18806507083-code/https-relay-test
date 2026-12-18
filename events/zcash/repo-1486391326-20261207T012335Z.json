@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-07T01:13:59Z",
+    "detected_at": "2026-12-07T01:23:35Z",
+    "display": "Tongji708A/verified-bctv14",
+    "key": "repo:1486391326",
+    "metadata": {
+      "description": "Reference Lean 4.31.0 formal verification of BCTV14 (Ben-Sasson, Chiesa, Tromer & Virza, USENIX Security 2014) TinyRAM memory permutation and Parno's CRS soundness fix",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Tongji708A/verified-bctv14",
+      "homepage": null,
+      "pushed_at": "2026-12-07T01:14:04Z",
+      "tech_signals": [
+        "SDK/library",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1486391326,
+    "url": "https://github.com/Tongji708A/verified-bctv14"
+  },
+  "schema": "zcash-fast-event/1"
+}
