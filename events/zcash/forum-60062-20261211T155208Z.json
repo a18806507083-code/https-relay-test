@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-11T14:47:59.994Z",
+    "detected_at": "2026-12-11T15:52:08Z",
+    "display": "60062 Grant Application: PHFD Shielded Payments Lab ($9,600)",
+    "key": "forum:60062",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-phfd-shielded-payments-lab-9-600",
+      "title": "Grant Application: PHFD Shielded Payments Lab ($9,600)",
+      "topic_id": 60062
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60062,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-phfd-shielded-payments-lab-9-600/60062"
+  },
+  "schema": "zcash-fast-event/1"
+}
