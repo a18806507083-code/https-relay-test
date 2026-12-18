@@ -1,0 +1,18 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T20:23:05Z",
+    "detected_at": "2026-12-16T23:24:20Z",
+    "display": "#661 Grant Application - {Application Name}",
+    "key": "zcg:7062154425",
+    "metadata": {
+      "author": "Marshalllife",
+      "issue_number": 661,
+      "labels": [],
+      "title": "Grant Application - {Application Name}"
+    },
+    "source": "ZCG_NEW_ISSUE",
+    "stable_id": 7062154425,
+    "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/661"
+  },
+  "schema": "zcash-fast-event/1"
+}
