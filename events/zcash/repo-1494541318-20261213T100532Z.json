@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-13T01:58:03Z",
+    "detected_at": "2026-12-13T10:05:32Z",
+    "display": "Supercoolkayy/zcash-nu9-note-encryption",
+    "key": "repo:1494541318",
+    "metadata": {
+      "description": "Experiments with Pallas and ML-KEM-768 for Zcash NU9. Compares wallet scanning, address hints, sender recovery and ciphertext size on synthetic notes.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Supercoolkayy/zcash-nu9-note-encryption",
+      "homepage": null,
+      "pushed_at": "2026-12-13T02:02:18Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1494541318,
+    "url": "https://github.com/Supercoolkayy/zcash-nu9-note-encryption"
+  },
+  "schema": "zcash-fast-event/1"
+}
