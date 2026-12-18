@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-04T09:20:41Z",
+    "detected_at": "2026-12-04T09:26:44Z",
+    "display": "CondomFun/anoncoin",
+    "key": "repo:1483282140",
+    "metadata": {
+      "description": "Anoncoin (ANON) full node - a zcashd 6.20.0 fork. Equihash (144,5), 75-second blocks, all network upgrades through NU6.2 active from genesis.",
+      "direct_signals": [
+        "Zcash",
+        "librustzcash"
+      ],
+      "full_name": "CondomFun/anoncoin",
+      "homepage": null,
+      "pushed_at": "2026-12-04T09:26:37Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1483282140,
+    "url": "https://github.com/CondomFun/anoncoin"
+  },
+  "schema": "zcash-fast-event/1"
+}
