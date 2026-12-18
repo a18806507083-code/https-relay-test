@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-18T12:33:42Z",
+    "detected_at": "2026-12-18T15:25:19Z",
+    "display": "peri-ml/z-lens",
+    "key": "repo:1502010204",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "peri-ml/z-lens",
+      "homepage": null,
+      "pushed_at": "2026-12-18T12:53:22Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1502010204,
+    "url": "https://github.com/peri-ml/z-lens"
+  },
+  "schema": "zcash-fast-event/1"
+}
