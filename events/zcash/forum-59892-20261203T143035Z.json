@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T14:26:59.101Z",
+    "detected_at": "2026-12-03T14:30:35Z",
+    "display": "59892 Conflicts of Interest",
+    "key": "forum:59892",
+    "metadata": {
+      "category_id": 25,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "conflicts-of-interest",
+      "title": "Conflicts of Interest",
+      "topic_id": 59892
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59892,
+    "url": "https://forum.zcashcommunity.com/t/conflicts-of-interest/59892"
+  },
+  "schema": "zcash-fast-event/1"
+}
