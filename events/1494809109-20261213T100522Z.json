@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-13T08:43:58Z",
+    "description": null,
+    "detected_at": "2026-12-13T10:05:22Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "Proveil/contracts",
+    "homepage": null,
+    "html_url": "https://github.com/Proveil/contracts",
+    "pushed_at": "2026-12-13T08:45:55Z",
+    "repo_id": 1494809109,
+    "score": 5,
+    "tech_signals": [
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
