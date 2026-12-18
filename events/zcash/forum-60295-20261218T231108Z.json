@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-18T20:47:02.011Z",
+    "detected_at": "2026-12-18T23:11:08Z",
+    "display": "60295 Navigating NU8 with Zodl",
+    "key": "forum:60295",
+    "metadata": {
+      "category_id": 51,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "navigating-nu8-with-zodl",
+      "title": "Navigating NU8 with Zodl",
+      "topic_id": 60295
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60295,
+    "url": "https://forum.zcashcommunity.com/t/navigating-nu8-with-zodl/60295"
+  },
+  "schema": "zcash-fast-event/1"
+}
