@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T02:09:09.649Z",
+    "detected_at": "2026-11-29T02:17:58Z",
+    "display": "59753 Introducing MineZEC: A Guide to Permissionless Acquisition Through Mining",
+    "key": "forum:59753",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "introducing-minezec-a-guide-to-permissionless-acquisition-through-mining",
+      "title": "Introducing MineZEC: A Guide to Permissionless Acquisition Through Mining",
+      "topic_id": 59753
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59753,
+    "url": "https://forum.zcashcommunity.com/t/introducing-minezec-a-guide-to-permissionless-acquisition-through-mining/59753"
+  },
+  "schema": "zcash-fast-event/1"
+}
