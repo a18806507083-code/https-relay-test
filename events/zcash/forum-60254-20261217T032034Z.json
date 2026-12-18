@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-17T00:23:45.366Z",
+    "detected_at": "2026-12-17T03:20:34Z",
+    "display": "60254 Grant Application - Amanah Shielded: Privacy-Preserving Community Trust Funds with Zcash ($7,800)",
+    "key": "forum:60254",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-amanah-shielded-privacy-preserving-community-trust-funds-with-zcash-7-800",
+      "title": "Grant Application - Amanah Shielded: Privacy-Preserving Community Trust Funds with Zcash ($7,800)",
+      "topic_id": 60254
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60254,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-amanah-shielded-privacy-preserving-community-trust-funds-with-zcash-7-800/60254"
+  },
+  "schema": "zcash-fast-event/1"
+}
