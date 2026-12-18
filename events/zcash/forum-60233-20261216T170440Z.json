@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T14:17:48.791Z",
+    "detected_at": "2026-12-16T17:04:40Z",
+    "display": "60233 Shielded ZEC Checkout for Indonesia: ZIP-321 JS/TS Library, Merchant QR Point-of-Sale, and Bahasa Indonesia Onboarding",
+    "key": "forum:60233",
+    "metadata": {
+      "category_id": 33,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "shielded-zec-checkout-for-indonesia-zip-321-js-ts-library-merchant-qr-point-of-sale-and-bahasa-indonesia-onboarding",
+      "title": "Shielded ZEC Checkout for Indonesia: ZIP-321 JS/TS Library, Merchant QR Point-of-Sale, and Bahasa Indonesia Onboarding",
+      "topic_id": 60233
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60233,
+    "url": "https://forum.zcashcommunity.com/t/shielded-zec-checkout-for-indonesia-zip-321-js-ts-library-merchant-qr-point-of-sale-and-bahasa-indonesia-onboarding/60233"
+  },
+  "schema": "zcash-fast-event/1"
+}
