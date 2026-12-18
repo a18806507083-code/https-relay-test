@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-08T16:13:06Z",
+    "detected_at": "2026-12-08T20:42:46Z",
+    "display": "jtoba66/speakeasy",
+    "key": "repo:1488713844",
+    "metadata": {
+      "description": "Private payments on Gno.land: a shielded vault with zero knowledge proofs made in the browser",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "jtoba66/speakeasy",
+      "homepage": null,
+      "pushed_at": "2026-12-08T20:12:20Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1488713844,
+    "url": "https://github.com/jtoba66/speakeasy"
+  },
+  "schema": "zcash-fast-event/1"
+}
