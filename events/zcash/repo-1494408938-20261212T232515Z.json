@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2026-12-12T22:14:04Z",
+    "detected_at": "2026-12-12T23:25:15Z",
+    "display": "quantapay/quantapay",
+    "key": "repo:1494408938",
+    "metadata": {
+      "description": "Zero-dependency Go post-quantum zk-STARK Layer-1 cryptocurrency with ML-DSA-65 BFT, Tor v3 P2P, and trustless atomic swaps.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "quantapay/quantapay",
+      "homepage": "https://quantapay.org",
+      "pushed_at": "2026-12-12T22:58:39Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1494408938,
+    "url": "https://github.com/quantapay/quantapay"
+  },
+  "schema": "zcash-fast-event/1"
+}
