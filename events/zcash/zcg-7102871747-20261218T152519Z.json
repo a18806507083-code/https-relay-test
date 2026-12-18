@@ -1,0 +1,18 @@
+{
+  "candidate": {
+    "created_at": "2026-12-18T13:23:19Z",
+    "detected_at": "2026-12-18T15:25:19Z",
+    "display": "#666 Grant Application - Sivan: Developer API for Customer-Authorized ZEC Utility Payments",
+    "key": "zcg:7102871747",
+    "metadata": {
+      "author": "Samswitchy",
+      "issue_number": 666,
+      "labels": [],
+      "title": "Grant Application - Sivan: Developer API for Customer-Authorized ZEC Utility Payments"
+    },
+    "source": "ZCG_NEW_ISSUE",
+    "stable_id": 7102871747,
+    "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/666"
+  },
+  "schema": "zcash-fast-event/1"
+}
