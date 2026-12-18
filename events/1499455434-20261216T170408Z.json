@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T15:48:08Z",
+    "description": "Timotheia: settlement for AI agents. SDK, adapters and examples",
+    "detected_at": "2026-12-16T17:04:08Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "TMcodingarc/timotheia",
+    "homepage": null,
+    "html_url": "https://github.com/TMcodingarc/timotheia",
+    "pushed_at": "2026-12-16T15:49:25Z",
+    "repo_id": 1499455434,
+    "score": 6,
+    "tech_signals": [
+      "Agent/MCP",
+      "Bridge"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
