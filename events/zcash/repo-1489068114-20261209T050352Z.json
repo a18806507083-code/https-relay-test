@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-08T21:46:19Z",
+    "detected_at": "2026-12-09T05:03:52Z",
+    "display": "codician-team/zapping",
+    "key": "repo:1489068114",
+    "metadata": {
+      "description": "Keyless, hash-only ecash for Bitcoin and Lightning: no mint signing key, so nobody can counterfeit tokens even if elliptic curves break. SHA-256 commitments, zero-knowledge STARK spends (Plonky3), a public supply audit, tip widgets and an installable wallet. A Cashu/Fedimint alternative with post-quantum tokens, live at zapp.ing on Mutinynet.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "codician-team/zapping",
+      "homepage": "https://zapp.ing",
+      "pushed_at": "2026-12-08T22:40:36Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1489068114,
+    "url": "https://github.com/codician-team/zapping"
+  },
+  "schema": "zcash-fast-event/1"
+}
