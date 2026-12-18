@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-07T18:26:18Z",
+    "detected_at": "2026-12-07T23:31:53Z",
+    "display": "Stylenecy/allpaid",
+    "key": "repo:1487448254",
+    "metadata": {
+      "description": "One QR for a group. Every Bitcoin Cash payment splits to each member by a covenant. BCH BLAZE 2026.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Stylenecy/allpaid",
+      "homepage": null,
+      "pushed_at": "2026-12-07T18:26:28Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1487448254,
+    "url": "https://github.com/Stylenecy/allpaid"
+  },
+  "schema": "zcash-fast-event/1"
+}
