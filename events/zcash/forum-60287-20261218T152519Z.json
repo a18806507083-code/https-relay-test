@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-18T14:31:33.828Z",
+    "detected_at": "2026-12-18T15:25:19Z",
+    "display": "60287 Zunker Cosign: an authenticated cosigner channel for post-quantum (Bonsai) multisig",
+    "key": "forum:60287",
+    "metadata": {
+      "category_id": 24,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zunker-cosign-an-authenticated-cosigner-channel-for-post-quantum-bonsai-multisig",
+      "title": "Zunker Cosign: an authenticated cosigner channel for post-quantum (Bonsai) multisig",
+      "topic_id": 60287
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60287,
+    "url": "https://forum.zcashcommunity.com/t/zunker-cosign-an-authenticated-cosigner-channel-for-post-quantum-bonsai-multisig/60287"
+  },
+  "schema": "zcash-fast-event/1"
+}
