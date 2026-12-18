@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-10T19:57:35.216Z",
+    "detected_at": "2026-12-11T00:49:00Z",
+    "display": "60051 Overpay.com: early access for Zcashers",
+    "key": "forum:60051",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "overpay-com-early-access-for-zcashers",
+      "title": "Overpay.com: early access for Zcashers",
+      "topic_id": 60051
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60051,
+    "url": "https://forum.zcashcommunity.com/t/overpay-com-early-access-for-zcashers/60051"
+  },
+  "schema": "zcash-fast-event/1"
+}
