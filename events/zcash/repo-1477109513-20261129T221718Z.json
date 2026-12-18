@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T22:15:51Z",
+    "detected_at": "2026-11-29T22:17:18Z",
+    "display": "dev-xyz-0-0/rust-learning-lab",
+    "key": "repo:1477109513",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "dev-xyz-0-0/rust-learning-lab",
+      "homepage": null,
+      "pushed_at": "2026-11-29T22:16:07Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1477109513,
+    "url": "https://github.com/dev-xyz-0-0/rust-learning-lab"
+  },
+  "schema": "zcash-fast-event/1"
+}
