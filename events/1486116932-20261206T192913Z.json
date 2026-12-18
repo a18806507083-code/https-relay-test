@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T18:54:53Z",
+    "description": null,
+    "detected_at": "2026-12-06T19:29:13Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "kitsune-capital/kitsune",
+    "homepage": null,
+    "html_url": "https://github.com/kitsune-capital/kitsune",
+    "pushed_at": "2026-12-06T19:10:30Z",
+    "repo_id": 1486116932,
+    "score": 5,
+    "tech_signals": [
+      "Lending/Vault"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
