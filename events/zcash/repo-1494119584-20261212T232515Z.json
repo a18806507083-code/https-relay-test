@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-12T16:33:29Z",
+    "detected_at": "2026-12-12T23:25:15Z",
+    "display": "Eshan276/zeclight",
+    "key": "repo:1494119584",
+    "metadata": {
+      "description": "Zcash header light client as an Avalanche L1: custom Snowman VM verifying Equihash PoW in consensus, with Warp attestations and on-chain SPV proofs",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Eshan276/zeclight",
+      "homepage": null,
+      "pushed_at": "2026-12-12T16:33:35Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1494119584,
+    "url": "https://github.com/Eshan276/zeclight"
+  },
+  "schema": "zcash-fast-event/1"
+}
