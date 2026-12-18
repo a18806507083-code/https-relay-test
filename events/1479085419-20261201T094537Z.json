@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T09:27:18Z",
+    "description": null,
+    "detected_at": "2026-12-01T09:45:37Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "Kidou-Cloud-Cli/Kidou-App",
+    "homepage": null,
+    "html_url": "https://github.com/Kidou-Cloud-Cli/Kidou-App",
+    "pushed_at": "2026-12-01T09:34:02Z",
+    "repo_id": 1479085419,
+    "score": 7,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
