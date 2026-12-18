@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-14T04:58:59.333Z",
+    "detected_at": "2026-12-14T16:23:49Z",
+    "display": "60126 Styx Playground: Programs on Zcash, now with a completed language!",
+    "key": "forum:60126",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "styx-playground-programs-on-zcash-now-with-a-completed-language",
+      "title": "Styx Playground: Programs on Zcash, now with a completed language!",
+      "topic_id": 60126
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60126,
+    "url": "https://forum.zcashcommunity.com/t/styx-playground-programs-on-zcash-now-with-a-completed-language/60126"
+  },
+  "schema": "zcash-fast-event/1"
+}
