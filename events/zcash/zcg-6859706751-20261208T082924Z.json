@@ -1,0 +1,18 @@
+{
+  "candidate": {
+    "created_at": "2026-12-08T00:58:09Z",
+    "detected_at": "2026-12-08T08:29:24Z",
+    "display": "#630 Grant Application - Zcash Brazil 2027",
+    "key": "zcg:6859706751",
+    "metadata": {
+      "author": "Michae2xl",
+      "issue_number": 630,
+      "labels": [],
+      "title": "Grant Application - Zcash Brazil 2027"
+    },
+    "source": "ZCG_NEW_ISSUE",
+    "stable_id": 6859706751,
+    "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/630"
+  },
+  "schema": "zcash-fast-event/1"
+}
