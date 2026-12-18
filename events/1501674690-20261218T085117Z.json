@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-18T07:04:48Z",
+    "description": "OffMiner: mine US stocks on-chain. A 60-second mining game over 30 US stocks on Robinhood Chain mainnet. Verified contracts, website, keeper.",
+    "detected_at": "2026-12-18T08:51:17Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH mainnet RPC",
+      "RH Blockscout"
+    ],
+    "full_name": "Offminer/offminer",
+    "homepage": "https://offminer.com",
+    "html_url": "https://github.com/Offminer/offminer",
+    "pushed_at": "2026-12-18T08:34:24Z",
+    "repo_id": 1501674690,
+    "score": 18,
+    "tech_signals": [
+      "RWA/stock",
+      "Lending/Vault",
+      "Launchpad",
+      "Bridge",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
