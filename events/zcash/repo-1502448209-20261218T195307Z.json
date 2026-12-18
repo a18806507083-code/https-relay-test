@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-18T19:03:36Z",
+    "detected_at": "2026-12-18T19:53:07Z",
+    "display": "janitestkr-collab/zecseal",
+    "key": "repo:1502448209",
+    "metadata": {
+      "description": "Check a shielded ZEC payment request against a BNB Chain order without sharing wallet history.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "janitestkr-collab/zecseal",
+      "homepage": "https://zecseal.quiet-ledger-27a12e8884b5.workers.dev",
+      "pushed_at": "2026-12-18T19:09:28Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1502448209,
+    "url": "https://github.com/janitestkr-collab/zecseal"
+  },
+  "schema": "zcash-fast-event/1"
+}
