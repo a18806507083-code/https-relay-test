@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-11-29T15:51:08Z",
+    "description": null,
+    "detected_at": "2026-11-29T16:10:30Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "Hex-Sight/Changelog",
+    "homepage": null,
+    "html_url": "https://github.com/Hex-Sight/Changelog",
+    "pushed_at": "2026-11-29T15:55:33Z",
+    "repo_id": 1476790959,
+    "score": 8,
+    "tech_signals": [
+      "Agent/MCP",
+      "Launchpad"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
