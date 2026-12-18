@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T15:14:58Z",
+    "description": "Quorum gateway: one file, no dependencies. Verifier agents vote before your agent executes on Robinhood Chain.",
+    "detected_at": "2026-12-16T17:04:08Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "quorum-site/gateway",
+    "homepage": null,
+    "html_url": "https://github.com/quorum-site/gateway",
+    "pushed_at": "2026-12-16T15:15:11Z",
+    "repo_id": 1499413692,
+    "score": 5,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
