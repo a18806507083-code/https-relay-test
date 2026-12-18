@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T23:31:18Z",
+    "detected_at": "2026-12-17T03:20:34Z",
+    "display": "Feeeerro/instagram-agent-skill-it",
+    "key": "repo:1499923088",
+    "metadata": {
+      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Adapted for Italian content and local activities. Free, MIT.",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "Feeeerro/instagram-agent-skill-it",
+      "homepage": null,
+      "pushed_at": "2026-12-17T00:00:18Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1499923088,
+    "url": "https://github.com/Feeeerro/instagram-agent-skill-it"
+  },
+  "schema": "zcash-fast-event/1"
+}
