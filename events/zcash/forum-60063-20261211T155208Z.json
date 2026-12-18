@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-11T14:51:55.683Z",
+    "detected_at": "2026-12-11T15:52:08Z",
+    "display": "60063 NU8 update",
+    "key": "forum:60063",
+    "metadata": {
+      "category_id": 21,
+      "posters": [
+        "Original Poster, Most Recent Poster",
+        "Recent Poster"
+      ],
+      "slug": "nu8-update",
+      "title": "NU8 update",
+      "topic_id": 60063
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60063,
+    "url": "https://forum.zcashcommunity.com/t/nu8-update/60063"
+  },
+  "schema": "zcash-fast-event/1"
+}
