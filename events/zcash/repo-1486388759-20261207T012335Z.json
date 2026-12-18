@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-07T01:10:12Z",
+    "detected_at": "2026-12-07T01:23:35Z",
+    "display": "Tongji708A/verified-zerocash",
+    "key": "repo:1486388759",
+    "metadata": {
+      "description": "Reference Lean 4.31.0 formal verification of Zerocash (Ben-Sasson et al., IEEE S&P 2014) Pour value conservation, nullifier double-spend soundness, and Faerie-Gold prevention",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Tongji708A/verified-zerocash",
+      "homepage": null,
+      "pushed_at": "2026-12-07T01:10:19Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1486388759,
+    "url": "https://github.com/Tongji708A/verified-zerocash"
+  },
+  "schema": "zcash-fast-event/1"
+}
