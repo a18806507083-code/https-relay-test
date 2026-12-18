@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-06T21:46:36Z",
+    "detected_at": "2026-12-07T01:23:35Z",
+    "display": "lorenzotomainoo/Throw-a-Parcel",
+    "key": "repo:1486255641",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "lorenzotomainoo/Throw-a-Parcel",
+      "homepage": "https://lorenzotomainoo.github.io/Throw-a-Parcel/",
+      "pushed_at": "2026-12-06T21:51:46Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1486255641,
+    "url": "https://github.com/lorenzotomainoo/Throw-a-Parcel"
+  },
+  "schema": "zcash-fast-event/1"
+}
