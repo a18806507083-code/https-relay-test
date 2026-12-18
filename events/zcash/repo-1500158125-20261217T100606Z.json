@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-17T04:37:15Z",
+    "detected_at": "2026-12-17T10:06:06Z",
+    "display": "logicvoid0x/frost-go",
+    "key": "repo:1500158125",
+    "metadata": {
+      "description": "FROST threshold Schnorr signatures and DKG for Go (secp256k1, Taproot / BIP-340), on the Zcash Foundation crates",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "logicvoid0x/frost-go",
+      "homepage": null,
+      "pushed_at": "2026-12-17T04:44:21Z",
+      "tech_signals": [
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1500158125,
+    "url": "https://github.com/logicvoid0x/frost-go"
+  },
+  "schema": "zcash-fast-event/1"
+}
