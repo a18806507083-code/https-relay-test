@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T23:12:21Z",
+    "description": "Tempus is layaway for any token or NFT on Robinhood Chain. A deposit locks the price, you pay the rest over up to 180 days, and walking away returns everything except the deposit.",
+    "detected_at": "2026-12-16T23:23:30Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH Blockscout"
+    ],
+    "full_name": "TryTempus/Tempus",
+    "homepage": null,
+    "html_url": "https://github.com/TryTempus/Tempus",
+    "pushed_at": "2026-12-16T23:13:54Z",
+    "repo_id": 1499910189,
+    "score": 13,
+    "tech_signals": [
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
