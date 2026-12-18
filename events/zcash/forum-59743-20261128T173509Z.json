@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-11-28T17:35:17.002Z",
+    "detected_at": "2026-11-28T17:35:09Z",
+    "display": "59743 Team update: ZECsy Community Building grant",
+    "key": "forum:59743",
+    "metadata": {
+      "category_id": 33,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "team-update-zecsy-community-building-grant",
+      "title": "Team update: ZECsy Community Building grant",
+      "topic_id": 59743
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59743,
+    "url": "https://forum.zcashcommunity.com/t/team-update-zecsy-community-building-grant/59743"
+  },
+  "schema": "zcash-fast-event/1"
+}
