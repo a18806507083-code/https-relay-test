@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T12:12:12Z",
+    "description": "Pay a Stoa agent service on Robinhood Chain with a gasless USDG authorization (EIP-3009). The payer only signs; a relayer pays gas.",
+    "detected_at": "2026-12-02T12:21:16Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH mainnet RPC"
+    ],
+    "full_name": "Assay-0n/stoa-gasless-pay",
+    "homepage": null,
+    "html_url": "https://github.com/Assay-0n/stoa-gasless-pay",
+    "pushed_at": "2026-12-02T12:12:29Z",
+    "repo_id": 1480685311,
+    "score": 11,
+    "tech_signals": [
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
