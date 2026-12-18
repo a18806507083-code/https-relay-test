@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-01T12:33:44Z",
+    "description": "Turn a spare PC into a game console: AzrakOS boots straight into a controller-friendly launcher for PS5, PS4, and PC games.",
+    "detected_at": "2026-12-01T12:43:00Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "Jumentous-medinillamagnifica167/jumentous-medinillamagnifica167.github.io",
+    "homepage": null,
+    "html_url": "https://github.com/Jumentous-medinillamagnifica167/jumentous-medinillamagnifica167.github.io",
+    "pushed_at": "2026-12-01T12:35:07Z",
+    "repo_id": 1479288318,
+    "score": 7,
+    "tech_signals": [
+      "Derivatives"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
