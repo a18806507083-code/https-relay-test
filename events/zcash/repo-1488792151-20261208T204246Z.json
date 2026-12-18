@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-08T17:18:23Z",
+    "detected_at": "2026-12-08T20:42:46Z",
+    "display": "MopMeep/defillama-hacks",
+    "key": "repo:1488792151",
+    "metadata": {
+      "description": "Full DefiLlama crypto hacks dataset (1,400 incidents) with normalized CSV and aggregate analysis",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "MopMeep/defillama-hacks",
+      "homepage": null,
+      "pushed_at": "2026-12-08T17:18:30Z",
+      "tech_signals": [
+        "wallet/payment",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1488792151,
+    "url": "https://github.com/MopMeep/defillama-hacks"
+  },
+  "schema": "zcash-fast-event/1"
+}
