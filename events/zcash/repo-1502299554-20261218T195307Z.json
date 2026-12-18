@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-18T16:41:17Z",
+    "detected_at": "2026-12-18T19:53:07Z",
+    "display": "ugolopez/santa-cloud",
+    "key": "repo:1502299554",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "ugolopez/santa-cloud",
+      "homepage": null,
+      "pushed_at": "2026-12-18T17:32:48Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1502299554,
+    "url": "https://github.com/ugolopez/santa-cloud"
+  },
+  "schema": "zcash-fast-event/1"
+}
