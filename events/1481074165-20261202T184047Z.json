@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T17:31:21Z",
+    "description": "Nomad x Stoa bounty: pay a Stoa agent service gaslessly with USDG (EIP-3009)",
+    "detected_at": "2026-12-02T18:40:47Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "lembang78/stoa-gasless-usdg",
+    "homepage": null,
+    "html_url": "https://github.com/lembang78/stoa-gasless-usdg",
+    "pushed_at": "2026-12-02T18:35:12Z",
+    "repo_id": 1481074165,
+    "score": 5,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
