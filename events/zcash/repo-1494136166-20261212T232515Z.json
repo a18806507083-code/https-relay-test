@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-12T16:50:03Z",
+    "detected_at": "2026-12-12T23:25:15Z",
+    "display": "northvanedot/polkadot-cash-privacy",
+    "key": "repo:1494136166",
+    "metadata": {
+      "description": "How private CASH in the Polkadot app is, and where privacy can leak. Independent research.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "northvanedot/polkadot-cash-privacy",
+      "homepage": null,
+      "pushed_at": "2026-12-12T17:23:14Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1494136166,
+    "url": "https://github.com/northvanedot/polkadot-cash-privacy"
+  },
+  "schema": "zcash-fast-event/1"
+}
