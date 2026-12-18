@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-13T07:44:47.659Z",
+    "detected_at": "2026-12-13T10:05:32Z",
+    "display": "60103 Zcash (ZEC) Technical Analysis – Market Trends, Key Levels & Price Outlook",
+    "key": "forum:60103",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zcash-zec-technical-analysis-market-trends-key-levels-price-outlook",
+      "title": "Zcash (ZEC) Technical Analysis – Market Trends, Key Levels & Price Outlook",
+      "topic_id": 60103
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60103,
+    "url": "https://forum.zcashcommunity.com/t/zcash-zec-technical-analysis-market-trends-key-levels-price-outlook/60103"
+  },
+  "schema": "zcash-fast-event/1"
+}
