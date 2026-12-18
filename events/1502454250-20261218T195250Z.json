@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-18T19:10:00Z",
+    "description": "Before an AI agent handles your money, it should earn your trust. Bonded crash-tests agents, gives them a public safety score, and backs them with bonds and insurance that pay covered losses automatically when they break their rules. The trust standard for the AI economy.",
+    "detected_at": "2026-12-18T19:52:50Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet 46630"
+    ],
+    "full_name": "ddboy19912/bonded",
+    "homepage": "https://bondedhq.xyz",
+    "html_url": "https://github.com/ddboy19912/bonded",
+    "pushed_at": "2026-12-18T19:10:07Z",
+    "repo_id": 1502454250,
+    "score": 10,
+    "tech_signals": [
+      "Lending/Vault",
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
