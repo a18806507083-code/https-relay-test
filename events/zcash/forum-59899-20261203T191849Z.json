@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-03T19:10:45.485Z",
+    "detected_at": "2026-12-03T19:18:49Z",
+    "display": "59899 Zcash ($ZEC) Amid Market Volatility: Looking Beyond the Fear",
+    "key": "forum:59899",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zcash-zec-amid-market-volatility-looking-beyond-the-fear",
+      "title": "Zcash ($ZEC) Amid Market Volatility: Looking Beyond the Fear",
+      "topic_id": 59899
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59899,
+    "url": "https://forum.zcashcommunity.com/t/zcash-zec-amid-market-volatility-looking-beyond-the-fear/59899"
+  },
+  "schema": "zcash-fast-event/1"
+}
