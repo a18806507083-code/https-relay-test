@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-16T22:25:52Z",
+    "detected_at": "2026-12-17T03:20:34Z",
+    "display": "fabiofurini/capital-budgeting-dp",
+    "key": "repo:1499875285",
+    "metadata": {
+      "description": "Capital budgeting / capital rationing: selezione ottima dei progetti con la programmazione dinamica (zaino 0-1, O(nC))",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "fabiofurini/capital-budgeting-dp",
+      "homepage": null,
+      "pushed_at": "2026-12-16T22:44:26Z",
+      "tech_signals": [
+        "node/indexer"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1499875285,
+    "url": "https://github.com/fabiofurini/capital-budgeting-dp"
+  },
+  "schema": "zcash-fast-event/1"
+}
