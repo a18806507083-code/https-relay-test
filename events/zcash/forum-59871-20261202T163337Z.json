@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-02T16:26:40.465Z",
+    "detected_at": "2026-12-02T16:33:37Z",
+    "display": "59871 Shielded Labs: Transparency Statement",
+    "key": "forum:59871",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "shielded-labs-transparency-statement",
+      "title": "Shielded Labs: Transparency Statement",
+      "topic_id": 59871
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 59871,
+    "url": "https://forum.zcashcommunity.com/t/shielded-labs-transparency-statement/59871"
+  },
+  "schema": "zcash-fast-event/1"
+}
