@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T01:03:31Z",
+    "detected_at": "2026-12-19T02:03:02Z",
+    "display": "sorukumar/ec-pairings-miller-lean",
+    "key": "repo:1502724302",
+    "metadata": {
+      "description": "Lean 4 formalization of elliptic curve pairings, Miller's algorithm, Weil reciprocity, and kernel-verified BLS12-381 evaluation",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "sorukumar/ec-pairings-miller-lean",
+      "homepage": null,
+      "pushed_at": "2026-12-19T01:03:36Z",
+      "tech_signals": [
+        "protocol/ZK"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1502724302,
+    "url": "https://github.com/sorukumar/ec-pairings-miller-lean"
+  },
+  "schema": "zcash-fast-event/1"
+}
