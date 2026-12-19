@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T16:31:03Z",
+    "detected_at": "2026-12-19T17:50:09Z",
+    "display": "aidynfatikh/sanaq",
+    "key": "repo:1503459756",
+    "metadata": {
+      "description": "Secret votes anyone can check: your group's, and Zcash's own",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "aidynfatikh/sanaq",
+      "homepage": "https://sanaq.sanaq.workers.dev",
+      "pushed_at": "2026-12-19T17:42:52Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503459756,
+    "url": "https://github.com/aidynfatikh/sanaq"
+  },
+  "schema": "zcash-fast-event/1"
+}
