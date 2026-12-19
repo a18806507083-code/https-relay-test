@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T18:58:18Z",
+    "detected_at": "2026-12-19T20:35:20Z",
+    "display": "zhanpi1991-hub/VELICARE",
+    "key": "repo:1503596403",
+    "metadata": {
+      "description": "VEILCARE is a privacy-preserving donation platform built on Zcash, designed to protect donor privacy while maintaining accountability and verifiable transparency for charitable organizations.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "zhanpi1991-hub/VELICARE",
+      "homepage": null,
+      "pushed_at": "2026-12-19T19:00:48Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503596403,
+    "url": "https://github.com/zhanpi1991-hub/VELICARE"
+  },
+  "schema": "zcash-fast-event/1"
+}
