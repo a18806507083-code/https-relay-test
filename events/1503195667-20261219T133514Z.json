@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T11:53:56Z",
+    "description": null,
+    "detected_at": "2026-12-19T13:35:14Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "tolv-agency/tolv-agency",
+    "homepage": null,
+    "html_url": "https://github.com/tolv-agency/tolv-agency",
+    "pushed_at": "2026-12-19T11:58:30Z",
+    "repo_id": 1503195667,
+    "score": 6,
+    "tech_signals": [
+      "Lending/Vault",
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
