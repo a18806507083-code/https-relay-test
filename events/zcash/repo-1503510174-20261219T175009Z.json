@@ -1,0 +1,33 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T17:23:04Z",
+    "detected_at": "2026-12-19T17:50:09Z",
+    "display": "FlyingStraus/shieldedbounty",
+    "key": "repo:1503510174",
+    "metadata": {
+      "description": "Public, Zcash-native bug bounties: GHSA ID in the deposit memo, refunds and dated rules on-chain (Zcash Build Weekend 2026, testnet)",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "librustzcash",
+        "node/indexer"
+      ],
+      "full_name": "FlyingStraus/shieldedbounty",
+      "homepage": null,
+      "pushed_at": "2026-12-19T17:32:50Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503510174,
+    "url": "https://github.com/FlyingStraus/shieldedbounty"
+  },
+  "schema": "zcash-fast-event/1"
+}
