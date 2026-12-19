@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T16:25:10Z",
+    "detected_at": "2026-12-19T17:50:09Z",
+    "display": "sabinarahmedia-ux/zecvoice",
+    "key": "repo:1503453938",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "sabinarahmedia-ux/zecvoice",
+      "homepage": null,
+      "pushed_at": "2026-12-19T16:29:03Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503453938,
+    "url": "https://github.com/sabinarahmedia-ux/zecvoice"
+  },
+  "schema": "zcash-fast-event/1"
+}
