@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T12:47:33Z",
+    "description": "Code behind the Trade drawer on useaurum.dev",
+    "detected_at": "2026-12-19T13:35:14Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH Blockscout"
+    ],
+    "full_name": "aurum-dev-byte/aurum-trade",
+    "homepage": "https://useaurum.dev/trade",
+    "html_url": "https://github.com/aurum-dev-byte/aurum-trade",
+    "pushed_at": "2026-12-19T12:47:57Z",
+    "repo_id": 1503243258,
+    "score": 12,
+    "tech_signals": [
+      "Morpho",
+      "Uniswap",
+      "RWA/stock",
+      "Lending/Vault",
+      "Bridge"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
