@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T07:00:48Z",
+    "detected_at": "2026-12-19T07:43:01Z",
+    "display": "sabirovdanial5-ops/zecpay",
+    "key": "repo:1502956666",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "sabirovdanial5-ops/zecpay",
+      "homepage": null,
+      "pushed_at": "2026-12-19T07:02:08Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1502956666,
+    "url": "https://github.com/sabirovdanial5-ops/zecpay"
+  },
+  "schema": "zcash-fast-event/1"
+}
