@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T11:08:19Z",
+    "detected_at": "2026-12-19T13:35:51Z",
+    "display": "AmanbaiulyAbussagit/qoltanba",
+    "key": "repo:1503157126",
+    "metadata": {
+      "description": "Qoltanba · Experimental Zcash Orchard signatures and local sign-in",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "AmanbaiulyAbussagit/qoltanba",
+      "homepage": null,
+      "pushed_at": "2026-12-19T11:08:28Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503157126,
+    "url": "https://github.com/AmanbaiulyAbussagit/qoltanba"
+  },
+  "schema": "zcash-fast-event/1"
+}
