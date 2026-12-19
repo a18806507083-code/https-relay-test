@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T15:31:06Z",
+    "detected_at": "2026-12-19T17:50:09Z",
+    "display": "TaylonMcFly/zcash-requestlab",
+    "key": "repo:1503401268",
+    "metadata": {
+      "description": "RequestLab: reproducible ZIP 321 payment request compatibility checks and a manual testnet wallet checklist.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "TaylonMcFly/zcash-requestlab",
+      "homepage": null,
+      "pushed_at": "2026-12-19T15:31:31Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503401268,
+    "url": "https://github.com/TaylonMcFly/zcash-requestlab"
+  },
+  "schema": "zcash-fast-event/1"
+}
