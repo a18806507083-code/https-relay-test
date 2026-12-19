@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T06:35:24Z",
+    "description": null,
+    "detected_at": "2026-12-19T07:42:38Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet 46630"
+    ],
+    "full_name": "wicktg/testnet.relic",
+    "homepage": null,
+    "html_url": "https://github.com/wicktg/testnet.relic",
+    "pushed_at": "2026-12-19T07:11:47Z",
+    "repo_id": 1502937412,
+    "score": 9,
+    "tech_signals": [
+      "Lending/Vault",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
