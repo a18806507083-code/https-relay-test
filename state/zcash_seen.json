@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-19T02:03:02Z",
+  "last_run_at": "2026-12-19T07:43:01Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-18T22:41:08Z",
+      "cutoff": "2026-12-19T01:33:02Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-18T22:41:08Z",
+      "cutoff": "2026-12-19T01:33:02Z",
       "matches": 2,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-18T22:41:08Z",
-      "matches": 2,
+      "cutoff": "2026-12-19T01:33:02Z",
+      "matches": 3,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-18T22:41:08Z",
-      "matches": 2,
+      "cutoff": "2026-12-19T01:33:02Z",
+      "matches": 3,
       "status": "PASS"
     }
   },
@@ -5069,6 +5069,22 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5244",
       "first_seen_at": "2026-12-19T02:03:02Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60309": {
+      "created_at": "2026-12-19T04:01:10.746Z",
+      "display": "60309 Grant Application - sealForge: private sealed-bid sales on Zcash, launched with genesisForge ($31,040)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5257",
+      "first_seen_at": "2026-12-19T07:43:01Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60310": {
+      "created_at": "2026-12-19T05:08:06.601Z",
+      "display": "60310 Challenge: Start a Zcash business this weekend",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5256",
+      "first_seen_at": "2026-12-19T07:43:01Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -16511,6 +16527,30 @@
       "first_seen_at": "2026-12-19T02:03:02Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1502931343": {
+      "created_at": "2026-12-19T06:27:36Z",
+      "display": "Nazarbek01/BAN-team-Zcash",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5254",
+      "first_seen_at": "2026-12-19T07:43:01Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1502956666": {
+      "created_at": "2026-12-19T07:00:48Z",
+      "display": "sabirovdanial5-ops/zecpay",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5253",
+      "first_seen_at": "2026-12-19T07:43:01Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1502984169": {
+      "created_at": "2026-12-19T07:36:59Z",
+      "display": "Damir-k1ng/zec-invoice",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5252",
+      "first_seen_at": "2026-12-19T07:43:01Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -18294,14 +18334,30 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5242",
       "first_seen_at": "2026-12-19T02:03:02Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7116118967": {
+      "created_at": "2026-12-19T03:40:42Z",
+      "display": "#674 Grant Application - sealForge: private sealed-bid sales on Zcash for crypto-native sales and the art market, launched with genesisForge",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5258",
+      "first_seen_at": "2026-12-19T07:43:01Z",
+      "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7117613204": {
+      "created_at": "2026-12-19T06:19:52Z",
+      "display": "#675 Grant Application - AuditAgent",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5255",
+      "first_seen_at": "2026-12-19T07:43:01Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-19T02:03:02Z",
-    "forum": "2026-12-19T02:03:02Z",
-    "github": "2026-12-19T02:03:02Z",
-    "zcg": "2026-12-19T02:03:02Z"
+    "fixed_orgs": "2026-12-19T07:43:01Z",
+    "forum": "2026-12-19T07:43:01Z",
+    "github": "2026-12-19T07:43:01Z",
+    "zcg": "2026-12-19T07:43:01Z"
   }
 }
