@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-19T17:50:09Z",
+  "last_run_at": "2026-12-19T20:35:20Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-19T13:05:51Z",
+      "cutoff": "2026-12-19T17:20:09Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-19T13:05:51Z",
+      "cutoff": "2026-12-19T17:20:09Z",
       "matches": 3,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-19T13:05:51Z",
-      "matches": 17,
+      "cutoff": "2026-12-19T17:20:09Z",
+      "matches": 10,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-19T13:05:51Z",
-      "matches": 0,
+      "cutoff": "2026-12-19T17:20:09Z",
+      "matches": 1,
       "status": "PASS"
     }
   },
@@ -5101,6 +5101,30 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5269",
       "first_seen_at": "2026-12-19T13:35:51Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60324": {
+      "created_at": "2026-12-19T18:27:43.611Z",
+      "display": "60324 Zcash talks",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5300",
+      "first_seen_at": "2026-12-19T20:35:20Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60325": {
+      "created_at": "2026-12-19T18:31:16.427Z",
+      "display": "60325 Grant Application - Shielded Starter (US$12,000)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5299",
+      "first_seen_at": "2026-12-19T20:35:20Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60328": {
+      "created_at": "2026-12-19T20:07:46.093Z",
+      "display": "60328 Grant Application - Zcash Privacy Course in Cryptonia City Academy",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5293",
+      "first_seen_at": "2026-12-19T20:35:20Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -16743,6 +16767,54 @@
       "first_seen_at": "2026-12-19T17:50:09Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1503587792": {
+      "created_at": "2026-12-19T18:48:30Z",
+      "display": "mirineubauer/Dabao-Hackathon-2026",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5298",
+      "first_seen_at": "2026-12-19T20:35:20Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503596403": {
+      "created_at": "2026-12-19T18:58:18Z",
+      "display": "zhanpi1991-hub/VELICARE",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5297",
+      "first_seen_at": "2026-12-19T20:35:20Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503629795": {
+      "created_at": "2026-12-19T19:38:43Z",
+      "display": "FraaEsp/MathlabArena",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5296",
+      "first_seen_at": "2026-12-19T20:35:20Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503634794": {
+      "created_at": "2026-12-19T19:44:51Z",
+      "display": "Tardio-ass/dauys",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5295",
+      "first_seen_at": "2026-12-19T20:35:20Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503650344": {
+      "created_at": "2026-12-19T20:04:09Z",
+      "display": "Rrollan/zecagotchi",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5294",
+      "first_seen_at": "2026-12-19T20:35:20Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503663875": {
+      "created_at": "2026-12-19T20:21:48Z",
+      "display": "cryppit/zcash-send-guard",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5292",
+      "first_seen_at": "2026-12-19T20:35:20Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -18542,14 +18614,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5255",
       "first_seen_at": "2026-12-19T07:43:01Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7125337012": {
+      "created_at": "2026-12-19T17:54:09Z",
+      "display": "#676 Grant Application - What Not to Paste Into AI: a Zcash developer lesson",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5301",
+      "first_seen_at": "2026-12-19T20:35:20Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-19T17:50:09Z",
-    "forum": "2026-12-19T17:50:09Z",
-    "github": "2026-12-19T17:50:09Z",
-    "zcg": "2026-12-19T17:50:09Z"
+    "fixed_orgs": "2026-12-19T20:35:20Z",
+    "forum": "2026-12-19T20:35:20Z",
+    "github": "2026-12-19T20:35:20Z",
+    "zcg": "2026-12-19T20:35:20Z"
   }
 }
