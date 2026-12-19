@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T22:01:53Z",
+    "detected_at": "2026-12-19T23:25:35Z",
+    "display": "KItsunexdd/shielded-mafia",
+    "key": "repo:1503735739",
+    "metadata": {
+      "description": "Mafia where the host is a suspect too. Roles and votes travel in shielded Zcash memos, and anyone can replay the game and catch a lie.",
+      "direct_signals": [
+        "Zcash",
+        "node/indexer"
+      ],
+      "full_name": "KItsunexdd/shielded-mafia",
+      "homepage": "https://kitsunexdd.github.io/shielded-mafia/",
+      "pushed_at": "2026-12-19T23:16:58Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503735739,
+    "url": "https://github.com/KItsunexdd/shielded-mafia"
+  },
+  "schema": "zcash-fast-event/1"
+}
