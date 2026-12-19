@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T19:44:51Z",
+    "detected_at": "2026-12-19T20:35:20Z",
+    "display": "Tardio-ass/dauys",
+    "key": "repo:1503634794",
+    "metadata": {
+      "description": "Private one-person-one-vote polls: each vote is a shielded Zcash payment via CipherPay, results are publicly verifiable",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Tardio-ass/dauys",
+      "homepage": "",
+      "pushed_at": "2026-12-19T19:49:31Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503634794,
+    "url": "https://github.com/Tardio-ass/dauys"
+  },
+  "schema": "zcash-fast-event/1"
+}
