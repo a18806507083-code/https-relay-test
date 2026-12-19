@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T20:21:48Z",
+    "detected_at": "2026-12-19T20:35:20Z",
+    "display": "cryppit/zcash-send-guard",
+    "key": "repo:1503663875",
+    "metadata": {
+      "description": "Can this Zcash address be paid from these funds, and where will the payment land? Recipient payability for ZIPs 316, 320, 219 and more. No dependencies, no keys.",
+      "direct_signals": [
+        "Zcash",
+        "librustzcash"
+      ],
+      "full_name": "cryppit/zcash-send-guard",
+      "homepage": "https://www.npmjs.com/package/zcash-send-guard",
+      "pushed_at": "2026-12-19T20:34:11Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503663875,
+    "url": "https://github.com/cryppit/zcash-send-guard"
+  },
+  "schema": "zcash-fast-event/1"
+}
