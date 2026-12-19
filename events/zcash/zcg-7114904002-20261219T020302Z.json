@@ -1,0 +1,18 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T01:36:59Z",
+    "detected_at": "2026-12-19T02:03:02Z",
+    "display": "#673 Grant Application - Zcash Shielded Starter",
+    "key": "zcg:7114904002",
+    "metadata": {
+      "author": "Godwin178",
+      "issue_number": 673,
+      "labels": [],
+      "title": "Grant Application - Zcash Shielded Starter"
+    },
+    "source": "ZCG_NEW_ISSUE",
+    "stable_id": 7114904002,
+    "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/673"
+  },
+  "schema": "zcash-fast-event/1"
+}
