@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T07:15:42Z",
+    "description": "Wire swaps, vault deposits and lending on Robinhood Chain into one plan, rehearse it on the newest block, and sign it in your own wallet.",
+    "detected_at": "2026-12-19T07:42:38Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "NetronaDev/netrona",
+    "homepage": null,
+    "html_url": "https://github.com/NetronaDev/netrona",
+    "pushed_at": "2026-12-19T07:16:16Z",
+    "repo_id": 1502968003,
+    "score": 7,
+    "tech_signals": [
+      "Lending/Vault"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
