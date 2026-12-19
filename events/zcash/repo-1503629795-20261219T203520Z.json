@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T19:38:43Z",
+    "detected_at": "2026-12-19T20:35:20Z",
+    "display": "FraaEsp/MathlabArena",
+    "key": "repo:1503629795",
+    "metadata": {
+      "description": "MathLab Arena — studia matematica universitaria con Marilù e laureati esame dopo esame",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "FraaEsp/MathlabArena",
+      "homepage": null,
+      "pushed_at": "2026-12-19T20:33:14Z",
+      "tech_signals": [
+        "node/indexer",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503629795,
+    "url": "https://github.com/FraaEsp/MathlabArena"
+  },
+  "schema": "zcash-fast-event/1"
+}
