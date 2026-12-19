@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T22:22:02Z",
+    "detected_at": "2026-12-19T23:25:35Z",
+    "display": "muratkareem/mandate",
+    "key": "repo:1503749337",
+    "metadata": {
+      "description": "Verify collective treasury approvals and review Zcash payments in Unstoppable Wallet",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "muratkareem/mandate",
+      "homepage": null,
+      "pushed_at": "2026-12-19T22:22:51Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503749337,
+    "url": "https://github.com/muratkareem/mandate"
+  },
+  "schema": "zcash-fast-event/1"
+}
