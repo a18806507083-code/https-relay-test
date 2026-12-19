@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-19T13:35:51Z",
+  "last_run_at": "2026-12-19T17:50:09Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-19T07:13:01Z",
+      "cutoff": "2026-12-19T13:05:51Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-19T07:13:01Z",
+      "cutoff": "2026-12-19T13:05:51Z",
       "matches": 3,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-19T07:13:01Z",
-      "matches": 26,
+      "cutoff": "2026-12-19T13:05:51Z",
+      "matches": 17,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-19T07:13:01Z",
+      "cutoff": "2026-12-19T13:05:51Z",
       "matches": 0,
       "status": "PASS"
     }
@@ -16647,6 +16647,102 @@
       "first_seen_at": "2026-12-19T13:35:51Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1503401268": {
+      "created_at": "2026-12-19T15:31:06Z",
+      "display": "TaylonMcFly/zcash-requestlab",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5291",
+      "first_seen_at": "2026-12-19T17:50:09Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503407943": {
+      "created_at": "2026-12-19T15:37:46Z",
+      "display": "RisenSamurai/SCUF_MacOS_driver_v1",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5290",
+      "first_seen_at": "2026-12-19T17:50:09Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503408193": {
+      "created_at": "2026-12-19T15:38:00Z",
+      "display": "abdllzh/prism-zcash",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5289",
+      "first_seen_at": "2026-12-19T17:50:09Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503449833": {
+      "created_at": "2026-12-19T16:20:51Z",
+      "display": "GalleylaCryptoCurrancy/zcash-wallet-migration-census",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5288",
+      "first_seen_at": "2026-12-19T17:50:09Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503453938": {
+      "created_at": "2026-12-19T16:25:10Z",
+      "display": "sabinarahmedia-ux/zecvoice",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5287",
+      "first_seen_at": "2026-12-19T17:50:09Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503457373": {
+      "created_at": "2026-12-19T16:28:43Z",
+      "display": "KDvibers/Zcroll",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5286",
+      "first_seen_at": "2026-12-19T17:50:09Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503459756": {
+      "created_at": "2026-12-19T16:31:03Z",
+      "display": "aidynfatikh/sanaq",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5285",
+      "first_seen_at": "2026-12-19T17:50:09Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503501174": {
+      "created_at": "2026-12-19T17:13:40Z",
+      "display": "quwuer/Zcash-ZecTerminal-Demo",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5284",
+      "first_seen_at": "2026-12-19T17:50:09Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503510174": {
+      "created_at": "2026-12-19T17:23:04Z",
+      "display": "FlyingStraus/shieldedbounty",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5283",
+      "first_seen_at": "2026-12-19T17:50:09Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503511016": {
+      "created_at": "2026-12-19T17:23:58Z",
+      "display": "zakidev-369/ZCashkz_Project",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5282",
+      "first_seen_at": "2026-12-19T17:50:09Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503521365": {
+      "created_at": "2026-12-19T17:35:03Z",
+      "display": "zhasurnishanbaev45-lab/ZFin",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5281",
+      "first_seen_at": "2026-12-19T17:50:09Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503529040": {
+      "created_at": "2026-12-19T17:43:14Z",
+      "display": "EpocliptiX1/Zcash-Vote",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5280",
+      "first_seen_at": "2026-12-19T17:50:09Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -18451,9 +18547,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-19T13:35:51Z",
-    "forum": "2026-12-19T13:35:51Z",
-    "github": "2026-12-19T13:35:51Z",
-    "zcg": "2026-12-19T13:35:51Z"
+    "fixed_orgs": "2026-12-19T17:50:09Z",
+    "forum": "2026-12-19T17:50:09Z",
+    "github": "2026-12-19T17:50:09Z",
+    "zcg": "2026-12-19T17:50:09Z"
   }
 }
