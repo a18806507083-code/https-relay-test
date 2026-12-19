@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T17:23:58Z",
+    "detected_at": "2026-12-19T17:50:09Z",
+    "display": "zakidev-369/ZCashkz_Project",
+    "key": "repo:1503511016",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "zakidev-369/ZCashkz_Project",
+      "homepage": null,
+      "pushed_at": "2026-12-19T17:29:39Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503511016,
+    "url": "https://github.com/zakidev-369/ZCashkz_Project"
+  },
+  "schema": "zcash-fast-event/1"
+}
