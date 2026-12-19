@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T23:08:39Z",
+    "detected_at": "2026-12-19T23:25:35Z",
+    "display": "muratkareem/mandate-public",
+    "key": "repo:1503780284",
+    "metadata": {
+      "description": "Mandate brings committee-approved Zcash payment review to Unstoppable Wallet.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "muratkareem/mandate-public",
+      "homepage": null,
+      "pushed_at": "2026-12-19T23:08:45Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503780284,
+    "url": "https://github.com/muratkareem/mandate-public"
+  },
+  "schema": "zcash-fast-event/1"
+}
