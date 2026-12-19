@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T20:57:39Z",
+    "detected_at": "2026-12-19T23:25:35Z",
+    "display": "x-xing/AMWeather",
+    "key": "repo:1503690648",
+    "metadata": {
+      "description": "Weather-only firmware for the ZECTRIX NOTE4C",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "x-xing/AMWeather",
+      "homepage": null,
+      "pushed_at": "2026-12-19T20:57:43Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503690648,
+    "url": "https://github.com/x-xing/AMWeather"
+  },
+  "schema": "zcash-fast-event/1"
+}
