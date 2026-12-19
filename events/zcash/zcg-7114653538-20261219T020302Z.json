@@ -1,0 +1,18 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T01:12:59Z",
+    "detected_at": "2026-12-19T02:03:02Z",
+    "display": "#672 Grant Application - SaringDana: Privacy-Preserving Scam Shield for Zcash Users",
+    "key": "zcg:7114653538",
+    "metadata": {
+      "author": "Ilhamzjr",
+      "issue_number": 672,
+      "labels": [],
+      "title": "Grant Application - SaringDana: Privacy-Preserving Scam Shield for Zcash Users"
+    },
+    "source": "ZCG_NEW_ISSUE",
+    "stable_id": 7114653538,
+    "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/672"
+  },
+  "schema": "zcash-fast-event/1"
+}
