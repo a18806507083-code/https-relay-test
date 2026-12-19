@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T11:12:31Z",
+    "detected_at": "2026-12-19T13:35:51Z",
+    "display": "gtalkanbay25-png/zcash-elka-auction",
+    "key": "repo:1503160548",
+    "metadata": {
+      "description": "Тайный аукцион ёлочных игрушек: мультиплеер про приватность Zcash (Zcash Build Day 2026)",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "gtalkanbay25-png/zcash-elka-auction",
+      "homepage": null,
+      "pushed_at": "2026-12-19T11:13:01Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503160548,
+    "url": "https://github.com/gtalkanbay25-png/zcash-elka-auction"
+  },
+  "schema": "zcash-fast-event/1"
+}
