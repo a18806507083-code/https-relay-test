@@ -1,0 +1,33 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T12:20:51Z",
+    "detected_at": "2026-12-19T13:35:51Z",
+    "display": "burnrate-ai/shield-zcash",
+    "key": "repo:1503219135",
+    "metadata": {
+      "description": "Pre-sign policy guard for AI agents that hold a Zcash wallet (Zcash Build Weekend 2026)",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "librustzcash",
+        "node/indexer"
+      ],
+      "full_name": "burnrate-ai/shield-zcash",
+      "homepage": null,
+      "pushed_at": "2026-12-19T13:06:29Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503219135,
+    "url": "https://github.com/burnrate-ai/shield-zcash"
+  },
+  "schema": "zcash-fast-event/1"
+}
