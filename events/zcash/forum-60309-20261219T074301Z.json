@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T04:01:10.746Z",
+    "detected_at": "2026-12-19T07:43:01Z",
+    "display": "60309 Grant Application - sealForge: private sealed-bid sales on Zcash, launched with genesisForge ($31,040)",
+    "key": "forum:60309",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster",
+        "Recent Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "grant-application-sealforge-private-sealed-bid-sales-on-zcash-launched-with-genesisforge-31-040",
+      "title": "Grant Application - sealForge: private sealed-bid sales on Zcash, launched with genesisForge ($31,040)",
+      "topic_id": 60309
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60309,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-sealforge-private-sealed-bid-sales-on-zcash-launched-with-genesisforge-31-040/60309"
+  },
+  "schema": "zcash-fast-event/1"
+}
