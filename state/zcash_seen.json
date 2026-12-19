@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-19T07:43:01Z",
+  "last_run_at": "2026-12-19T13:35:51Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-19T01:33:02Z",
+      "cutoff": "2026-12-19T07:13:01Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-19T01:33:02Z",
-      "matches": 2,
+      "cutoff": "2026-12-19T07:13:01Z",
+      "matches": 3,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-19T01:33:02Z",
-      "matches": 3,
+      "cutoff": "2026-12-19T07:13:01Z",
+      "matches": 26,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-19T01:33:02Z",
-      "matches": 3,
+      "cutoff": "2026-12-19T07:13:01Z",
+      "matches": 0,
       "status": "PASS"
     }
   },
@@ -5085,6 +5085,22 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5256",
       "first_seen_at": "2026-12-19T07:43:01Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60317": {
+      "created_at": "2026-12-19T11:20:59.912Z",
+      "display": "60317 Draft ZIP: Authenticated Cosigner Channel for ZIP 48 Threshold Wallets",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5275",
+      "first_seen_at": "2026-12-19T13:35:51Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60319": {
+      "created_at": "2026-12-19T13:11:31.510Z",
+      "display": "60319 Grant Application - Norelix: Shielded ZEC Payments in a Multi-Asset Merchant API",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5269",
+      "first_seen_at": "2026-12-19T13:35:51Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -16551,6 +16567,86 @@
       "first_seen_at": "2026-12-19T07:43:01Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1503157126": {
+      "created_at": "2026-12-19T11:08:19Z",
+      "display": "AmanbaiulyAbussagit/qoltanba",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5278",
+      "first_seen_at": "2026-12-19T13:35:51Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503160548": {
+      "created_at": "2026-12-19T11:12:31Z",
+      "display": "gtalkanbay25-png/zcash-elka-auction",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5277",
+      "first_seen_at": "2026-12-19T13:35:51Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503161294": {
+      "created_at": "2026-12-19T11:13:30Z",
+      "display": "AmanbaiulyAbussagit/zingo-petitions",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5276",
+      "first_seen_at": "2026-12-19T13:35:51Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503201348": {
+      "created_at": "2026-12-19T12:00:37Z",
+      "display": "Nurswizz/zingo-pc-zcashme",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5274",
+      "first_seen_at": "2026-12-19T13:35:51Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503201662": {
+      "created_at": "2026-12-19T12:01:00Z",
+      "display": "Nurswizz/zec-keyguard",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5273",
+      "first_seen_at": "2026-12-19T13:35:51Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503210373": {
+      "created_at": "2026-12-19T12:10:58Z",
+      "display": "aemkls/tumar",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5272",
+      "first_seen_at": "2026-12-19T13:35:51Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503219135": {
+      "created_at": "2026-12-19T12:20:51Z",
+      "display": "burnrate-ai/shield-zcash",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5271",
+      "first_seen_at": "2026-12-19T13:35:51Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503220003": {
+      "created_at": "2026-12-19T12:21:49Z",
+      "display": "mechtamarket9879-max/Midnight-Cashier",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5270",
+      "first_seen_at": "2026-12-19T13:35:51Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503266835": {
+      "created_at": "2026-12-19T13:13:15Z",
+      "display": "quwuer/ZCASH-DEMO-ZECPAY",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5268",
+      "first_seen_at": "2026-12-19T13:35:51Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1503267228": {
+      "created_at": "2026-12-19T13:13:40Z",
+      "display": "oleg-berger/zlink",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5267",
+      "first_seen_at": "2026-12-19T13:35:51Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -18355,9 +18451,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-19T07:43:01Z",
-    "forum": "2026-12-19T07:43:01Z",
-    "github": "2026-12-19T07:43:01Z",
-    "zcg": "2026-12-19T07:43:01Z"
+    "fixed_orgs": "2026-12-19T13:35:51Z",
+    "forum": "2026-12-19T13:35:51Z",
+    "github": "2026-12-19T13:35:51Z",
+    "zcg": "2026-12-19T13:35:51Z"
   }
 }
