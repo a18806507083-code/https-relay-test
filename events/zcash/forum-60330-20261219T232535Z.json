@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T20:38:48.731Z",
+    "detected_at": "2026-12-19T23:25:35Z",
+    "display": "60330 Draft ZIP: Recipient Payability (when a valid address can't be paid from your funds)",
+    "key": "forum:60330",
+    "metadata": {
+      "category_id": 24,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "draft-zip-recipient-payability-when-a-valid-address-cant-be-paid-from-your-funds",
+      "title": "Draft ZIP: Recipient Payability (when a valid address can't be paid from your funds)",
+      "topic_id": 60330
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60330,
+    "url": "https://forum.zcashcommunity.com/t/draft-zip-recipient-payability-when-a-valid-address-cant-be-paid-from-your-funds/60330"
+  },
+  "schema": "zcash-fast-event/1"
+}
