@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T05:43:49Z",
+    "description": "ETH to Base bridge in about 3 minutes: the cost breakdown, the gas MetaMask needs on each side and the arrival, with Rezentix.",
+    "detected_at": "2026-12-19T07:42:38Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "eth-base-bridge/eth-to-base-bridge",
+    "homepage": "https://rezentix.com",
+    "html_url": "https://github.com/eth-base-bridge/eth-to-base-bridge",
+    "pushed_at": "2026-12-19T06:00:05Z",
+    "repo_id": 1502899601,
+    "score": 5,
+    "tech_signals": [
+      "Bridge"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
