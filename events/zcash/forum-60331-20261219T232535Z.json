@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T21:10:05.887Z",
+    "detected_at": "2026-12-19T23:25:35Z",
+    "display": "60331 Zcash Global en Español 2027",
+    "key": "forum:60331",
+    "metadata": {
+      "category_id": 33,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "zcash-global-en-espanol-2027",
+      "title": "Zcash Global en Español 2027",
+      "topic_id": 60331
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60331,
+    "url": "https://forum.zcashcommunity.com/t/zcash-global-en-espanol-2027/60331"
+  },
+  "schema": "zcash-fast-event/1"
+}
