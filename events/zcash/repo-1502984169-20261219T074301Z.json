@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T07:36:59Z",
+    "detected_at": "2026-12-19T07:43:01Z",
+    "display": "Damir-k1ng/zec-invoice",
+    "key": "repo:1502984169",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "Damir-k1ng/zec-invoice",
+      "homepage": null,
+      "pushed_at": "2026-12-19T07:39:10Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "application"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1502984169,
+    "url": "https://github.com/Damir-k1ng/zec-invoice"
+  },
+  "schema": "zcash-fast-event/1"
+}
