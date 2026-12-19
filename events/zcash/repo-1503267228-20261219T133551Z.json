@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T13:13:40Z",
+    "detected_at": "2026-12-19T13:35:51Z",
+    "display": "oleg-berger/zlink",
+    "key": "repo:1503267228",
+    "metadata": {
+      "description": "Build and inspect ZIP 321 payment links and QR codes for Zcash mainnet.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "librustzcash"
+      ],
+      "full_name": "oleg-berger/zlink",
+      "homepage": null,
+      "pushed_at": "2026-12-19T13:17:01Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503267228,
+    "url": "https://github.com/oleg-berger/zlink"
+  },
+  "schema": "zcash-fast-event/1"
+}
