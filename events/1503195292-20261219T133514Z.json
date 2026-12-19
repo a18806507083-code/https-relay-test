@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T11:53:29Z",
+    "description": "Spending limits for AI agents: USDG vaults with on-chain daily caps, an x402 router and an MCP server on Robinhood Chain.",
+    "detected_at": "2026-12-19T13:35:14Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH Blockscout"
+    ],
+    "full_name": "tolv-agency/tolv",
+    "homepage": null,
+    "html_url": "https://github.com/tolv-agency/tolv",
+    "pushed_at": "2026-12-19T11:58:22Z",
+    "repo_id": 1503195292,
+    "score": 13,
+    "tech_signals": [
+      "Lending/Vault",
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
