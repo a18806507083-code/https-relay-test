@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T13:11:31.510Z",
+    "detected_at": "2026-12-19T13:35:51Z",
+    "display": "60319 Grant Application - Norelix: Shielded ZEC Payments in a Multi-Asset Merchant API",
+    "key": "forum:60319",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-norelix-shielded-zec-payments-in-a-multi-asset-merchant-api",
+      "title": "Grant Application - Norelix: Shielded ZEC Payments in a Multi-Asset Merchant API",
+      "topic_id": 60319
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60319,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-norelix-shielded-zec-payments-in-a-multi-asset-merchant-api/60319"
+  },
+  "schema": "zcash-fast-event/1"
+}
