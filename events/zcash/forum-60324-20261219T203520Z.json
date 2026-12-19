@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T18:27:43.611Z",
+    "detected_at": "2026-12-19T20:35:20Z",
+    "display": "60324 Zcash talks",
+    "key": "forum:60324",
+    "metadata": {
+      "category_id": 17,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zcash-talks",
+      "title": "Zcash talks",
+      "topic_id": 60324
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60324,
+    "url": "https://forum.zcashcommunity.com/t/zcash-talks/60324"
+  },
+  "schema": "zcash-fast-event/1"
+}
