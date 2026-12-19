@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T12:51:36Z",
+    "description": "Code behind the Quantum-safe drawer on useaurum.dev",
+    "detected_at": "2026-12-19T13:35:14Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "aurum-dev-byte/aurum-quantum",
+    "homepage": "https://useaurum.dev/quantum",
+    "html_url": "https://github.com/aurum-dev-byte/aurum-quantum",
+    "pushed_at": "2026-12-19T13:01:25Z",
+    "repo_id": 1503246940,
+    "score": 6,
+    "tech_signals": [
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
