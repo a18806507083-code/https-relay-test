@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T22:51:07.129Z",
+    "detected_at": "2026-12-19T23:25:35Z",
+    "display": "60332 NU8 PQ transparent spends: block space cost, measured on mainnet",
+    "key": "forum:60332",
+    "metadata": {
+      "category_id": 24,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "nu8-pq-transparent-spends-block-space-cost-measured-on-mainnet",
+      "title": "NU8 PQ transparent spends: block space cost, measured on mainnet",
+      "topic_id": 60332
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60332,
+    "url": "https://forum.zcashcommunity.com/t/nu8-pq-transparent-spends-block-space-cost-measured-on-mainnet/60332"
+  },
+  "schema": "zcash-fast-event/1"
+}
