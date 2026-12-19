@@ -1,0 +1,33 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T12:00:37Z",
+    "detected_at": "2026-12-19T13:35:51Z",
+    "display": "Nurswizz/zingo-pc-zcashme",
+    "key": "repo:1503201348",
+    "metadata": {
+      "description": "Zingo PC with Zcash.me profiles and names in history",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "Nurswizz/zingo-pc-zcashme",
+      "homepage": null,
+      "pushed_at": "2026-12-19T13:14:31Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503201348,
+    "url": "https://github.com/Nurswizz/zingo-pc-zcashme"
+  },
+  "schema": "zcash-fast-event/1"
+}
