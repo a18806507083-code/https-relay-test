@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T12:21:49Z",
+    "detected_at": "2026-12-19T13:35:51Z",
+    "display": "mechtamarket9879-max/Midnight-Cashier",
+    "key": "repo:1503220003",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "mechtamarket9879-max/Midnight-Cashier",
+      "homepage": null,
+      "pushed_at": "2026-12-19T12:40:31Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503220003,
+    "url": "https://github.com/mechtamarket9879-max/Midnight-Cashier"
+  },
+  "schema": "zcash-fast-event/1"
+}
