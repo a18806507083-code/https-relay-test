@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T11:20:59.912Z",
+    "detected_at": "2026-12-19T13:35:51Z",
+    "display": "60317 Draft ZIP: Authenticated Cosigner Channel for ZIP 48 Threshold Wallets",
+    "key": "forum:60317",
+    "metadata": {
+      "category_id": 24,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "draft-zip-authenticated-cosigner-channel-for-zip-48-threshold-wallets",
+      "title": "Draft ZIP: Authenticated Cosigner Channel for ZIP 48 Threshold Wallets",
+      "topic_id": 60317
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60317,
+    "url": "https://forum.zcashcommunity.com/t/draft-zip-authenticated-cosigner-channel-for-zip-48-threshold-wallets/60317"
+  },
+  "schema": "zcash-fast-event/1"
+}
