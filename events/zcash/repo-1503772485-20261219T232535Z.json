@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T22:56:35Z",
+    "detected_at": "2026-12-19T23:25:35Z",
+    "display": "Ghost403-ux/404zec",
+    "key": "repo:1503772485",
+    "metadata": {
+      "description": "Shielded ZEC on BNB Chain — private Zcash value, Noir proofs, and a wallet experience that hides amounts and counterparties.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "Ghost403-ux/404zec",
+      "homepage": null,
+      "pushed_at": "2026-12-19T23:03:57Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503772485,
+    "url": "https://github.com/Ghost403-ux/404zec"
+  },
+  "schema": "zcash-fast-event/1"
+}
