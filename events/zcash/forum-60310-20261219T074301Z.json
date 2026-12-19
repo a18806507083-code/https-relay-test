@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T05:08:06.601Z",
+    "detected_at": "2026-12-19T07:43:01Z",
+    "display": "60310 Challenge: Start a Zcash business this weekend",
+    "key": "forum:60310",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "challenge-start-a-zcash-business-this-weekend",
+      "title": "Challenge: Start a Zcash business this weekend",
+      "topic_id": 60310
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60310,
+    "url": "https://forum.zcashcommunity.com/t/challenge-start-a-zcash-business-this-weekend/60310"
+  },
+  "schema": "zcash-fast-event/1"
+}
