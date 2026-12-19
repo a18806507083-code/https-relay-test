@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-18T23:11:08Z",
+  "last_run_at": "2026-12-19T02:03:02Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-18T19:23:07Z",
+      "cutoff": "2026-12-18T22:41:08Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-18T19:23:07Z",
-      "matches": 4,
+      "cutoff": "2026-12-18T22:41:08Z",
+      "matches": 2,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-18T19:23:07Z",
-      "matches": 3,
+      "cutoff": "2026-12-18T22:41:08Z",
+      "matches": 2,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-18T19:23:07Z",
-      "matches": 3,
+      "cutoff": "2026-12-18T22:41:08Z",
+      "matches": 2,
       "status": "PASS"
     }
   },
@@ -5061,6 +5061,14 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5231",
       "first_seen_at": "2026-12-18T23:11:08Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60308": {
+      "created_at": "2026-12-19T01:17:22.173Z",
+      "display": "60308 Grant Application – Bonsai on Wedgie: RP2040 signing and Testnet transaction review",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5244",
+      "first_seen_at": "2026-12-19T02:03:02Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -16487,6 +16495,22 @@
       "first_seen_at": "2026-12-18T23:11:08Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1502724302": {
+      "created_at": "2026-12-19T01:03:31Z",
+      "display": "sorukumar/ec-pairings-miller-lean",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5246",
+      "first_seen_at": "2026-12-19T02:03:02Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1502738004": {
+      "created_at": "2026-12-19T01:26:42Z",
+      "display": "Godwin178/zcash-shielded-starter",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5243",
+      "first_seen_at": "2026-12-19T02:03:02Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -18254,14 +18278,30 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5232",
       "first_seen_at": "2026-12-18T23:11:08Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7114653538": {
+      "created_at": "2026-12-19T01:12:59Z",
+      "display": "#672 Grant Application - SaringDana: Privacy-Preserving Scam Shield for Zcash Users",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5245",
+      "first_seen_at": "2026-12-19T02:03:02Z",
+      "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7114904002": {
+      "created_at": "2026-12-19T01:36:59Z",
+      "display": "#673 Grant Application - Zcash Shielded Starter",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5242",
+      "first_seen_at": "2026-12-19T02:03:02Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-18T23:11:08Z",
-    "forum": "2026-12-18T23:11:08Z",
-    "github": "2026-12-18T23:11:08Z",
-    "zcg": "2026-12-18T23:11:08Z"
+    "fixed_orgs": "2026-12-19T02:03:02Z",
+    "forum": "2026-12-19T02:03:02Z",
+    "github": "2026-12-19T02:03:02Z",
+    "zcg": "2026-12-19T02:03:02Z"
   }
 }
