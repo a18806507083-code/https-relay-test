@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-19T12:58:43Z",
+    "description": "Aurum: one kit for Robinhood Chain. 31 tools in 6 drawers, every write waits for you.",
+    "detected_at": "2026-12-19T13:35:14Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "aurum-dev-byte/aurum-dev-byte",
+    "homepage": "https://useaurum.dev",
+    "html_url": "https://github.com/aurum-dev-byte/aurum-dev-byte",
+    "pushed_at": "2026-12-19T12:59:42Z",
+    "repo_id": 1503253496,
+    "score": 11,
+    "tech_signals": [
+      "Morpho",
+      "Uniswap",
+      "RWA/stock",
+      "Lending/Vault",
+      "Agent/MCP",
+      "Bridge",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
