@@ -1,0 +1,33 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T17:58:14Z",
+    "detected_at": "2026-12-20T17:58:22Z",
+    "display": "tamaqazaq/apograph",
+    "key": "repo:1504670615",
+    "metadata": {
+      "description": "Shielded ZEC → Koinly-format CSV, computed locally from a viewing key. Zcash Build Weekend 2026.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "tamaqazaq/apograph",
+      "homepage": null,
+      "pushed_at": "2026-12-20T17:58:23Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504670615,
+    "url": "https://github.com/tamaqazaq/apograph"
+  },
+  "schema": "zcash-fast-event/1"
+}
