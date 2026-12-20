@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T13:44:12Z",
+    "description": "The public read API of Arclune: prices, quotes, candles, block and health.",
+    "detected_at": "2026-12-20T13:49:55Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "Arclune-apps/api",
+    "homepage": "https://arclune-app.vercel.app",
+    "html_url": "https://github.com/Arclune-apps/api",
+    "pushed_at": "2026-12-20T13:44:17Z",
+    "repo_id": 1504413420,
+    "score": 9,
+    "tech_signals": [
+      "RWA/stock",
+      "Oracle",
+      "Launchpad"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
