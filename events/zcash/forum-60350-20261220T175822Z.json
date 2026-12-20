@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T17:57:53.233Z",
+    "detected_at": "2026-12-20T17:58:22Z",
+    "display": "60350 Zuccession, an inheritance and recovery tool with no trusted parties",
+    "key": "forum:60350",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zuccession-an-inheritance-and-recovery-tool-with-no-trusted-parties",
+      "title": "Zuccession, an inheritance and recovery tool with no trusted parties",
+      "topic_id": 60350
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60350,
+    "url": "https://forum.zcashcommunity.com/t/zuccession-an-inheritance-and-recovery-tool-with-no-trusted-parties/60350"
+  },
+  "schema": "zcash-fast-event/1"
+}
