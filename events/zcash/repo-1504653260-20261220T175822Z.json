@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T17:40:04Z",
+    "detected_at": "2026-12-20T17:58:22Z",
+    "display": "Kanat06/umit-silent-pay",
+    "key": "repo:1504653260",
+    "metadata": {
+      "description": "Talk and pay with your mouth closed: smart mouthguard + encrypted steganographic Zcash memos (Zcash Build Weekend KZ 2026)",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "Kanat06/umit-silent-pay",
+      "homepage": null,
+      "pushed_at": "2026-12-20T17:58:17Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504653260,
+    "url": "https://github.com/Kanat06/umit-silent-pay"
+  },
+  "schema": "zcash-fast-event/1"
+}
