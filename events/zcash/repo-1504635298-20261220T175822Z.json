@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T17:20:52Z",
+    "detected_at": "2026-12-20T17:58:22Z",
+    "display": "PROsecutor-DSB/z-none",
+    "key": "repo:1504635298",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "PROsecutor-DSB/z-none",
+      "homepage": null,
+      "pushed_at": "2026-12-20T17:25:51Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504635298,
+    "url": "https://github.com/PROsecutor-DSB/z-none"
+  },
+  "schema": "zcash-fast-event/1"
+}
