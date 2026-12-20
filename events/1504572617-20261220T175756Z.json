@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T16:17:53Z",
+    "description": "Read-only point-in-time token research toolkit with archival collectors, explainable scores, and backtests.",
+    "detected_at": "2026-12-20T17:57:56Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "Nahomhacks/gmgn-runner-research",
+    "homepage": null,
+    "html_url": "https://github.com/Nahomhacks/gmgn-runner-research",
+    "pushed_at": "2026-12-20T16:19:03Z",
+    "repo_id": 1504572617,
+    "score": 5,
+    "tech_signals": [
+      "Launchpad"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
