@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T18:45:24Z",
+    "detected_at": "2026-12-20T21:00:12Z",
+    "display": "awzwz/zcash-wallet-lab",
+    "key": "repo:1504713590",
+    "metadata": {
+      "description": "Turns a Zcash workshop into on-chain proof: one-time memo codes, ZIP-321 replies, view-key verification on testnet. EN / ҚАЗ / РУ.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "awzwz/zcash-wallet-lab",
+      "homepage": null,
+      "pushed_at": "2026-12-20T18:45:29Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504713590,
+    "url": "https://github.com/awzwz/zcash-wallet-lab"
+  },
+  "schema": "zcash-fast-event/1"
+}
