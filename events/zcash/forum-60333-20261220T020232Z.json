@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T00:11:01.635Z",
+    "detected_at": "2026-12-20T02:02:32Z",
+    "display": "60333 Zonp (Android wallet with shielded commerce) is ready, but needs an NU8-ready Android SDK. Any ETA for zcash-android-sdk 9.0.0 on Maven Central?",
+    "key": "forum:60333",
+    "metadata": {
+      "category_id": 16,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zonp-android-wallet-with-shielded-commerce-is-ready-but-needs-an-nu8-ready-android-sdk-any-eta-for-zcash-android-sdk-9-0-0-on-maven-central",
+      "title": "Zonp (Android wallet with shielded commerce) is ready, but needs an NU8-ready Android SDK. Any ETA for zcash-android-sdk 9.0.0 on Maven Central?",
+      "topic_id": 60333
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60333,
+    "url": "https://forum.zcashcommunity.com/t/zonp-android-wallet-with-shielded-commerce-is-ready-but-needs-an-nu8-ready-android-sdk-any-eta-for-zcash-android-sdk-9-0-0-on-maven-central/60333"
+  },
+  "schema": "zcash-fast-event/1"
+}
