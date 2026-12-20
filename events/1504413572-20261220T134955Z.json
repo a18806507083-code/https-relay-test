@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T13:44:21Z",
+    "description": "ABI and contract addresses used by Arclune on Robinhood Chain, as JSON and typed constants.",
+    "detected_at": "2026-12-20T13:49:55Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet 46630"
+    ],
+    "full_name": "Arclune-apps/interfaces",
+    "homepage": "https://arclune-app.vercel.app",
+    "html_url": "https://github.com/Arclune-apps/interfaces",
+    "pushed_at": "2026-12-20T13:45:42Z",
+    "repo_id": 1504413572,
+    "score": 12,
+    "tech_signals": [
+      "Uniswap",
+      "Launchpad",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
