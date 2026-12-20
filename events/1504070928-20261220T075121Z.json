@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T06:55:02Z",
+    "description": "A wallet for Robinhood Chain that runs every move on the chain first.",
+    "detected_at": "2026-12-20T07:51:21Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH mainnet RPC",
+      "RH Blockscout"
+    ],
+    "full_name": "prismprotocol-tech/prism",
+    "homepage": "https://prismprotocol.tech",
+    "html_url": "https://github.com/prismprotocol-tech/prism",
+    "pushed_at": "2026-12-20T07:39:46Z",
+    "repo_id": 1504070928,
+    "score": 16,
+    "tech_signals": [
+      "Lending/Vault",
+      "Bridge",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
