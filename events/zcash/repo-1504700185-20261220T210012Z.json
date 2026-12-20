@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T18:30:14Z",
+    "detected_at": "2026-12-20T21:00:12Z",
+    "display": "giovanninidavid/giocoD-D",
+    "key": "repo:1504700185",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "giovanninidavid/giocoD-D",
+      "homepage": null,
+      "pushed_at": "2026-12-20T18:38:37Z",
+      "tech_signals": [
+        "node/indexer",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504700185,
+    "url": "https://github.com/giovanninidavid/giocoD-D"
+  },
+  "schema": "zcash-fast-event/1"
+}
