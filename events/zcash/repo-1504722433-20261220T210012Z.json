@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T18:55:30Z",
+    "detected_at": "2026-12-20T21:00:12Z",
+    "display": "russel15/chain-detective",
+    "key": "repo:1504722433",
+    "metadata": {
+      "description": "Chain Detective | Last Car — Five 3D railway puzzles about payment privacy on Zcash Testnet. Zcash Build Weekend 2026, Track V.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "russel15/chain-detective",
+      "homepage": null,
+      "pushed_at": "2026-12-20T18:56:41Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504722433,
+    "url": "https://github.com/russel15/chain-detective"
+  },
+  "schema": "zcash-fast-event/1"
+}
