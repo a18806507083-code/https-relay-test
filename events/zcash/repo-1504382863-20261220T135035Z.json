@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T13:13:41Z",
+    "detected_at": "2026-12-20T13:50:35Z",
+    "display": "duman-sadu/Tumar",
+    "key": "repo:1504382863",
+    "metadata": {
+      "description": "Translate Zcash testnet invoices into Kazakh, Russian and English without changing the payment link.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "duman-sadu/Tumar",
+      "homepage": null,
+      "pushed_at": "2026-12-20T13:13:47Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504382863,
+    "url": "https://github.com/duman-sadu/Tumar"
+  },
+  "schema": "zcash-fast-event/1"
+}
