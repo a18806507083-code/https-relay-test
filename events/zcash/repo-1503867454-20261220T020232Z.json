@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T01:29:31Z",
+    "detected_at": "2026-12-20T02:02:32Z",
+    "display": "babylonrocker-76/my-survival",
+    "key": "repo:1503867454",
+    "metadata": {
+      "description": "Dopo Sansone: gioco di sopravvivenza top-down sul Nord Italia post-nucleare (mappa reale, Docker)",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "babylonrocker-76/my-survival",
+      "homepage": null,
+      "pushed_at": "2026-12-20T01:34:42Z",
+      "tech_signals": [
+        "node/indexer",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503867454,
+    "url": "https://github.com/babylonrocker-76/my-survival"
+  },
+  "schema": "zcash-fast-event/1"
+}
