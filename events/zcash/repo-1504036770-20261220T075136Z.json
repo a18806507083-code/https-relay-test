@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T06:06:11Z",
+    "detected_at": "2026-12-20T07:51:36Z",
+    "display": "Man9sua/Zecfault",
+    "key": "repo:1504036770",
+    "metadata": {
+      "description": "Test Zcash checkout reliability, duplicate payment handling and privacy with reproducible fault scenarios.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Man9sua/Zecfault",
+      "homepage": "https://zecfault.mndkymds.workers.dev/",
+      "pushed_at": "2026-12-20T06:33:25Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504036770,
+    "url": "https://github.com/Man9sua/Zecfault"
+  },
+  "schema": "zcash-fast-event/1"
+}
