@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T05:23:54Z",
+    "detected_at": "2026-12-20T07:51:36Z",
+    "display": "Josesoll/Josesoll",
+    "key": "repo:1504009170",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "Josesoll/Josesoll",
+      "homepage": null,
+      "pushed_at": "2026-12-20T05:24:22Z",
+      "tech_signals": [
+        "wallet/payment",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504009170,
+    "url": "https://github.com/Josesoll/Josesoll"
+  },
+  "schema": "zcash-fast-event/1"
+}
