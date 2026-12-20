@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T17:48:58Z",
+    "detected_at": "2026-12-20T17:58:22Z",
+    "display": "actions-marketplace-validations/Solizardking_Crust",
+    "key": "repo:1504661802",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "actions-marketplace-validations/Solizardking_Crust",
+      "homepage": null,
+      "pushed_at": "2026-12-20T17:49:26Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504661802,
+    "url": "https://github.com/actions-marketplace-validations/Solizardking_Crust"
+  },
+  "schema": "zcash-fast-event/1"
+}
