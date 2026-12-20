@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T17:38:45Z",
+    "detected_at": "2026-12-20T17:58:22Z",
+    "display": "ArtemLopatkin/ZecReplay",
+    "key": "repo:1504652070",
+    "metadata": {
+      "description": "Replay Zcash shielded payment events against your checkout. Offline simulator, wallet export adapter and local webhook tests.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "librustzcash"
+      ],
+      "full_name": "ArtemLopatkin/ZecReplay",
+      "homepage": null,
+      "pushed_at": "2026-12-20T17:39:01Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504652070,
+    "url": "https://github.com/ArtemLopatkin/ZecReplay"
+  },
+  "schema": "zcash-fast-event/1"
+}
