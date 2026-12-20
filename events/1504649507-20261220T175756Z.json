@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T17:36:02Z",
+    "description": "Florin on Robinhood Chain testnet 46630 \u2014 100 SPY claimed, borrow scheduled at market open, no confirmed reward. Testnet only.",
+    "detected_at": "2026-12-20T17:57:56Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet 46630"
+    ],
+    "full_name": "0xspotonchain/deco-florin-testnet",
+    "homepage": null,
+    "html_url": "https://github.com/0xspotonchain/deco-florin-testnet",
+    "pushed_at": "2026-12-20T17:36:27Z",
+    "repo_id": 1504649507,
+    "score": 10,
+    "tech_signals": [
+      "Lending/Vault"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
