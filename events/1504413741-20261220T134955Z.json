@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T13:44:29Z",
+    "description": "Checks that an address on Robinhood Chain is an Arclune token by its runtime bytecode.",
+    "detected_at": "2026-12-20T13:49:55Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet 46630"
+    ],
+    "full_name": "Arclune-apps/verify",
+    "homepage": "https://arclune-app.vercel.app",
+    "html_url": "https://github.com/Arclune-apps/verify",
+    "pushed_at": "2026-12-20T13:45:38Z",
+    "repo_id": 1504413741,
+    "score": 11,
+    "tech_signals": [
+      "Launchpad",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
