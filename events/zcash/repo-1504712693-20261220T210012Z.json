@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T18:44:21Z",
+    "detected_at": "2026-12-20T21:00:12Z",
+    "display": "Rrollan/zreview-buildz",
+    "key": "repo:1504712693",
+    "metadata": {
+      "description": "ZReview · one purchase, one review, no public receipt · BuildZ 2026",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Rrollan/zreview-buildz",
+      "homepage": null,
+      "pushed_at": "2026-12-20T18:45:05Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504712693,
+    "url": "https://github.com/Rrollan/zreview-buildz"
+  },
+  "schema": "zcash-fast-event/1"
+}
