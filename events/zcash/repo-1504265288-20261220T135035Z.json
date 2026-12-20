@@ -1,0 +1,33 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T11:03:20Z",
+    "detected_at": "2026-12-20T13:50:35Z",
+    "display": "BLaiT12/Z_hackaton",
+    "key": "repo:1504265288",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "BLaiT12/Z_hackaton",
+      "homepage": "https://zhackaton.vercel.app",
+      "pushed_at": "2026-12-20T11:40:06Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504265288,
+    "url": "https://github.com/BLaiT12/Z_hackaton"
+  },
+  "schema": "zcash-fast-event/1"
+}
