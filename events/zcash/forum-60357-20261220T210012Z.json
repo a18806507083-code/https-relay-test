@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T19:44:41.310Z",
+    "detected_at": "2026-12-20T21:00:12Z",
+    "display": "60357 Zcash South Africa: October - November Report",
+    "key": "forum:60357",
+    "metadata": {
+      "category_id": 7,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zcash-south-africa-october-november-report",
+      "title": "Zcash South Africa: October - November Report",
+      "topic_id": 60357
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60357,
+    "url": "https://forum.zcashcommunity.com/t/zcash-south-africa-october-november-report/60357"
+  },
+  "schema": "zcash-fast-event/1"
+}
