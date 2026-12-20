@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T17:55:00.859Z",
+    "detected_at": "2026-12-20T17:58:22Z",
+    "display": "60349 Zucchini Wallet on mobile — Android launch, release notes and feedback",
+    "key": "forum:60349",
+    "metadata": {
+      "category_id": 16,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zucchini-wallet-on-mobile-android-launch-release-notes-and-feedback",
+      "title": "Zucchini Wallet on mobile — Android launch, release notes and feedback",
+      "topic_id": 60349
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60349,
+    "url": "https://forum.zcashcommunity.com/t/zucchini-wallet-on-mobile-android-launch-release-notes-and-feedback/60349"
+  },
+  "schema": "zcash-fast-event/1"
+}
