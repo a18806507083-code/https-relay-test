@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T18:38:04Z",
+    "detected_at": "2026-12-20T21:00:12Z",
+    "display": "alf0bank/SilentAid",
+    "key": "repo:1504706934",
+    "metadata": {
+      "description": "Private student grant distribution with Zcash, signed eligibility credentials and verifiable Merkle proofs.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "alf0bank/SilentAid",
+      "homepage": null,
+      "pushed_at": "2026-12-20T18:41:40Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504706934,
+    "url": "https://github.com/alf0bank/SilentAid"
+  },
+  "schema": "zcash-fast-event/1"
+}
