@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T01:30:44Z",
+    "detected_at": "2026-12-20T02:02:32Z",
+    "display": "circletanagervision/plrecp",
+    "key": "repo:1503868258",
+    "metadata": {
+      "description": "A CLI that gives AI agents market data from free public sources: prices, dollar liquidity, swap spreads, positioning, options gamma, prediction-market odds and news, as compact text. · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "circletanagervision/plrecp",
+      "homepage": "https://194-242-56-10.sslip.io/m/gh",
+      "pushed_at": "2026-12-20T01:30:52Z",
+      "tech_signals": [
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503868258,
+    "url": "https://github.com/circletanagervision/plrecp"
+  },
+  "schema": "zcash-fast-event/1"
+}
