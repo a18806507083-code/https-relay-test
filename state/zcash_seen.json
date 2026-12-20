@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-20T17:58:22Z",
+  "last_run_at": "2026-12-20T21:00:12Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-20T13:20:35Z",
+      "cutoff": "2026-12-20T17:28:22Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-20T13:20:35Z",
+      "cutoff": "2026-12-20T17:28:22Z",
       "matches": 6,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-20T13:20:35Z",
-      "matches": 47,
+      "cutoff": "2026-12-20T17:28:22Z",
+      "matches": 20,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-20T13:20:35Z",
-      "matches": 2,
+      "cutoff": "2026-12-20T17:28:22Z",
+      "matches": 3,
       "status": "PASS"
     }
   },
@@ -5173,6 +5173,30 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5357",
       "first_seen_at": "2026-12-20T17:58:22Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60354": {
+      "created_at": "2026-12-20T18:52:01.035Z",
+      "display": "60354 Grant Application - Sivan: Developer API for Customer-Authorized ZEC Utility Payments  ",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5375",
+      "first_seen_at": "2026-12-20T21:00:12Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60356": {
+      "created_at": "2026-12-20T19:14:08.948Z",
+      "display": "60356 Grant Application - SaringDana: Privacy-Preserving Scam Shield for Zcash Users (USD 12,000)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5371",
+      "first_seen_at": "2026-12-20T21:00:12Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60357": {
+      "created_at": "2026-12-20T19:44:41.310Z",
+      "display": "60357 Zcash South Africa: October - November Report",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5369",
+      "first_seen_at": "2026-12-20T21:00:12Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -17183,6 +17207,70 @@
       "first_seen_at": "2026-12-20T17:58:22Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1504700185": {
+      "created_at": "2026-12-20T18:30:14Z",
+      "display": "giovanninidavid/giocoD-D",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5379",
+      "first_seen_at": "2026-12-20T21:00:12Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1504706934": {
+      "created_at": "2026-12-20T18:38:04Z",
+      "display": "alf0bank/SilentAid",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5378",
+      "first_seen_at": "2026-12-20T21:00:12Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1504712693": {
+      "created_at": "2026-12-20T18:44:21Z",
+      "display": "Rrollan/zreview-buildz",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5377",
+      "first_seen_at": "2026-12-20T21:00:12Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1504713590": {
+      "created_at": "2026-12-20T18:45:24Z",
+      "display": "awzwz/zcash-wallet-lab",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5376",
+      "first_seen_at": "2026-12-20T21:00:12Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1504722031": {
+      "created_at": "2026-12-20T18:55:00Z",
+      "display": "mazhidovansar-del/ZecPilot",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5374",
+      "first_seen_at": "2026-12-20T21:00:12Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1504722433": {
+      "created_at": "2026-12-20T18:55:30Z",
+      "display": "russel15/chain-detective",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5373",
+      "first_seen_at": "2026-12-20T21:00:12Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1504726564": {
+      "created_at": "2026-12-20T19:00:08Z",
+      "display": "K09-0/z-proof",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5372",
+      "first_seen_at": "2026-12-20T21:00:12Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1504770911": {
+      "created_at": "2026-12-20T19:51:51Z",
+      "display": "bekasyl00/zcash-payment-adapter",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5368",
+      "first_seen_at": "2026-12-20T21:00:12Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -19022,14 +19110,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5359",
       "first_seen_at": "2026-12-20T17:58:22Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7141821976": {
+      "created_at": "2026-12-20T19:41:56Z",
+      "display": "#684 Grant Application - VeilPay for Zcash: Shielded Milestone Payments and Merchant Checkout",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5370",
+      "first_seen_at": "2026-12-20T21:00:12Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-20T17:58:22Z",
-    "forum": "2026-12-20T17:58:22Z",
-    "github": "2026-12-20T17:58:22Z",
-    "zcg": "2026-12-20T17:58:22Z"
+    "fixed_orgs": "2026-12-20T21:00:12Z",
+    "forum": "2026-12-20T21:00:12Z",
+    "github": "2026-12-20T21:00:12Z",
+    "zcg": "2026-12-20T21:00:12Z"
   }
 }
