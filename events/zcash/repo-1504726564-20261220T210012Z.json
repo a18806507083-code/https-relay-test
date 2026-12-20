@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T19:00:08Z",
+    "detected_at": "2026-12-20T21:00:12Z",
+    "display": "K09-0/z-proof",
+    "key": "repo:1504726564",
+    "metadata": {
+      "description": "Z-PROOF — Zcash Private Invoice & Viewing Key Auditor. ZIP-321 invoices, ZIP-316 Unified Address/UFVK decoding, selective-disclosure audit. 100% client-side.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "K09-0/z-proof",
+      "homepage": null,
+      "pushed_at": "2026-12-20T20:26:31Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504726564,
+    "url": "https://github.com/K09-0/z-proof"
+  },
+  "schema": "zcash-fast-event/1"
+}
