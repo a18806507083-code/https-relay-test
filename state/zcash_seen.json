@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-20T07:51:36Z",
+  "last_run_at": "2026-12-20T13:50:35Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-20T01:32:32Z",
+      "cutoff": "2026-12-20T07:21:36Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-20T01:32:32Z",
+      "cutoff": "2026-12-20T07:21:36Z",
       "matches": 0,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-20T01:32:32Z",
-      "matches": 10,
+      "cutoff": "2026-12-20T07:21:36Z",
+      "matches": 19,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-20T01:32:32Z",
-      "matches": 2,
+      "cutoff": "2026-12-20T07:21:36Z",
+      "matches": 1,
       "status": "PASS"
     }
   },
@@ -16999,6 +16999,102 @@
       "first_seen_at": "2026-12-20T07:51:36Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1504264708": {
+      "created_at": "2026-12-20T11:02:34Z",
+      "display": "doni9977/ashyq-zcash",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5351",
+      "first_seen_at": "2026-12-20T13:50:35Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1504265288": {
+      "created_at": "2026-12-20T11:03:20Z",
+      "display": "BLaiT12/Z_hackaton",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5350",
+      "first_seen_at": "2026-12-20T13:50:35Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1504267640": {
+      "created_at": "2026-12-20T11:06:15Z",
+      "display": "nurislamzarabotok-ctrl/zpay-ai",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5349",
+      "first_seen_at": "2026-12-20T13:50:35Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1504271934": {
+      "created_at": "2026-12-20T11:11:21Z",
+      "display": "Didhao23/orbit-duel",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5348",
+      "first_seen_at": "2026-12-20T13:50:35Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1504331849": {
+      "created_at": "2026-12-20T12:19:44Z",
+      "display": "erbo-dev/zcash_project_mythos",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5347",
+      "first_seen_at": "2026-12-20T13:50:35Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1504333446": {
+      "created_at": "2026-12-20T12:21:29Z",
+      "display": "SGMLG/z-seal",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5346",
+      "first_seen_at": "2026-12-20T13:50:35Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1504343358": {
+      "created_at": "2026-12-20T12:31:58Z",
+      "display": "olzhasktl/z-netting",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5345",
+      "first_seen_at": "2026-12-20T13:50:35Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1504343587": {
+      "created_at": "2026-12-20T12:32:13Z",
+      "display": "peri-ml/veilbrief",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5344",
+      "first_seen_at": "2026-12-20T13:50:35Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1504359347": {
+      "created_at": "2026-12-20T12:49:15Z",
+      "display": "Prasannaverse13/veil-bnb-privacy",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5343",
+      "first_seen_at": "2026-12-20T13:50:35Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1504367682": {
+      "created_at": "2026-12-20T12:58:01Z",
+      "display": "mechtamarket9879-max/Reverse-Zcsh",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5342",
+      "first_seen_at": "2026-12-20T13:50:35Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1504382863": {
+      "created_at": "2026-12-20T13:13:41Z",
+      "display": "duman-sadu/Tumar",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5341",
+      "first_seen_at": "2026-12-20T13:50:35Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1504384941": {
+      "created_at": "2026-12-20T13:15:51Z",
+      "display": "botir-web/zecinvoice",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5340",
+      "first_seen_at": "2026-12-20T13:50:35Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -18835,9 +18931,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-20T07:51:36Z",
-    "forum": "2026-12-20T07:51:36Z",
-    "github": "2026-12-20T07:51:36Z",
-    "zcg": "2026-12-20T07:51:36Z"
+    "fixed_orgs": "2026-12-20T13:50:35Z",
+    "forum": "2026-12-20T13:50:35Z",
+    "github": "2026-12-20T13:50:35Z",
+    "zcg": "2026-12-20T13:50:35Z"
   }
 }
