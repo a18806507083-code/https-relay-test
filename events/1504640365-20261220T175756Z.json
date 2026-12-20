@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T17:26:15Z",
+    "description": null,
+    "detected_at": "2026-12-20T17:57:56Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "evcninc/flaunch-rewind",
+    "homepage": "https://flaunchrewind.vercel.app",
+    "html_url": "https://github.com/evcninc/flaunch-rewind",
+    "pushed_at": "2026-12-20T17:49:41Z",
+    "repo_id": 1504640365,
+    "score": 5,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
