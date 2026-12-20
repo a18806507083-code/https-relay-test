@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T17:28:19Z",
+    "description": "\ud83d\udee1\ufe0f The security checkpoint between AI agents and the blockchain. Policy-enforced transaction authorization for autonomous onchain agents, built for Robinhood Chain. The AI explains. The policy decides.",
+    "detected_at": "2026-12-20T17:57:56Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "0xddnodes/AgentGuard",
+    "homepage": null,
+    "html_url": "https://github.com/0xddnodes/AgentGuard",
+    "pushed_at": "2026-12-20T17:35:12Z",
+    "repo_id": 1504642273,
+    "score": 10,
+    "tech_signals": [
+      "Uniswap",
+      "RWA/stock",
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
