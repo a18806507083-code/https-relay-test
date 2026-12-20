@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T12:33:01Z",
+    "description": "The touchstone for AI models: checks that the model behind an AI API is the one you pay for. Verdicts on Robinhood Chain.",
+    "detected_at": "2026-12-20T13:49:55Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663"
+    ],
+    "full_name": "kyronehq/kyrone",
+    "homepage": "https://kyrone.org",
+    "html_url": "https://github.com/kyronehq/kyrone",
+    "pushed_at": "2026-12-20T12:41:20Z",
+    "repo_id": 1504344335,
+    "score": 8,
+    "tech_signals": [
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
