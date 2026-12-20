@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T12:21:29Z",
+    "detected_at": "2026-12-20T13:50:35Z",
+    "display": "SGMLG/z-seal",
+    "key": "repo:1504333446",
+    "metadata": {
+      "description": "Verify document commitments in shielded Zcash Testnet transactions with a per-document viewing key. Zcash Kazakhstan Build Weekend.",
+      "direct_signals": [
+        "Zcash",
+        "librustzcash",
+        "node/indexer"
+      ],
+      "full_name": "SGMLG/z-seal",
+      "homepage": null,
+      "pushed_at": "2026-12-20T12:21:36Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504333446,
+    "url": "https://github.com/SGMLG/z-seal"
+  },
+  "schema": "zcash-fast-event/1"
+}
