@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T04:46:34Z",
+    "detected_at": "2026-12-20T07:51:36Z",
+    "display": "Jasekeee/zns-verified-names",
+    "key": "repo:1503985798",
+    "metadata": {
+      "description": "Verified Zcash Names: the wallet checks every name against the chain, the name server is only a cross-check",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "Jasekeee/zns-verified-names",
+      "homepage": null,
+      "pushed_at": "2026-12-20T06:38:22Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1503985798,
+    "url": "https://github.com/Jasekeee/zns-verified-names"
+  },
+  "schema": "zcash-fast-event/1"
+}
