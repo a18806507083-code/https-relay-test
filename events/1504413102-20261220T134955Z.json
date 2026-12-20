@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T13:43:55Z",
+    "description": "The Arclune Launchpad token: fixed supply, no owner, with a script that rebuilds its bytecode.",
+    "detected_at": "2026-12-20T13:49:55Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet 46630"
+    ],
+    "full_name": "Arclune-apps/contracts",
+    "homepage": "https://arclune-app.vercel.app",
+    "html_url": "https://github.com/Arclune-apps/contracts",
+    "pushed_at": "2026-12-20T13:44:58Z",
+    "repo_id": 1504413102,
+    "score": 12,
+    "tech_signals": [
+      "Uniswap",
+      "Launchpad",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
