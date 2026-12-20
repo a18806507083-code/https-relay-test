@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T12:49:15Z",
+    "detected_at": "2026-12-20T13:50:35Z",
+    "display": "Prasannaverse13/veil-bnb-privacy",
+    "key": "repo:1504359347",
+    "metadata": {
+      "description": "Veil: a privacy layer for BNB Chain. Zama FHE, NEAR Intents, ZEC, Hinkal, Privacy Pools, AnomaPay, Nym, Flap. BNB Privacy Hackathon.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "Prasannaverse13/veil-bnb-privacy",
+      "homepage": null,
+      "pushed_at": "2026-12-20T12:53:48Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504359347,
+    "url": "https://github.com/Prasannaverse13/veil-bnb-privacy"
+  },
+  "schema": "zcash-fast-event/1"
+}
