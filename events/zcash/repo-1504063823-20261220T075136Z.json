@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T06:45:41Z",
+    "detected_at": "2026-12-20T07:51:36Z",
+    "display": "alikhanemes/ZecReturn",
+    "key": "repo:1504063823",
+    "metadata": {
+      "description": "Shielded ticket payments and refunds for canceled events on Zcash testnet. Built for Zcash Build Weekend.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "alikhanemes/ZecReturn",
+      "homepage": null,
+      "pushed_at": "2026-12-20T06:53:38Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504063823,
+    "url": "https://github.com/alikhanemes/ZecReturn"
+  },
+  "schema": "zcash-fast-event/1"
+}
