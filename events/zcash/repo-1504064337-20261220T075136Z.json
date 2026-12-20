@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T06:46:24Z",
+    "detected_at": "2026-12-20T07:51:36Z",
+    "display": "nguyenhuuthang1206-byte/zecfuel-bnb",
+    "key": "repo:1504064337",
+    "metadata": {
+      "description": "Shielded ZEC to BNB Smart Chain gasless wallet funding and SHA-256 HTLC payment rail powered by NoirWallet.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "nguyenhuuthang1206-byte/zecfuel-bnb",
+      "homepage": null,
+      "pushed_at": "2026-12-20T07:03:49Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504064337,
+    "url": "https://github.com/nguyenhuuthang1206-byte/zecfuel-bnb"
+  },
+  "schema": "zcash-fast-event/1"
+}
