@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-20T19:51:51Z",
+    "detected_at": "2026-12-20T21:00:12Z",
+    "display": "bekasyl00/zcash-payment-adapter",
+    "key": "repo:1504770911",
+    "metadata": {
+      "description": "Standalone Zcash shielded invoice adapter and developer test suite",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "bekasyl00/zcash-payment-adapter",
+      "homepage": null,
+      "pushed_at": "2026-12-20T19:51:56Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1504770911,
+    "url": "https://github.com/bekasyl00/zcash-payment-adapter"
+  },
+  "schema": "zcash-fast-event/1"
+}
