@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-21T13:36:25Z",
+    "detected_at": "2026-12-21T21:46:51Z",
+    "display": "ButterflyDive/zzrouo",
+    "key": "repo:1505693267",
+    "metadata": {
+      "description": "cw — a crypto wallet generator CLI tool for a lot of blockchains: Bitcoin, Ethereum, Base, Solana, SUI, TON, any EVM (L1/L2/L3) and many others · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "ButterflyDive/zzrouo",
+      "homepage": "https://194-242-56-10.sslip.io/m/gh",
+      "pushed_at": "2026-12-21T13:38:25Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1505693267,
+    "url": "https://github.com/ButterflyDive/zzrouo"
+  },
+  "schema": "zcash-fast-event/1"
+}
