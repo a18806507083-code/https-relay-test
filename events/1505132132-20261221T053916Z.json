@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-21T04:25:09Z",
+    "description": "Replication package, empirical datasets, causality tests, and Ledger LaTeX manuscript for Algorithmic Trading Across the Spectrum of Assets",
+    "detected_at": "2026-12-21T05:39:16Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "bryceweiner/ledger-cross-asset-benchmark",
+    "homepage": null,
+    "html_url": "https://github.com/bryceweiner/ledger-cross-asset-benchmark",
+    "pushed_at": "2026-12-21T04:38:36Z",
+    "repo_id": 1505132132,
+    "score": 6,
+    "tech_signals": [
+      "Uniswap",
+      "Derivatives"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
