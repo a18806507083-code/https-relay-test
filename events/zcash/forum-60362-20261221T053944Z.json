@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-21T03:17:56.905Z",
+    "detected_at": "2026-12-21T05:39:44Z",
+    "display": "60362 Why not SHRINCS, which is smaller than SPHINCS?",
+    "key": "forum:60362",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "why-not-shrincs-which-is-smaller-than-sphincs",
+      "title": "Why not SHRINCS, which is smaller than SPHINCS?",
+      "topic_id": 60362
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60362,
+    "url": "https://forum.zcashcommunity.com/t/why-not-shrincs-which-is-smaller-than-sphincs/60362"
+  },
+  "schema": "zcash-fast-event/1"
+}
