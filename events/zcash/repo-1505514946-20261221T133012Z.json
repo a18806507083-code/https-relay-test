@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-21T10:59:11Z",
+    "detected_at": "2026-12-21T13:30:12Z",
+    "display": "jiayaoqijia/substrate-bn-rattle",
+    "key": "repo:1505514946",
+    "metadata": {
+      "description": "The first group of the curve BN254 (alt_bn128) in Rattle: points are added and multiplied by the textbook rules, with proofs. The interface of the Rust crate substrate-bn",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "jiayaoqijia/substrate-bn-rattle",
+      "homepage": null,
+      "pushed_at": "2026-12-21T10:59:15Z",
+      "tech_signals": [
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1505514946,
+    "url": "https://github.com/jiayaoqijia/substrate-bn-rattle"
+  },
+  "schema": "zcash-fast-event/1"
+}
