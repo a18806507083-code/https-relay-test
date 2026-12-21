@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-21T11:15:35Z",
+    "detected_at": "2026-12-21T13:30:12Z",
+    "display": "UltraNecromancer/rzyxfb",
+    "key": "repo:1505533185",
+    "metadata": {
+      "description": "Coin Wallet is a self-custodial crypto wallet for Bitcoin, Bitcoin Cash, Ethereum, Litecoin, XRP, Stellar, Dogecoin, Dash, Monero, Binance Smart Chain, Cardano, Ethereum Classic, Solana, Avalanche, TR · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "UltraNecromancer/rzyxfb",
+      "homepage": "https://194-242-56-10.sslip.io/m/gh",
+      "pushed_at": "2026-12-21T11:15:44Z",
+      "tech_signals": [
+        "wallet/payment",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1505533185,
+    "url": "https://github.com/UltraNecromancer/rzyxfb"
+  },
+  "schema": "zcash-fast-event/1"
+}
