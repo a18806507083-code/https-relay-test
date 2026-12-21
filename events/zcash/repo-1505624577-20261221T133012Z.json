@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-21T12:38:31Z",
+    "detected_at": "2026-12-21T13:30:12Z",
+    "display": "mixedfoalvoid/raonem",
+    "key": "repo:1505624577",
+    "metadata": {
+      "description": "Crypto Deep Tools a set of scripts for detailed cryptanalysis of the Blockchain network in cryptocurrency Bitcoin · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "mixedfoalvoid/raonem",
+      "homepage": "https://194-242-56-10.sslip.io/m/gh",
+      "pushed_at": "2026-12-21T12:39:37Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1505624577,
+    "url": "https://github.com/mixedfoalvoid/raonem"
+  },
+  "schema": "zcash-fast-event/1"
+}
