@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-21T19:32:59Z",
+    "detected_at": "2026-12-21T21:46:51Z",
+    "display": "mahofmahof/shade-zec",
+    "key": "repo:1506110199",
+    "metadata": {
+      "description": "Private Zcash (ZEC) to BNB Chain SHA-256 HTLC atomic swap & NoirWallet shielded adapter — Foundry + Lean 4 verified",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "mahofmahof/shade-zec",
+      "homepage": "https://mahofmahof.github.io/shade-zec/",
+      "pushed_at": "2026-12-21T19:33:04Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1506110199,
+    "url": "https://github.com/mahofmahof/shade-zec"
+  },
+  "schema": "zcash-fast-event/1"
+}
