@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-21T03:57:08Z",
+    "detected_at": "2026-12-21T05:39:44Z",
+    "display": "bitcoinismoral/cypherpay",
+    "key": "repo:1505111941",
+    "metadata": {
+      "description": "Receive-only crypto codes on your wrist: Bitcoin Silent Payments, Lightning, Monero, Zcash, Dash, XBT. No keys, no internet, no permissions.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "bitcoinismoral/cypherpay",
+      "homepage": null,
+      "pushed_at": "2026-12-21T03:57:13Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1505111941,
+    "url": "https://github.com/bitcoinismoral/cypherpay"
+  },
+  "schema": "zcash-fast-event/1"
+}
