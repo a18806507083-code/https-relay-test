@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-21T19:47:36Z",
+    "detected_at": "2026-12-21T21:46:51Z",
+    "display": "gianluca-valentini/operation-vector",
+    "key": "repo:1506124524",
+    "metadata": {
+      "description": "Operation Vector — Rientro sulla Terra: gioco didattico interattivo sui vettori",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "gianluca-valentini/operation-vector",
+      "homepage": null,
+      "pushed_at": "2026-12-21T21:38:13Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1506124524,
+    "url": "https://github.com/gianluca-valentini/operation-vector"
+  },
+  "schema": "zcash-fast-event/1"
+}
