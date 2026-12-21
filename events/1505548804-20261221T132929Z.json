@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-21T11:30:03Z",
+    "description": "Sealed, poison-proof memory for AI agents. Post-quantum (ML-KEM-768, ML-DSA-65), MCP, x402 packs on Robinhood Chain.",
+    "detected_at": "2026-12-21T13:29:29Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "RetixSi/retix",
+    "homepage": "https://retix.si",
+    "html_url": "https://github.com/RetixSi/retix",
+    "pushed_at": "2026-12-21T13:04:38Z",
+    "repo_id": 1505548804,
+    "score": 7,
+    "tech_signals": [
+      "Oracle",
+      "Lending/Vault",
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
