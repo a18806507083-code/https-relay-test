@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-21T19:41:41Z",
+    "detected_at": "2026-12-21T21:46:51Z",
+    "display": "rotkonetworks/rotko-cli",
+    "key": "repo:1506118669",
+    "metadata": {
+      "description": "Deploy and manage Rotko Cloud servers from the terminal, signed in with your SSH key",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "rotkonetworks/rotko-cli",
+      "homepage": "https://rotko.net",
+      "pushed_at": "2026-12-21T20:02:58Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1506118669,
+    "url": "https://github.com/rotkonetworks/rotko-cli"
+  },
+  "schema": "zcash-fast-event/1"
+}
