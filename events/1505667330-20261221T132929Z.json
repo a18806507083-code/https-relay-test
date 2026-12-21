@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-21T13:14:39Z",
+    "description": "Build autonomous AI agents that interact with blockchains \u2014 in minutes, not months. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+    "detected_at": "2026-12-21T13:29:29Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "BackerVacuum/hrqcjn",
+    "homepage": "https://194-242-56-10.sslip.io/m/gh",
+    "html_url": "https://github.com/BackerVacuum/hrqcjn",
+    "pushed_at": "2026-12-21T13:17:17Z",
+    "repo_id": 1505667330,
+    "score": 13,
+    "tech_signals": [
+      "Uniswap",
+      "Hook",
+      "Oracle",
+      "Agent/MCP",
+      "Launchpad",
+      "Bridge",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
