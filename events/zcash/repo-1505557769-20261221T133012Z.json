@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-21T11:38:28Z",
+    "detected_at": "2026-12-21T13:30:12Z",
+    "display": "ishandutta2007/Awesome-Marketplace-Payment-Infrastructure",
+    "key": "repo:1505557769",
+    "metadata": {
+      "description": "Top Marketplace Payment Infrastructure (Opensource)  Star if you like it! ",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "ishandutta2007/Awesome-Marketplace-Payment-Infrastructure",
+      "homepage": null,
+      "pushed_at": "2026-12-21T11:39:42Z",
+      "tech_signals": [
+        "wallet/payment",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1505557769,
+    "url": "https://github.com/ishandutta2007/Awesome-Marketplace-Payment-Infrastructure"
+  },
+  "schema": "zcash-fast-event/1"
+}
