@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-21T05:10:27Z",
+    "description": "Robinhood to Ethereum bridge product page with live quote behavior, chain facts, fees and timing for ETH, USDT and USDC.",
+    "detected_at": "2026-12-21T05:39:16Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "robinhood-to-ethereum-bridge/transfer-robinhood-eth",
+    "homepage": "https://rezentix.com",
+    "html_url": "https://github.com/robinhood-to-ethereum-bridge/transfer-robinhood-eth",
+    "pushed_at": "2026-12-21T05:21:39Z",
+    "repo_id": 1505166571,
+    "score": 7,
+    "tech_signals": [
+      "Bridge"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
