@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-21T00:14:41Z",
+  "last_run_at": "2026-12-21T05:39:44Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-20T20:30:12Z",
+      "cutoff": "2026-12-20T23:44:41Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-20T20:30:12Z",
+      "cutoff": "2026-12-20T23:44:41Z",
       "matches": 1,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-20T20:30:12Z",
-      "matches": 2,
+      "cutoff": "2026-12-20T23:44:41Z",
+      "matches": 3,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-20T20:30:12Z",
+      "cutoff": "2026-12-20T23:44:41Z",
       "matches": 0,
       "status": "PASS"
     }
@@ -5205,6 +5205,14 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5384",
       "first_seen_at": "2026-12-21T00:14:41Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60362": {
+      "created_at": "2026-12-21T03:17:56.905Z",
+      "display": "60362 Why not SHRINCS, which is smaller than SPHINCS?",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5393",
+      "first_seen_at": "2026-12-21T05:39:44Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -17295,6 +17303,30 @@
       "first_seen_at": "2026-12-21T00:14:41Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1505025922": {
+      "created_at": "2026-12-21T01:59:58Z",
+      "display": "jusst01/noiryield-bnb",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5394",
+      "first_seen_at": "2026-12-21T05:39:44Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1505111941": {
+      "created_at": "2026-12-21T03:57:08Z",
+      "display": "bitcoinismoral/cypherpay",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5392",
+      "first_seen_at": "2026-12-21T05:39:44Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1505116929": {
+      "created_at": "2026-12-21T04:03:54Z",
+      "display": "zucchini-wallet/android-community",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5391",
+      "first_seen_at": "2026-12-21T05:39:44Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -19147,9 +19179,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-21T00:14:41Z",
-    "forum": "2026-12-21T00:14:41Z",
-    "github": "2026-12-21T00:14:41Z",
-    "zcg": "2026-12-21T00:14:41Z"
+    "fixed_orgs": "2026-12-21T05:39:44Z",
+    "forum": "2026-12-21T05:39:44Z",
+    "github": "2026-12-21T05:39:44Z",
+    "zcg": "2026-12-21T05:39:44Z"
   }
 }
