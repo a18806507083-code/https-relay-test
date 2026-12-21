@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-21T17:21:29Z",
+    "detected_at": "2026-12-21T21:46:51Z",
+    "display": "Decicliraise/gwkown",
+    "key": "repo:1505970668",
+    "metadata": {
+      "description": "Zcash \"Sapling\" cryptography · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Decicliraise/gwkown",
+      "homepage": "https://194-242-56-10.sslip.io/m/gh",
+      "pushed_at": "2026-12-21T17:21:37Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "SDK/library"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1505970668,
+    "url": "https://github.com/Decicliraise/gwkown"
+  },
+  "schema": "zcash-fast-event/1"
+}
