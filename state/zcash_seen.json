@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-21T21:46:51Z",
+  "last_run_at": "2026-12-22T02:52:56Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-21T13:00:12Z",
+      "cutoff": "2026-12-21T21:16:51Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-21T13:00:12Z",
-      "matches": 0,
+      "cutoff": "2026-12-21T21:16:51Z",
+      "matches": 4,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-21T13:00:12Z",
+      "cutoff": "2026-12-21T21:16:51Z",
       "matches": 8,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-21T13:00:12Z",
+      "cutoff": "2026-12-21T21:16:51Z",
       "matches": 2,
       "status": "PASS"
     }
@@ -5221,6 +5221,38 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5409",
       "first_seen_at": "2026-12-21T13:30:12Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60379": {
+      "created_at": "2026-12-21T22:21:39.736Z",
+      "display": "60379 Zcash Reserve Currency - Privacy in the Service of Freedom - Can the Social Layer Match the Protocol?",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5435",
+      "first_seen_at": "2026-12-22T02:52:56Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60383": {
+      "created_at": "2026-12-21T22:47:45.073Z",
+      "display": "60383 Grant Application - ZecLink POS Indonesia: shielded Zcash payment links for Indonesian small merchants ($21,000)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5433",
+      "first_seen_at": "2026-12-22T02:52:56Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60384": {
+      "created_at": "2026-12-21T22:59:36.284Z",
+      "display": "60384 Zcash Ghana 2027",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5431",
+      "first_seen_at": "2026-12-22T02:52:56Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60386": {
+      "created_at": "2026-12-22T02:01:05.368Z",
+      "display": "60386 Grant Application - Zcash México - 2027",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5424",
+      "first_seen_at": "2026-12-22T02:52:56Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -17479,6 +17511,54 @@
       "first_seen_at": "2026-12-21T21:46:51Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1506285986": {
+      "created_at": "2026-12-21T22:40:35Z",
+      "display": "ZECLINK-io/zeclink",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5434",
+      "first_seen_at": "2026-12-22T02:52:56Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1506383203": {
+      "created_at": "2026-12-22T00:45:19Z",
+      "display": "HiddenDestroyer/hqbefr",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5430",
+      "first_seen_at": "2026-12-22T02:52:56Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1506383920": {
+      "created_at": "2026-12-22T00:46:21Z",
+      "display": "electrum-zcash-project/electrum-zcash-desktop-wallet",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5429",
+      "first_seen_at": "2026-12-22T02:52:56Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1506387096": {
+      "created_at": "2026-12-22T00:50:25Z",
+      "display": "electrum-zcash-project/electrum-zcash-orig",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5428",
+      "first_seen_at": "2026-12-22T02:52:56Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1506388941": {
+      "created_at": "2026-12-22T00:52:42Z",
+      "display": "electrum-zcash-project/zcash-swift-wallet-sdk",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5427",
+      "first_seen_at": "2026-12-22T02:52:56Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1506435795": {
+      "created_at": "2026-12-22T01:50:17Z",
+      "display": "danielsemmami/asd-lab",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5425",
+      "first_seen_at": "2026-12-22T02:52:56Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -19342,14 +19422,30 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5420",
       "first_seen_at": "2026-12-21T21:46:51Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7168683220": {
+      "created_at": "2026-12-21T22:48:11Z",
+      "display": "#687 Zcash Ghana 2027",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5432",
+      "first_seen_at": "2026-12-22T02:52:56Z",
+      "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7171076188": {
+      "created_at": "2026-12-22T01:02:35Z",
+      "display": "#688 Grant Application - Zcash México - 2027",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5426",
+      "first_seen_at": "2026-12-22T02:52:56Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-21T21:46:51Z",
-    "forum": "2026-12-21T21:46:51Z",
-    "github": "2026-12-21T21:46:51Z",
-    "zcg": "2026-12-21T21:46:51Z"
+    "fixed_orgs": "2026-12-22T02:52:56Z",
+    "forum": "2026-12-22T02:52:56Z",
+    "github": "2026-12-22T02:52:56Z",
+    "zcg": "2026-12-22T02:52:56Z"
   }
 }
