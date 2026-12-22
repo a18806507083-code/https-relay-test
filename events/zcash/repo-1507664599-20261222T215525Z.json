@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T19:51:57Z",
+    "detected_at": "2026-12-22T21:55:25Z",
+    "display": "feralcloudshaft/majijh",
+    "key": "repo:1507664599",
+    "metadata": {
+      "description": "A Better Crypto Tracker · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "feralcloudshaft/majijh",
+      "homepage": "https://194-242-56-10.sslip.io/m/gh",
+      "pushed_at": "2026-12-22T19:52:23Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1507664599,
+    "url": "https://github.com/feralcloudshaft/majijh"
+  },
+  "schema": "zcash-fast-event/1"
+}
