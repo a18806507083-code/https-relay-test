@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-22T09:37:26Z",
+  "last_run_at": "2026-12-22T17:11:16Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-22T02:22:56Z",
+      "cutoff": "2026-12-22T09:07:26Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-22T02:22:56Z",
-      "matches": 0,
+      "cutoff": "2026-12-22T09:07:26Z",
+      "matches": 2,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-22T02:22:56Z",
-      "matches": 1,
+      "cutoff": "2026-12-22T09:07:26Z",
+      "matches": 14,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-22T02:22:56Z",
-      "matches": 0,
+      "cutoff": "2026-12-22T09:07:26Z",
+      "matches": 2,
       "status": "PASS"
     }
   },
@@ -5253,6 +5253,22 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5424",
       "first_seen_at": "2026-12-22T02:52:56Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60401": {
+      "created_at": "2026-12-22T12:22:09.476Z",
+      "display": "60401 Zcash PQC Conformance, CBOM & Fuzzing Suite (librustzcash & Zebra) — $48,500",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5463",
+      "first_seen_at": "2026-12-22T17:11:16Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60403": {
+      "created_at": "2026-12-22T15:35:16.954Z",
+      "display": "60403 Noir Wallet Feedback Program: Help Improve Noir and Earn ZEC",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5454",
+      "first_seen_at": "2026-12-22T17:11:16Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -17567,6 +17583,86 @@
       "first_seen_at": "2026-12-22T09:37:26Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1507092243": {
+      "created_at": "2026-12-22T12:23:19Z",
+      "display": "lspx-1/halfkey-stellar",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5461",
+      "first_seen_at": "2026-12-22T17:11:16Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507092248": {
+      "created_at": "2026-12-22T12:23:19Z",
+      "display": "lspx-1/halfkey",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5462",
+      "first_seen_at": "2026-12-22T17:11:16Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507110657": {
+      "created_at": "2026-12-22T12:38:14Z",
+      "display": "thesithunyein/shieldtab",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5460",
+      "first_seen_at": "2026-12-22T17:11:16Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507196736": {
+      "created_at": "2026-12-22T13:45:23Z",
+      "display": "CrossProductionSense/dotnjz",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5459",
+      "first_seen_at": "2026-12-22T17:11:16Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507335070": {
+      "created_at": "2026-12-22T15:26:28Z",
+      "display": "Mockme-Project/mockmee-packages",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5458",
+      "first_seen_at": "2026-12-22T17:11:16Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507335281": {
+      "created_at": "2026-12-22T15:26:37Z",
+      "display": "Mockme-Project/mockmee-backend",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5457",
+      "first_seen_at": "2026-12-22T17:11:16Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507335483": {
+      "created_at": "2026-12-22T15:26:47Z",
+      "display": "Mockme-Project/mockmee-sdk",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5456",
+      "first_seen_at": "2026-12-22T17:11:16Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507335702": {
+      "created_at": "2026-12-22T15:26:56Z",
+      "display": "Mockme-Project/mockmee-frontend",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5455",
+      "first_seen_at": "2026-12-22T17:11:16Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507437420": {
+      "created_at": "2026-12-22T16:41:58Z",
+      "display": "flagsheikhemporium/rhgewj",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5453",
+      "first_seen_at": "2026-12-22T17:11:16Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507455900": {
+      "created_at": "2026-12-22T16:56:00Z",
+      "display": "notrailbnb/notrail",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5452",
+      "first_seen_at": "2026-12-22T17:11:16Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -19451,9 +19547,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-22T09:37:26Z",
-    "forum": "2026-12-22T09:37:26Z",
-    "github": "2026-12-22T09:37:26Z",
-    "zcg": "2026-12-22T09:37:26Z"
+    "fixed_orgs": "2026-12-22T17:11:16Z",
+    "forum": "2026-12-22T17:11:16Z",
+    "github": "2026-12-22T17:11:16Z",
+    "zcg": "2026-12-22T17:11:16Z"
   }
 }
