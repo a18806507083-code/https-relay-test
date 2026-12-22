@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T21:12:27Z",
+    "description": "Open-source EVM vanity wallet generator: grind a custom 0x address in your browser or CLI, delegate hard patterns with secp256k1 split-key grinding that cannot expose your key, and verify EIP-712 atte \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+    "detected_at": "2026-12-22T21:54:42Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "nadirblazesoar/aawlsa",
+    "homepage": "https://194-242-56-10.sslip.io/m/gh",
+    "html_url": "https://github.com/nadirblazesoar/aawlsa",
+    "pushed_at": "2026-12-22T21:13:57Z",
+    "repo_id": 1507746695,
+    "score": 6,
+    "tech_signals": [
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
