@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T02:01:05.368Z",
+    "detected_at": "2026-12-22T02:52:56Z",
+    "display": "60386 Grant Application - Zcash México - 2027",
+    "key": "forum:60386",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-zcash-mexico-2027",
+      "title": "Grant Application - Zcash México - 2027",
+      "topic_id": 60386
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60386,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-zcash-mexico-2027/60386"
+  },
+  "schema": "zcash-fast-event/1"
+}
