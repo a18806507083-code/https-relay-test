@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T00:52:42Z",
+    "detected_at": "2026-12-22T02:52:56Z",
+    "display": "electrum-zcash-project/zcash-swift-wallet-sdk",
+    "key": "repo:1506388941",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "node/indexer",
+        "mobile SDK"
+      ],
+      "full_name": "electrum-zcash-project/zcash-swift-wallet-sdk",
+      "homepage": null,
+      "pushed_at": "2026-12-22T00:54:25Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1506388941,
+    "url": "https://github.com/electrum-zcash-project/zcash-swift-wallet-sdk"
+  },
+  "schema": "zcash-fast-event/1"
+}
