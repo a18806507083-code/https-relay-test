@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T15:35:16.954Z",
+    "detected_at": "2026-12-22T17:11:16Z",
+    "display": "60403 Noir Wallet Feedback Program: Help Improve Noir and Earn ZEC",
+    "key": "forum:60403",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "noir-wallet-feedback-program-help-improve-noir-and-earn-zec",
+      "title": "Noir Wallet Feedback Program: Help Improve Noir and Earn ZEC",
+      "topic_id": 60403
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60403,
+    "url": "https://forum.zcashcommunity.com/t/noir-wallet-feedback-program-help-improve-noir-and-earn-zec/60403"
+  },
+  "schema": "zcash-fast-event/1"
+}
