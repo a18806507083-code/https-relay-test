@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T18:00:37Z",
+    "detected_at": "2026-12-22T21:55:25Z",
+    "display": "Uncensored-Labss/Uncensored-Labss",
+    "key": "repo:1507538533",
+    "metadata": {
+      "description": "Uncensored Labs · AI chat, model comparison, image and voice tools · https://uncensoredlabs.work",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "Uncensored-Labss/Uncensored-Labss",
+      "homepage": null,
+      "pushed_at": "2026-12-22T18:46:14Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1507538533,
+    "url": "https://github.com/Uncensored-Labss/Uncensored-Labss"
+  },
+  "schema": "zcash-fast-event/1"
+}
