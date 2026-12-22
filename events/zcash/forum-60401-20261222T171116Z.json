@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T12:22:09.476Z",
+    "detected_at": "2026-12-22T17:11:16Z",
+    "display": "60401 Zcash PQC Conformance, CBOM & Fuzzing Suite (librustzcash & Zebra) — $48,500",
+    "key": "forum:60401",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "zcash-pqc-conformance-cbom-fuzzing-suite-librustzcash-zebra-48-500",
+      "title": "Zcash PQC Conformance, CBOM & Fuzzing Suite (librustzcash & Zebra) — $48,500",
+      "topic_id": 60401
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60401,
+    "url": "https://forum.zcashcommunity.com/t/zcash-pqc-conformance-cbom-fuzzing-suite-librustzcash-zebra-48-500/60401"
+  },
+  "schema": "zcash-fast-event/1"
+}
