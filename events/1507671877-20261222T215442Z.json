@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T19:58:43Z",
+    "description": "QYRON documentation: architecture, Treasury+, integration guide, security disclosures and roadmap.",
+    "detected_at": "2026-12-22T21:54:42Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663"
+    ],
+    "full_name": "Qyron-Post-Quantum/qyron-docs",
+    "homepage": "https://qyronpq.xyz",
+    "html_url": "https://github.com/Qyron-Post-Quantum/qyron-docs",
+    "pushed_at": "2026-12-22T19:59:16Z",
+    "repo_id": 1507671877,
+    "score": 10,
+    "tech_signals": [
+      "Agent/MCP",
+      "Derivatives",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
