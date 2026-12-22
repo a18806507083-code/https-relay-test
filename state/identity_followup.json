@@ -9192,9 +9192,9 @@
         "79b0cf0c8be32f6973b991499d506f775de242f65170177cf87abbb54b087261": 1,
         "034a2e099a0cdf551569e38b75cf7d6abfd3e5fd98c262eedb1310def5566458": 3,
         "5074e6c2be13aea3eea2d8fbf682cbb2c3349b32ace4d5971da8d83d470c441f": 1,
-        "15bbfb34fd8c2f7719cc6d83b59ffe92f9ce6a85ccb46ae5894dbacb1cc9dbc6": 2
+        "15bbfb34fd8c2f7719cc6d83b59ffe92f9ce6a85ccb46ae5894dbacb1cc9dbc6": 3
       },
-      "last_verify_error": "Error: Access denied by policy settings (Request ID: 6440:172B0A:197610B:1A86E2B:6B296840)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+      "last_verify_error": "Error: Access denied by policy settings (Request ID: CC42:3FF9B8:AE212:C1052:6B29C56D)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
     },
     "repo:penumbrafi/frostito": {
       "source": "repo",
@@ -9224,9 +9224,9 @@
       "claims_fingerprint": "391b4848cc7e1287993a9008368d8962c8b932c7b52db33f17245947c3a8b7ce",
       "verified_fingerprint": "391b4848cc7e1287993a9008368d8962c8b932c7b52db33f17245947c3a8b7ce",
       "failed_fingerprints": {
-        "d56b50ae1dad1e010fdc31b6b8dcc25d765ed4d37c5388f040093827d74bb66d": 2
+        "d56b50ae1dad1e010fdc31b6b8dcc25d765ed4d37c5388f040093827d74bb66d": 3
       },
-      "last_verify_error": "Error: Access denied by policy settings (Request ID: 6441:104331:1A2F3A3:1B3F4EF:6B296842)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+      "last_verify_error": "Error: Access denied by policy settings (Request ID: CC43:324D63:B36B0:C6826:6B29C56E)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
     },
     "repo:theflyrh/thefly-brain": {
       "source": "repo",
@@ -12117,7 +12117,7 @@
     "zcg:5494790128: HTTP Error 404: Not Found: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/issues/issues#get-an-issue\",\"status\":\"404\"}"
   ],
   "last_verify_errors": [
-    "repo:drekal0/zcoops: Error: Access denied by policy settings (Request ID: 6440:172B0A:197610B:1A86E2B:6B296840)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n",
-    "repo:penumbrafi/frostito: Error: Access denied by policy settings (Request ID: 6441:104331:1A2F3A3:1B3F4EF:6B296842)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+    "repo:drekal0/zcoops: Error: Access denied by policy settings (Request ID: CC42:3FF9B8:AE212:C1052:6B29C56D)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n",
+    "repo:penumbrafi/frostito: Error: Access denied by policy settings (Request ID: CC43:324D63:B36B0:C6826:6B29C56E)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
   ]
 }
