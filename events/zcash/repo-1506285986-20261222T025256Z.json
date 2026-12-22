@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-21T22:40:35Z",
+    "detected_at": "2026-12-22T02:52:56Z",
+    "display": "ZECLINK-io/zeclink",
+    "key": "repo:1506285986",
+    "metadata": {
+      "description": "The Multichain Financial Ecosystem. Products, network capabilities, public deployment references and merchant integration guides.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "ZECLINK-io/zeclink",
+      "homepage": "https://zeclink.io/",
+      "pushed_at": "2026-12-21T22:40:41Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "DeFi/asset",
+        "application"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1506285986,
+    "url": "https://github.com/ZECLINK-io/zeclink"
+  },
+  "schema": "zcash-fast-event/1"
+}
