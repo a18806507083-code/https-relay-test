@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T15:26:56Z",
+    "detected_at": "2026-12-22T17:11:16Z",
+    "display": "Mockme-Project/mockmee-frontend",
+    "key": "repo:1507335702",
+    "metadata": {
+      "description": "Check what a crypto price call did next, scored with CoinGecko prices. Next.js web app for MockMe",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Mockme-Project/mockmee-frontend",
+      "homepage": "https://mockmee.eaco1.xyz",
+      "pushed_at": "2026-12-22T15:37:40Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1507335702,
+    "url": "https://github.com/Mockme-Project/mockmee-frontend"
+  },
+  "schema": "zcash-fast-event/1"
+}
