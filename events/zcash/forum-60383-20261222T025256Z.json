@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-21T22:47:45.073Z",
+    "detected_at": "2026-12-22T02:52:56Z",
+    "display": "60383 Grant Application - ZecLink POS Indonesia: shielded Zcash payment links for Indonesian small merchants ($21,000)",
+    "key": "forum:60383",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-zeclink-pos-indonesia-shielded-zcash-payment-links-for-indonesian-small-merchants-21-000",
+      "title": "Grant Application - ZecLink POS Indonesia: shielded Zcash payment links for Indonesian small merchants ($21,000)",
+      "topic_id": 60383
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60383,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-zeclink-pos-indonesia-shielded-zcash-payment-links-for-indonesian-small-merchants-21-000/60383"
+  },
+  "schema": "zcash-fast-event/1"
+}
