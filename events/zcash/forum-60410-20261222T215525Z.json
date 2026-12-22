@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T18:12:03.501Z",
+    "detected_at": "2026-12-22T21:55:25Z",
+    "display": "60410 Introducing Sotto: Shielded ZEC Payments, Open Source and What's Next",
+    "key": "forum:60410",
+    "metadata": {
+      "category_id": 16,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "introducing-sotto-shielded-zec-payments-open-source-and-whats-next",
+      "title": "Introducing Sotto: Shielded ZEC Payments, Open Source and What's Next",
+      "topic_id": 60410
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60410,
+    "url": "https://forum.zcashcommunity.com/t/introducing-sotto-shielded-zec-payments-open-source-and-whats-next/60410"
+  },
+  "schema": "zcash-fast-event/1"
+}
