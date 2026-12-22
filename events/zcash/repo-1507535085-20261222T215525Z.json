@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T17:57:42Z",
+    "detected_at": "2026-12-22T21:55:25Z",
+    "display": "status-im/nim-hdkeys",
+    "key": "repo:1507535085",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "status-im/nim-hdkeys",
+      "homepage": null,
+      "pushed_at": "2026-12-22T19:43:47Z",
+      "tech_signals": [
+        "wallet/payment",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1507535085,
+    "url": "https://github.com/status-im/nim-hdkeys"
+  },
+  "schema": "zcash-fast-event/1"
+}
