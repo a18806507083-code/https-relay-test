@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T21:21:49Z",
+    "description": "Uniswap v4 dynamic-fee hook that adds a surcharge to the LP fee that rises with the priority fee a swap paid, so flow bidding for block position pays liquidity providers more. Solidity, Foundry tests, \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+    "detected_at": "2026-12-22T21:54:42Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "nadirblazesoar/izlbqk",
+    "homepage": "https://194-242-56-10.sslip.io/m/gh",
+    "html_url": "https://github.com/nadirblazesoar/izlbqk",
+    "pushed_at": "2026-12-22T21:21:55Z",
+    "repo_id": 1507755709,
+    "score": 10,
+    "tech_signals": [
+      "Uniswap",
+      "Hook",
+      "Oracle",
+      "Agent/MCP",
+      "Derivatives",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
