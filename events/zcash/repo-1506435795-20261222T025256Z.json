@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T01:50:17Z",
+    "detected_at": "2026-12-22T02:52:56Z",
+    "display": "danielsemmami/asd-lab",
+    "key": "repo:1506435795",
+    "metadata": {
+      "description": "Algoritmi e Strutture Dati: lezioni, animazioni, esercizi e giochi per preparare l'esame",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "danielsemmami/asd-lab",
+      "homepage": null,
+      "pushed_at": "2026-12-22T02:46:08Z",
+      "tech_signals": [
+        "node/indexer",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1506435795,
+    "url": "https://github.com/danielsemmami/asd-lab"
+  },
+  "schema": "zcash-fast-event/1"
+}
