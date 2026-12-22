@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T12:23:19Z",
+    "detected_at": "2026-12-22T17:11:16Z",
+    "display": "lspx-1/halfkey",
+    "key": "repo:1507092248",
+    "metadata": {
+      "description": "Atomic swaps between shielded ZEC and BNB",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "lspx-1/halfkey",
+      "homepage": "https://halfkey.lspx.org",
+      "pushed_at": "2026-12-22T16:02:25Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1507092248,
+    "url": "https://github.com/lspx-1/halfkey"
+  },
+  "schema": "zcash-fast-event/1"
+}
