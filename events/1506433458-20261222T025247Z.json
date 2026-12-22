@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T01:47:30Z",
+    "description": "the sniper terminal for pons v2 on Robinhood Chain. local, open, non-custodial, dry run by default \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+    "detected_at": "2026-12-22T02:52:47Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "borderlocustditch40/lpmbhi",
+    "homepage": "https://194-242-56-10.sslip.io/m/gh",
+    "html_url": "https://github.com/borderlocustditch40/lpmbhi",
+    "pushed_at": "2026-12-22T01:47:38Z",
+    "repo_id": 1506433458,
+    "score": 9,
+    "tech_signals": [
+      "Uniswap",
+      "Hook",
+      "RWA/stock",
+      "Bridge",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
