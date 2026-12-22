@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T16:10:11Z",
+    "description": "Official Rust SDK for 0xArchive granular market data infrastructure: Hyperliquid (core, HIP-3, HIP-4, Spot) and Lighter. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+    "detected_at": "2026-12-22T17:10:21Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "huntersenseirope/hmpkje",
+    "homepage": "https://194-242-56-10.sslip.io/m/gh",
+    "html_url": "https://github.com/huntersenseirope/hmpkje",
+    "pushed_at": "2026-12-22T16:10:21Z",
+    "repo_id": 1507394063,
+    "score": 7,
+    "tech_signals": [
+      "Oracle",
+      "Agent/MCP",
+      "Derivatives"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
