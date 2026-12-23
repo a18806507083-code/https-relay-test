@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T06:53:50Z",
+    "description": "Your dollar buys more shares somewhere.",
+    "detected_at": "2026-12-23T07:54:50Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "Weighcat/Weighcat",
+    "homepage": null,
+    "html_url": "https://github.com/Weighcat/Weighcat",
+    "pushed_at": "2026-12-23T06:54:36Z",
+    "repo_id": 1508248753,
+    "score": 7,
+    "tech_signals": [
+      "RWA/stock",
+      "Oracle",
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
