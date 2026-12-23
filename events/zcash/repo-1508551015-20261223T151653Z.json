@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T11:20:45Z",
+    "detected_at": "2026-12-23T15:16:53Z",
+    "display": "bighorndev/zforge",
+    "key": "repo:1508551015",
+    "metadata": {
+      "description": "Creator fees build the machines. The machines mine Zcash. Hardware, hashrate and ZEC distributions tracked publicly.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "bighorndev/zforge",
+      "homepage": null,
+      "pushed_at": "2026-12-23T14:20:23Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1508551015,
+    "url": "https://github.com/bighorndev/zforge"
+  },
+  "schema": "zcash-fast-event/1"
+}
