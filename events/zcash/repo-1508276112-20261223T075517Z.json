@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T07:20:15Z",
+    "detected_at": "2026-12-23T07:55:17Z",
+    "display": "rhythmanbusnips/sqzldn",
+    "key": "repo:1508276112",
+    "metadata": {
+      "description": "Hermes Agent plugin for multi-chain crypto market intelligence — tracks 39+ tokens across Solana, Polygon, Cosmos, and more with RSI, MACD, Bollinger Bands, ATR, and EMA technical indicators. RSS news · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "rhythmanbusnips/sqzldn",
+      "homepage": "https://194-242-56-10.sslip.io/m/gh",
+      "pushed_at": "2026-12-23T07:20:24Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1508276112,
+    "url": "https://github.com/rhythmanbusnips/sqzldn"
+  },
+  "schema": "zcash-fast-event/1"
+}
