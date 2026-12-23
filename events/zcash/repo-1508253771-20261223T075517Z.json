@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T06:58:35Z",
+    "detected_at": "2026-12-23T07:55:17Z",
+    "display": "warhol-trade/warhol-privacy",
+    "key": "repo:1508253771",
+    "metadata": {
+      "description": "Private payments and private token launches on BNB Chain: Hinkal, Zcash through NEAR Intents, AnomaPay, Zama sealed sales, Flap pool launches, Privacy Pools v2.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "warhol-trade/warhol-privacy",
+      "homepage": "https://warhol.trade",
+      "pushed_at": "2026-12-23T06:58:39Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1508253771,
+    "url": "https://github.com/warhol-trade/warhol-privacy"
+  },
+  "schema": "zcash-fast-event/1"
+}
