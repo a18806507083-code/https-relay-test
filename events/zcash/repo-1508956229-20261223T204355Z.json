@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T16:48:43Z",
+    "detected_at": "2026-12-23T20:43:55Z",
+    "display": "Piska-Kiska/zec-swap-bnb",
+    "key": "repo:1508956229",
+    "metadata": {
+      "description": "Checked swaps between BNB Chain coins and native ZEC through NEAR Intents, in Rust, with browser and command line examples",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "Piska-Kiska/zec-swap-bnb",
+      "homepage": null,
+      "pushed_at": "2026-12-23T16:49:05Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1508956229,
+    "url": "https://github.com/Piska-Kiska/zec-swap-bnb"
+  },
+  "schema": "zcash-fast-event/1"
+}
