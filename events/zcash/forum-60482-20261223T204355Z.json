@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T18:01:55.121Z",
+    "detected_at": "2026-12-23T20:43:55Z",
+    "display": "60482 Zcash Community Activation Kit",
+    "key": "forum:60482",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zcash-community-activation-kit",
+      "title": "Zcash Community Activation Kit",
+      "topic_id": 60482
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60482,
+    "url": "https://forum.zcashcommunity.com/t/zcash-community-activation-kit/60482"
+  },
+  "schema": "zcash-fast-event/1"
+}
