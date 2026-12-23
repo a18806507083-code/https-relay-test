@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T12:24:27.928Z",
+    "detected_at": "2026-12-23T15:16:53Z",
+    "display": "60460 Xgram — Swap Zcash (ZEC) and 590+ Cryptocurrencies | No Registration | Private Swaps",
+    "key": "forum:60460",
+    "metadata": {
+      "category_id": 16,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "xgram-swap-zcash-zec-and-590-cryptocurrencies-no-registration-private-swaps",
+      "title": "Xgram — Swap Zcash (ZEC) and 590+ Cryptocurrencies | No Registration | Private Swaps",
+      "topic_id": 60460
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60460,
+    "url": "https://forum.zcashcommunity.com/t/xgram-swap-zcash-zec-and-590-cryptocurrencies-no-registration-private-swaps/60460"
+  },
+  "schema": "zcash-fast-event/1"
+}
