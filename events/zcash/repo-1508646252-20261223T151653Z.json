@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T12:44:18Z",
+    "detected_at": "2026-12-23T15:16:53Z",
+    "display": "jimb000o/protocol-rules-lean-pilot",
+    "key": "repo:1508646252",
+    "metadata": {
+      "description": "24 protocol rules in Lean 4, written three times by AI models",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "jimb000o/protocol-rules-lean-pilot",
+      "homepage": null,
+      "pushed_at": "2026-12-23T12:44:47Z",
+      "tech_signals": [
+        "wallet/payment",
+        "SDK/library",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1508646252,
+    "url": "https://github.com/jimb000o/protocol-rules-lean-pilot"
+  },
+  "schema": "zcash-fast-event/1"
+}
