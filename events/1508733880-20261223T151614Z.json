@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T13:55:18Z",
+    "description": "|CHAMELEON\u27e9 \u00b7 the quantum memecoin radar for Solana and Robinhood Chain. One HTML file, live from the chains. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+    "detected_at": "2026-12-23T15:16:14Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "forcescreenconceal83/vwroin",
+    "homepage": "https://194-242-56-10.sslip.io/m/gh",
+    "html_url": "https://github.com/forcescreenconceal83/vwroin",
+    "pushed_at": "2026-12-23T13:55:47Z",
+    "repo_id": 1508733880,
+    "score": 5,
+    "tech_signals": [
+      "Uniswap"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
