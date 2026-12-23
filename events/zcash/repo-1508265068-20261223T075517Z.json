@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T07:09:42Z",
+    "detected_at": "2026-12-23T07:55:17Z",
+    "display": "promise-paula/payhatch",
+    "key": "repo:1508265068",
+    "metadata": {
+      "description": "Pay a whole group in USDT. Nobody you pay can see your wallet.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "promise-paula/payhatch",
+      "homepage": "https://payhatch.vercel.app",
+      "pushed_at": "2026-12-23T07:17:26Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1508265068,
+    "url": "https://github.com/promise-paula/payhatch"
+  },
+  "schema": "zcash-fast-event/1"
+}
