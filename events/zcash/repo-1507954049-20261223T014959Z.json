@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T01:21:49Z",
+    "detected_at": "2026-12-23T01:49:59Z",
+    "display": "jasonphillip/crypto-notes-reproduction",
+    "key": "repo:1507954049",
+    "metadata": {
+      "description": "Re-runs the Lean proof checker for the 204 theory notes in Anthropic's crypto-notes on a DGX Spark and records the results.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "jasonphillip/crypto-notes-reproduction",
+      "homepage": "https://jasonphillip.com",
+      "pushed_at": "2026-12-23T01:49:51Z",
+      "tech_signals": [
+        "SDK/library",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1507954049,
+    "url": "https://github.com/jasonphillip/crypto-notes-reproduction"
+  },
+  "schema": "zcash-fast-event/1"
+}
