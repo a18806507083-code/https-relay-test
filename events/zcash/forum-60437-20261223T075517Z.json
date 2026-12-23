@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T07:16:14.534Z",
+    "detected_at": "2026-12-23T07:55:17Z",
+    "display": "60437 Apakah Shopee punya WA?",
+    "key": "forum:60437",
+    "metadata": {
+      "category_id": 29,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "apakah-shopee-punya-wa",
+      "title": "Apakah Shopee punya WA?",
+      "topic_id": 60437
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60437,
+    "url": "https://forum.zcashcommunity.com/t/apakah-shopee-punya-wa/60437"
+  },
+  "schema": "zcash-fast-event/1"
+}
