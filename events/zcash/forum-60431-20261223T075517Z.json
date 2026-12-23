@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T06:41:53.309Z",
+    "detected_at": "2026-12-23T07:55:17Z",
+    "display": "60431 Berapa nomor WA Shopee Indonesia?",
+    "key": "forum:60431",
+    "metadata": {
+      "category_id": 16,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "berapa-nomor-wa-shopee-indonesia",
+      "title": "Berapa nomor WA Shopee Indonesia?",
+      "topic_id": 60431
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60431,
+    "url": "https://forum.zcashcommunity.com/t/berapa-nomor-wa-shopee-indonesia/60431"
+  },
+  "schema": "zcash-fast-event/1"
+}
