@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T06:48:50Z",
+    "detected_at": "2026-12-23T07:55:17Z",
+    "display": "swapveil/swapveil",
+    "key": "repo:1508243254",
+    "metadata": {
+      "description": "SwapVeil — Non-custodial, no-KYC cross-chain crypto swap protocol & developer docs",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "swapveil/swapveil",
+      "homepage": "https://swapveil.com",
+      "pushed_at": "2026-12-23T06:48:54Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1508243254,
+    "url": "https://github.com/swapveil/swapveil"
+  },
+  "schema": "zcash-fast-event/1"
+}
