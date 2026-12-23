@@ -4972,9 +4972,10 @@
       "verified_fingerprint": "4a564e88d342043c47879cb71bc69b16ee10c0746ee5c02b75493f201543fed6",
       "failed_fingerprints": {
         "f67c734786b426f33abcdf2586b4c848542c39d4a462b4624752869e28a7ef0d": 3,
-        "fcecc6f94192d855ba6bdae28839d4d755d11c69a1435b1e267a1e9f0c53cab8": 3
+        "fcecc6f94192d855ba6bdae28839d4d755d11c69a1435b1e267a1e9f0c53cab8": 3,
+        "6992fb31b6460fb066c3716632882d52f04d4e0ea1fc27c8ea5a5bc721eec388": 1
       },
-      "last_verify_error": "Error: Access denied by policy settings (Request ID: 4C03:A1013:43CD00C:4CBF529:6B28D33F)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+      "last_verify_error": "Error: Access denied by policy settings (Request ID: 084D:33B08E:4CD9F68:5029364:6B2C4442)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
     },
     "repo:nativ3ai/robinhood-terminal": {
       "source": "repo",
@@ -12118,7 +12119,6 @@
     "zcg:5494790128: HTTP Error 404: Not Found: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/issues/issues#get-an-issue\",\"status\":\"404\"}"
   ],
   "last_verify_errors": [
-    "repo:drekal0/zcoops: Error: Access denied by policy settings (Request ID: CC42:3FF9B8:AE212:C1052:6B29C56D)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n",
-    "repo:penumbrafi/frostito: Error: Access denied by policy settings (Request ID: CC43:324D63:B36B0:C6826:6B29C56E)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+    "repo:boyfromcave/ycash-dd: Error: Access denied by policy settings (Request ID: 084D:33B08E:4CD9F68:5029364:6B2C4442)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
   ]
 }
