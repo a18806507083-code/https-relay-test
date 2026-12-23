@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T23:00:05Z",
+    "detected_at": "2026-12-23T01:49:59Z",
+    "display": "zkforgeOS/zcash-pulse",
+    "key": "repo:1507843948",
+    "metadata": {
+      "description": "Live Zcash network statistics: height, block time, difficulty, supply and shielded pools.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "zkforgeOS/zcash-pulse",
+      "homepage": "https://zcash-pulse.apps.zkforge.fun",
+      "pushed_at": "2026-12-22T23:00:26Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1507843948,
+    "url": "https://github.com/zkforgeOS/zcash-pulse"
+  },
+  "schema": "zcash-fast-event/1"
+}
