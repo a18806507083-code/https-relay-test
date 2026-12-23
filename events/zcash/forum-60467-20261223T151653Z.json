@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T13:35:43.796Z",
+    "detected_at": "2026-12-23T15:16:53Z",
+    "display": "60467 PSA: Use 2FA 🔒 for your forum account",
+    "key": "forum:60467",
+    "metadata": {
+      "category_id": 3,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "psa-use-2fa-for-your-forum-account",
+      "title": "PSA: Use 2FA 🔒 for your forum account",
+      "topic_id": 60467
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60467,
+    "url": "https://forum.zcashcommunity.com/t/psa-use-2fa-for-your-forum-account/60467"
+  },
+  "schema": "zcash-fast-event/1"
+}
