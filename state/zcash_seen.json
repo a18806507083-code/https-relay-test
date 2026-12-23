@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-22T21:55:25Z",
+  "last_run_at": "2026-12-23T01:49:59Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-22T16:41:16Z",
+      "cutoff": "2026-12-22T21:25:25Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-22T16:41:16Z",
-      "matches": 4,
+      "cutoff": "2026-12-22T21:25:25Z",
+      "matches": 1,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-22T16:41:16Z",
-      "matches": 8,
+      "cutoff": "2026-12-22T21:25:25Z",
+      "matches": 12,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-22T16:41:16Z",
+      "cutoff": "2026-12-22T21:25:25Z",
       "matches": 0,
       "status": "PASS"
     }
@@ -17743,6 +17743,94 @@
       "first_seen_at": "2026-12-22T21:55:25Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1507791550": {
+      "created_at": "2026-12-22T22:00:22Z",
+      "display": "mrrishit909/bitcoin-market-share",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5494",
+      "first_seen_at": "2026-12-23T01:49:59Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507794125": {
+      "created_at": "2026-12-22T22:03:08Z",
+      "display": "rpinho/crypto-notes-audit",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5493",
+      "first_seen_at": "2026-12-23T01:49:59Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507832571": {
+      "created_at": "2026-12-22T22:47:00Z",
+      "display": "zkforgeOS/zec-units",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5492",
+      "first_seen_at": "2026-12-23T01:49:59Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507843948": {
+      "created_at": "2026-12-22T23:00:05Z",
+      "display": "zkforgeOS/zcash-pulse",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5491",
+      "first_seen_at": "2026-12-23T01:49:59Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507852066": {
+      "created_at": "2026-12-22T23:09:45Z",
+      "display": "zkforgeOS/zec-price-history",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5490",
+      "first_seen_at": "2026-12-23T01:49:59Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507863413": {
+      "created_at": "2026-12-22T23:24:05Z",
+      "display": "SgtMetz/zecpledge",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5489",
+      "first_seen_at": "2026-12-23T01:49:59Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507911561": {
+      "created_at": "2026-12-23T00:27:06Z",
+      "display": "ashleyotooligan/tachy",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5488",
+      "first_seen_at": "2026-12-23T01:49:59Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507923049": {
+      "created_at": "2026-12-23T00:42:01Z",
+      "display": "ConvergeStorekeeper/ihltat",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5487",
+      "first_seen_at": "2026-12-23T01:49:59Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507935571": {
+      "created_at": "2026-12-23T00:58:19Z",
+      "display": "francescopietrapertosa-sketch/book-of-dragons-test-v1",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5486",
+      "first_seen_at": "2026-12-23T01:49:59Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507945266": {
+      "created_at": "2026-12-23T01:10:48Z",
+      "display": "techfundoffice/qsc-private-payments",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5485",
+      "first_seen_at": "2026-12-23T01:49:59Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1507954049": {
+      "created_at": "2026-12-23T01:21:49Z",
+      "display": "jasonphillip/crypto-notes-reproduction",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5484",
+      "first_seen_at": "2026-12-23T01:49:59Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -19627,9 +19715,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-22T21:55:25Z",
-    "forum": "2026-12-22T21:55:25Z",
-    "github": "2026-12-22T21:55:25Z",
-    "zcg": "2026-12-22T21:55:25Z"
+    "fixed_orgs": "2026-12-23T01:49:59Z",
+    "forum": "2026-12-23T01:49:59Z",
+    "github": "2026-12-23T01:49:59Z",
+    "zcg": "2026-12-23T01:49:59Z"
   }
 }
