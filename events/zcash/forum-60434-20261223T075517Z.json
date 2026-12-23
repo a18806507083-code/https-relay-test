@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T07:11:18.837Z",
+    "detected_at": "2026-12-23T07:55:17Z",
+    "display": "60434 Apakah pihak Shopee ada WA",
+    "key": "forum:60434",
+    "metadata": {
+      "category_id": 23,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "apakah-pihak-shopee-ada-wa",
+      "title": "Apakah pihak Shopee ada WA",
+      "topic_id": 60434
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60434,
+    "url": "https://forum.zcashcommunity.com/t/apakah-pihak-shopee-ada-wa/60434"
+  },
+  "schema": "zcash-fast-event/1"
+}
