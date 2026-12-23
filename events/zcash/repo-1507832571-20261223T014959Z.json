@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T22:47:00Z",
+    "detected_at": "2026-12-23T01:49:59Z",
+    "display": "zkforgeOS/zec-units",
+    "key": "repo:1507832571",
+    "metadata": {
+      "description": "Convert between ZEC, millizec and zatoshis with exact integer arithmetic.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "zkforgeOS/zec-units",
+      "homepage": "https://zec-units.apps.zkforge.fun",
+      "pushed_at": "2026-12-22T22:47:19Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1507832571,
+    "url": "https://github.com/zkforgeOS/zec-units"
+  },
+  "schema": "zcash-fast-event/1"
+}
