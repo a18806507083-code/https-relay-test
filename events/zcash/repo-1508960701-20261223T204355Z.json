@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T16:52:21Z",
+    "detected_at": "2026-12-23T20:43:55Z",
+    "display": "cryppit/zcash-readiness",
+    "key": "repo:1508960701",
+    "metadata": {
+      "description": "Is your Zcash wallet ready? Source-checked readiness boards: Sapling exit, NU8, NU7. Keyless and read-only.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "cryppit/zcash-readiness",
+      "homepage": "https://cryppit.github.io/zcash-readiness/",
+      "pushed_at": "2026-12-23T17:19:56Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1508960701,
+    "url": "https://github.com/cryppit/zcash-readiness"
+  },
+  "schema": "zcash-fast-event/1"
+}
