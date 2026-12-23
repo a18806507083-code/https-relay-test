@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T22:00:22Z",
+    "detected_at": "2026-12-23T01:49:59Z",
+    "display": "mrrishit909/bitcoin-market-share",
+    "key": "repo:1507791550",
+    "metadata": {
+      "description": "How much of the tracked crypto market is Bitcoin? Month-end market values from the Coin Metrics community data, 2013 to 2026, cleaned of double counting; shares, concentration and a year of change, recomputed from the raw table",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "mrrishit909/bitcoin-market-share",
+      "homepage": null,
+      "pushed_at": "2026-12-22T22:00:28Z",
+      "tech_signals": [
+        "SDK/library",
+        "DeFi/asset",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1507791550,
+    "url": "https://github.com/mrrishit909/bitcoin-market-share"
+  },
+  "schema": "zcash-fast-event/1"
+}
