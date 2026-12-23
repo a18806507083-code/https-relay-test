@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T13:45:58Z",
+    "description": "Holder meetings for stock tokens on Robinhood Chain: signed ballots, one closing block, minutes anyone can re-check.",
+    "detected_at": "2026-12-23T15:16:14Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "floorvotes/floorvote",
+    "homepage": "https://floorvote.xyz",
+    "html_url": "https://github.com/floorvotes/floorvote",
+    "pushed_at": "2026-12-23T14:05:53Z",
+    "repo_id": 1508722046,
+    "score": 7,
+    "tech_signals": [
+      "RWA/stock",
+      "Launchpad",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
