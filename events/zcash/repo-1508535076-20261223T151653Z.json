@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T11:06:34Z",
+    "detected_at": "2026-12-23T15:16:53Z",
+    "display": "19seniman/zadi-automint",
+    "key": "repo:1508535076",
+    "metadata": {
+      "description": "Tampermonkey userscript: auto approve + mint ZADI (zadi-20.com) saat jendela queue terbuka",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "19seniman/zadi-automint",
+      "homepage": null,
+      "pushed_at": "2026-12-23T11:06:51Z",
+      "tech_signals": [
+        "SDK/library",
+        "application"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1508535076,
+    "url": "https://github.com/19seniman/zadi-automint"
+  },
+  "schema": "zcash-fast-event/1"
+}
