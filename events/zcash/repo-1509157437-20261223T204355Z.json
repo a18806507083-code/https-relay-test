@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T19:43:40Z",
+    "detected_at": "2026-12-23T20:43:55Z",
+    "display": "ysntrkc/breaksmith",
+    "key": "repo:1509157437",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "ysntrkc/breaksmith",
+      "homepage": null,
+      "pushed_at": "2026-12-23T20:40:39Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1509157437,
+    "url": "https://github.com/ysntrkc/breaksmith"
+  },
+  "schema": "zcash-fast-event/1"
+}
