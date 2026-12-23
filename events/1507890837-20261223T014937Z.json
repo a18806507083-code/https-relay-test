@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-22T23:59:47Z",
+    "description": "Robinhood Chain launcher on the TrenchyTools API: launch on pons, pools.trade, circus, Sushi or pools.fun and trade on the curve and Uniswap v4: bundled buyers on the snipe-tax exempt list, later buye \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+    "detected_at": "2026-12-23T01:49:37Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663"
+    ],
+    "full_name": "CrossProductionSense/lywuii",
+    "homepage": "https://194-242-56-10.sslip.io/m/gh",
+    "html_url": "https://github.com/CrossProductionSense/lywuii",
+    "pushed_at": "2026-12-23T00:00:04Z",
+    "repo_id": 1507890837,
+    "score": 12,
+    "tech_signals": [
+      "Uniswap",
+      "Agent/MCP",
+      "Launchpad",
+      "Derivatives",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
