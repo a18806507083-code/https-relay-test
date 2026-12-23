@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T20:00:20.604Z",
+    "detected_at": "2026-12-23T20:43:55Z",
+    "display": "60491 Research: Who Sees What When You Use a Zcash Wallet?",
+    "key": "forum:60491",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "research-who-sees-what-when-you-use-a-zcash-wallet",
+      "title": "Research: Who Sees What When You Use a Zcash Wallet?",
+      "topic_id": 60491
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60491,
+    "url": "https://forum.zcashcommunity.com/t/research-who-sees-what-when-you-use-a-zcash-wallet/60491"
+  },
+  "schema": "zcash-fast-event/1"
+}
