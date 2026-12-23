@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T01:10:48Z",
+    "detected_at": "2026-12-23T01:49:59Z",
+    "display": "techfundoffice/qsc-private-payments",
+    "key": "repo:1507945266",
+    "metadata": {
+      "description": "QSC mainnet post-quantum note pool (keccak256 commitments, Merkle tree, nullifiers; unaudited, ZK v2 in progress)",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "techfundoffice/qsc-private-payments",
+      "homepage": null,
+      "pushed_at": "2026-12-23T01:10:56Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1507945266,
+    "url": "https://github.com/techfundoffice/qsc-private-payments"
+  },
+  "schema": "zcash-fast-event/1"
+}
