@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T17:59:16Z",
+    "detected_at": "2026-12-23T20:43:55Z",
+    "display": "kakzob77/aibnbc20",
+    "key": "repo:1509041478",
+    "metadata": {
+      "description": "Aibnbc20 - AI inscriptions mined inside AI, on BNB Chain. Free mint.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "kakzob77/aibnbc20",
+      "homepage": null,
+      "pushed_at": "2026-12-23T18:18:31Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1509041478,
+    "url": "https://github.com/kakzob77/aibnbc20"
+  },
+  "schema": "zcash-fast-event/1"
+}
