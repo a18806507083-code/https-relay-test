@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T00:04:40Z",
+    "description": "XRAY - who is in profit, who is underwater and can they trade at all. Holder PnL terminal for Pons V2 on Robinhood Chain. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+    "detected_at": "2026-12-23T01:49:37Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "ConvergeStorekeeper/oetvfv",
+    "homepage": "https://194-242-56-10.sslip.io/m/gh",
+    "html_url": "https://github.com/ConvergeStorekeeper/oetvfv",
+    "pushed_at": "2026-12-23T00:05:58Z",
+    "repo_id": 1507894453,
+    "score": 8,
+    "tech_signals": [
+      "Hook",
+      "RWA/stock",
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
