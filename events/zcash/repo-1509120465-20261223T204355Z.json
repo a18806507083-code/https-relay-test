@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T19:09:11Z",
+    "detected_at": "2026-12-23T20:43:55Z",
+    "display": "tiznah/cryptography",
+    "key": "repo:1509120465",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "tiznah/cryptography",
+      "homepage": null,
+      "pushed_at": "2026-12-23T19:09:50Z",
+      "tech_signals": [
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1509120465,
+    "url": "https://github.com/tiznah/cryptography"
+  },
+  "schema": "zcash-fast-event/1"
+}
