@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T19:20:22Z",
+    "detected_at": "2026-12-23T20:43:55Z",
+    "display": "ZattleLabs/Zattle-Client",
+    "key": "repo:1509132682",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "ZattleLabs/Zattle-Client",
+      "homepage": null,
+      "pushed_at": "2026-12-23T20:41:09Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1509132682,
+    "url": "https://github.com/ZattleLabs/Zattle-Client"
+  },
+  "schema": "zcash-fast-event/1"
+}
