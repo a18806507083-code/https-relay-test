@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T14:33:45Z",
+    "detected_at": "2026-12-23T15:16:53Z",
+    "display": "dantelerario/cromia-online",
+    "key": "repo:1508783273",
+    "metadata": {
+      "description": "MMO sandbox isometrico cyberpunk da browser",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "dantelerario/cromia-online",
+      "homepage": null,
+      "pushed_at": "2026-12-23T14:35:02Z",
+      "tech_signals": [
+        "node/indexer",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1508783273,
+    "url": "https://github.com/dantelerario/cromia-online"
+  },
+  "schema": "zcash-fast-event/1"
+}
