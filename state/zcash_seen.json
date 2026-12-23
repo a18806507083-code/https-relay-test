@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-23T07:55:17Z",
+  "last_run_at": "2026-12-23T15:16:53Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-23T01:19:59Z",
+      "cutoff": "2026-12-23T07:25:17Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-23T01:19:59Z",
-      "matches": 14,
+      "cutoff": "2026-12-23T07:25:17Z",
+      "matches": 2,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-23T01:19:59Z",
-      "matches": 18,
+      "cutoff": "2026-12-23T07:25:17Z",
+      "matches": 12,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-23T01:19:59Z",
-      "matches": 1,
+      "cutoff": "2026-12-23T07:25:17Z",
+      "matches": 0,
       "status": "PASS"
     }
   },
@@ -5357,6 +5357,22 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5501",
       "first_seen_at": "2026-12-23T07:55:17Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60460": {
+      "created_at": "2026-12-23T12:24:27.928Z",
+      "display": "60460 Xgram — Swap Zcash (ZEC) and 590+ Cryptocurrencies | No Registration | Private Swaps",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5526",
+      "first_seen_at": "2026-12-23T15:16:53Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60467": {
+      "created_at": "2026-12-23T13:35:43.796Z",
+      "display": "60467 PSA: Use 2FA 🔒 for your forum account",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5521",
+      "first_seen_at": "2026-12-23T15:16:53Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -17919,6 +17935,86 @@
       "first_seen_at": "2026-12-23T07:55:17Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1508535076": {
+      "created_at": "2026-12-23T11:06:34Z",
+      "display": "19seniman/zadi-automint",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5528",
+      "first_seen_at": "2026-12-23T15:16:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1508551015": {
+      "created_at": "2026-12-23T11:20:45Z",
+      "display": "bighorndev/zforge",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5527",
+      "first_seen_at": "2026-12-23T15:16:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1508646252": {
+      "created_at": "2026-12-23T12:44:18Z",
+      "display": "jimb000o/protocol-rules-lean-pilot",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5525",
+      "first_seen_at": "2026-12-23T15:16:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1508663980": {
+      "created_at": "2026-12-23T12:59:13Z",
+      "display": "oneprooflabs/oneproof",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5524",
+      "first_seen_at": "2026-12-23T15:16:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1508671582": {
+      "created_at": "2026-12-23T13:05:31Z",
+      "display": "buzzlightyear163/shielded",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5523",
+      "first_seen_at": "2026-12-23T15:16:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1508703252": {
+      "created_at": "2026-12-23T13:31:08Z",
+      "display": "zclassic-cash/zcash-classic",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5522",
+      "first_seen_at": "2026-12-23T15:16:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1508776481": {
+      "created_at": "2026-12-23T14:28:26Z",
+      "display": "vergeseniorshack/tkbqaw",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5520",
+      "first_seen_at": "2026-12-23T15:16:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1508783273": {
+      "created_at": "2026-12-23T14:33:45Z",
+      "display": "dantelerario/cromia-online",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5519",
+      "first_seen_at": "2026-12-23T15:16:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1508791371": {
+      "created_at": "2026-12-23T14:39:47Z",
+      "display": "zheniaterehanew-ui/veil-intent",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5518",
+      "first_seen_at": "2026-12-23T15:16:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1508828110": {
+      "created_at": "2026-12-23T15:07:55Z",
+      "display": "Stebu21/Artheria",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5517",
+      "first_seen_at": "2026-12-23T15:16:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -19811,9 +19907,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-23T07:55:17Z",
-    "forum": "2026-12-23T07:55:17Z",
-    "github": "2026-12-23T07:55:17Z",
-    "zcg": "2026-12-23T07:55:17Z"
+    "fixed_orgs": "2026-12-23T15:16:53Z",
+    "forum": "2026-12-23T15:16:53Z",
+    "github": "2026-12-23T15:16:53Z",
+    "zcg": "2026-12-23T15:16:53Z"
   }
 }
