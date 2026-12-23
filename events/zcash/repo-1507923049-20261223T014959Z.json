@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T00:42:01Z",
+    "detected_at": "2026-12-23T01:49:59Z",
+    "display": "ConvergeStorekeeper/ihltat",
+    "key": "repo:1507923049",
+    "metadata": {
+      "description": "A crypto wallet you'll actually enjoy. · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "ConvergeStorekeeper/ihltat",
+      "homepage": "https://194-242-56-10.sslip.io/m/gh",
+      "pushed_at": "2026-12-23T00:44:30Z",
+      "tech_signals": [
+        "wallet/payment",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1507923049,
+    "url": "https://github.com/ConvergeStorekeeper/ihltat"
+  },
+  "schema": "zcash-fast-event/1"
+}
