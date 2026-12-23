@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T06:34:16Z",
+    "description": "A payments agent you can run yourself. A private AI decides, Veris checks your limits, and it pays only on allow.",
+    "detected_at": "2026-12-23T07:54:50Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "verisapp/starter-agent",
+    "homepage": null,
+    "html_url": "https://github.com/verisapp/starter-agent",
+    "pushed_at": "2026-12-23T06:38:46Z",
+    "repo_id": 1508228065,
+    "score": 5,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
