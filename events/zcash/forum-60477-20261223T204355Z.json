@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T17:05:20.183Z",
+    "detected_at": "2026-12-23T20:43:55Z",
+    "display": "60477 The Sapling pause poll: where we are, what is at stake, and what each choice stands for",
+    "key": "forum:60477",
+    "metadata": {
+      "category_id": 21,
+      "posters": [
+        "Original Poster",
+        "Recent Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "the-sapling-pause-poll-where-we-are-what-is-at-stake-and-what-each-choice-stands-for",
+      "title": "The Sapling pause poll: where we are, what is at stake, and what each choice stands for",
+      "topic_id": 60477
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60477,
+    "url": "https://forum.zcashcommunity.com/t/the-sapling-pause-poll-where-we-are-what-is-at-stake-and-what-each-choice-stands-for/60477"
+  },
+  "schema": "zcash-fast-event/1"
+}
