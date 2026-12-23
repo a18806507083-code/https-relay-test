@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-23T15:16:53Z",
+  "last_run_at": "2026-12-23T20:43:55Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-23T07:25:17Z",
+      "cutoff": "2026-12-23T14:46:53Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-23T07:25:17Z",
-      "matches": 2,
+      "cutoff": "2026-12-23T14:46:53Z",
+      "matches": 5,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-23T07:25:17Z",
-      "matches": 12,
+      "cutoff": "2026-12-23T14:46:53Z",
+      "matches": 9,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-23T07:25:17Z",
-      "matches": 0,
+      "cutoff": "2026-12-23T14:46:53Z",
+      "matches": 1,
       "status": "PASS"
     }
   },
@@ -5373,6 +5373,46 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5521",
       "first_seen_at": "2026-12-23T15:16:53Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60477": {
+      "created_at": "2026-12-23T17:05:20.183Z",
+      "display": "60477 The Sapling pause poll: where we are, what is at stake, and what each choice stands for",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5538",
+      "first_seen_at": "2026-12-23T20:43:55Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60479": {
+      "created_at": "2026-12-23T17:39:17.019Z",
+      "display": "60479 FROST on Zcash: Stop New Deployments and Move Funds Out of FROST Multisigs",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5537",
+      "first_seen_at": "2026-12-23T20:43:55Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60482": {
+      "created_at": "2026-12-23T18:01:55.121Z",
+      "display": "60482 Zcash Community Activation Kit",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5535",
+      "first_seen_at": "2026-12-23T20:43:55Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60491": {
+      "created_at": "2026-12-23T20:00:20.604Z",
+      "display": "60491 Research: Who Sees What When You Use a Zcash Wallet?",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5531",
+      "first_seen_at": "2026-12-23T20:43:55Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60495": {
+      "created_at": "2026-12-23T20:31:10.701Z",
+      "display": "60495 Grant Application - AXELVIQ: Manual verification of 30 unresolved ZecHub links",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5529",
+      "first_seen_at": "2026-12-23T20:43:55Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -18015,6 +18055,54 @@
       "first_seen_at": "2026-12-23T15:16:53Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1508956229": {
+      "created_at": "2026-12-23T16:48:43Z",
+      "display": "Piska-Kiska/zec-swap-bnb",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5540",
+      "first_seen_at": "2026-12-23T20:43:55Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1508960701": {
+      "created_at": "2026-12-23T16:52:21Z",
+      "display": "cryppit/zcash-readiness",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5539",
+      "first_seen_at": "2026-12-23T20:43:55Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1509041478": {
+      "created_at": "2026-12-23T17:59:16Z",
+      "display": "kakzob77/aibnbc20",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5536",
+      "first_seen_at": "2026-12-23T20:43:55Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1509120465": {
+      "created_at": "2026-12-23T19:09:11Z",
+      "display": "tiznah/cryptography",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5534",
+      "first_seen_at": "2026-12-23T20:43:55Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1509132682": {
+      "created_at": "2026-12-23T19:20:22Z",
+      "display": "ZattleLabs/Zattle-Client",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5533",
+      "first_seen_at": "2026-12-23T20:43:55Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1509157437": {
+      "created_at": "2026-12-23T19:43:40Z",
+      "display": "ysntrkc/breaksmith",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5532",
+      "first_seen_at": "2026-12-23T20:43:55Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -19902,14 +19990,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5508",
       "first_seen_at": "2026-12-23T07:55:17Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7227008539": {
+      "created_at": "2026-12-23T20:14:34Z",
+      "display": "#692 Grant Application - AXELVIQ: Manual verification of 30 unresolved ZecHub links",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5530",
+      "first_seen_at": "2026-12-23T20:43:55Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-23T15:16:53Z",
-    "forum": "2026-12-23T15:16:53Z",
-    "github": "2026-12-23T15:16:53Z",
-    "zcg": "2026-12-23T15:16:53Z"
+    "fixed_orgs": "2026-12-23T20:43:55Z",
+    "forum": "2026-12-23T20:43:55Z",
+    "github": "2026-12-23T20:43:55Z",
+    "zcg": "2026-12-23T20:43:55Z"
   }
 }
