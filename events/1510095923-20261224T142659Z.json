@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T12:33:32Z",
+    "description": "Documentation for the existing chain contracts behind GLANCARA minutes. Read-only, no deployment.",
+    "detected_at": "2026-12-24T14:26:59Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663"
+    ],
+    "full_name": "glancaralabs/glancara-contracts",
+    "homepage": "https://glancara.xyz",
+    "html_url": "https://github.com/glancaralabs/glancara-contracts",
+    "pushed_at": "2026-12-24T12:39:21Z",
+    "repo_id": 1510095923,
+    "score": 8,
+    "tech_signals": [
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
