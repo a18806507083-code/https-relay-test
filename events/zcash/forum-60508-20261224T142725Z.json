@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T11:44:31.656Z",
+    "detected_at": "2026-12-24T14:27:25Z",
+    "display": "60508 Grant Application - ZecBelajar: Bahasa Indonesia Shielded Zcash Onboarding Kit",
+    "key": "forum:60508",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-zecbelajar-bahasa-indonesia-shielded-zcash-onboarding-kit",
+      "title": "Grant Application - ZecBelajar: Bahasa Indonesia Shielded Zcash Onboarding Kit",
+      "topic_id": 60508
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60508,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-zecbelajar-bahasa-indonesia-shielded-zcash-onboarding-kit/60508"
+  },
+  "schema": "zcash-fast-event/1"
+}
