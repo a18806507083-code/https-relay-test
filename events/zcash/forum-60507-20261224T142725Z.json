@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T11:04:59.510Z",
+    "detected_at": "2026-12-24T14:27:25Z",
+    "display": "60507 [Grant Application] Zigs — Open-source post-quantum multisig for Zcash",
+    "key": "forum:60507",
+    "metadata": {
+      "category_id": 33,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-zigs-open-source-post-quantum-multisig-for-zcash",
+      "title": "[Grant Application] Zigs — Open-source post-quantum multisig for Zcash",
+      "topic_id": 60507
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60507,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-zigs-open-source-post-quantum-multisig-for-zcash/60507"
+  },
+  "schema": "zcash-fast-event/1"
+}
