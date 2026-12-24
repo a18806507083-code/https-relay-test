@@ -2551,9 +2551,9 @@
       "claims_fingerprint": "950877e4d3ccaed739cbd14464d160020316d098e5203860294f620614f91561",
       "verified_fingerprint": "950877e4d3ccaed739cbd14464d160020316d098e5203860294f620614f91561",
       "failed_fingerprints": {
-        "25fd33d279ef1d1d74581ca852cc71ee5c659c7158e3d3a071a769e055fc4f99": 1
+        "25fd33d279ef1d1d74581ca852cc71ee5c659c7158e3d3a071a769e055fc4f99": 2
       },
-      "last_verify_error": "Error: Access denied by policy settings (Request ID: 1C70:3DDF85:8183C29:8823C07:6B2D5A12)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+      "last_verify_error": "Error: Access denied by policy settings (Request ID: 8422:18EAAC:4D4B20F:544C35D:6B2DA263)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
     },
     "repo:nirholas/quiver": {
       "source": "repo",
@@ -12123,6 +12123,6 @@
     "zcg:5494790128: HTTP Error 404: Not Found: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/issues/issues#get-an-issue\",\"status\":\"404\"}"
   ],
   "last_verify_errors": [
-    "repo:heirlabs/famcash-contracts: Error: Access denied by policy settings (Request ID: 1C70:3DDF85:8183C29:8823C07:6B2D5A12)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+    "repo:heirlabs/famcash-contracts: Error: Access denied by policy settings (Request ID: 8422:18EAAC:4D4B20F:544C35D:6B2DA263)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
   ]
 }
