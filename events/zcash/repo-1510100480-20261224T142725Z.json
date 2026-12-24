@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T12:37:50Z",
+    "detected_at": "2026-12-24T14:27:25Z",
+    "display": "wakhidpangestu/payung-zec",
+    "key": "repo:1510100480",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "wakhidpangestu/payung-zec",
+      "homepage": "https://payung-zec.vercel.app",
+      "pushed_at": "2026-12-24T14:09:07Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1510100480,
+    "url": "https://github.com/wakhidpangestu/payung-zec"
+  },
+  "schema": "zcash-fast-event/1"
+}
