@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T18:18:07Z",
+    "description": "A lending market for tokenized stocks that waits for the opening print.",
+    "detected_at": "2026-12-24T20:05:31Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "sunhalthq/sunhalthq",
+    "homepage": null,
+    "html_url": "https://github.com/sunhalthq/sunhalthq",
+    "pushed_at": "2026-12-24T18:18:25Z",
+    "repo_id": 1510481429,
+    "score": 8,
+    "tech_signals": [
+      "RWA/stock",
+      "Oracle",
+      "Lending/Vault",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
