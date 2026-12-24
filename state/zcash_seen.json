@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-24T14:27:25Z",
+  "last_run_at": "2026-12-24T20:05:48Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-24T06:19:14Z",
+      "cutoff": "2026-12-24T13:57:25Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-24T06:19:14Z",
-      "matches": 2,
+      "cutoff": "2026-12-24T13:57:25Z",
+      "matches": 1,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-24T06:19:14Z",
-      "matches": 14,
+      "cutoff": "2026-12-24T13:57:25Z",
+      "matches": 13,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-24T06:19:14Z",
-      "matches": 1,
+      "cutoff": "2026-12-24T13:57:25Z",
+      "matches": 0,
       "status": "PASS"
     }
   },
@@ -5437,6 +5437,14 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5571",
       "first_seen_at": "2026-12-24T14:27:25Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60512": {
+      "created_at": "2026-12-24T16:03:58.297Z",
+      "display": "60512 Merry Zmas from the Noir team 🎄",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5582",
+      "first_seen_at": "2026-12-24T20:05:48Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -18295,6 +18303,78 @@
       "first_seen_at": "2026-12-24T14:27:25Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1510261947": {
+      "created_at": "2026-12-24T14:58:14Z",
+      "display": "almeki/ZwissKnife",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5587",
+      "first_seen_at": "2026-12-24T20:05:48Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1510270411": {
+      "created_at": "2026-12-24T15:05:37Z",
+      "display": "amaduesCS/shadeintent-near-bsc",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5586",
+      "first_seen_at": "2026-12-24T20:05:48Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1510283729": {
+      "created_at": "2026-12-24T15:17:27Z",
+      "display": "JEM31092010/northlink-africa",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5585",
+      "first_seen_at": "2026-12-24T20:05:48Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1510291967": {
+      "created_at": "2026-12-24T15:24:34Z",
+      "display": "230xl2/Zec-Client",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5584",
+      "first_seen_at": "2026-12-24T20:05:48Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1510331999": {
+      "created_at": "2026-12-24T15:59:17Z",
+      "display": "nobosslab/mailslot",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5583",
+      "first_seen_at": "2026-12-24T20:05:48Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1510403146": {
+      "created_at": "2026-12-24T17:02:52Z",
+      "display": "ghostzzz-prog/d1-touch",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5581",
+      "first_seen_at": "2026-12-24T20:05:48Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1510536627": {
+      "created_at": "2026-12-24T19:16:35Z",
+      "display": "gugolavtxa20-coder/MyRazWallet",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5580",
+      "first_seen_at": "2026-12-24T20:05:48Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1510562398": {
+      "created_at": "2026-12-24T19:45:08Z",
+      "display": "madii506/l2p",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5579",
+      "first_seen_at": "2026-12-24T20:05:48Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1510566008": {
+      "created_at": "2026-12-24T19:49:18Z",
+      "display": "erdemasik001/zecexit",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5578",
+      "first_seen_at": "2026-12-24T20:05:48Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -20203,9 +20283,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-24T14:27:25Z",
-    "forum": "2026-12-24T14:27:25Z",
-    "github": "2026-12-24T14:27:25Z",
-    "zcg": "2026-12-24T14:27:25Z"
+    "fixed_orgs": "2026-12-24T20:05:48Z",
+    "forum": "2026-12-24T20:05:48Z",
+    "github": "2026-12-24T20:05:48Z",
+    "zcg": "2026-12-24T20:05:48Z"
   }
 }
