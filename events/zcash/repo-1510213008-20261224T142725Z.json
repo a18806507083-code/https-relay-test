@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T14:16:51Z",
+    "detected_at": "2026-12-24T14:27:25Z",
+    "display": "PalomarArchive/sorukumar--ec-pairings-miller-lean--0a048a3a28fe",
+    "key": "repo:1510213008",
+    "metadata": {
+      "description": "Palomar archive copy of sorukumar/ec-pairings-miller-lean (preserved commits only)",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "PalomarArchive/sorukumar--ec-pairings-miller-lean--0a048a3a28fe",
+      "homepage": null,
+      "pushed_at": "2026-12-24T14:20:43Z",
+      "tech_signals": [
+        "SDK/library",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1510213008,
+    "url": "https://github.com/PalomarArchive/sorukumar--ec-pairings-miller-lean--0a048a3a28fe"
+  },
+  "schema": "zcash-fast-event/1"
+}
