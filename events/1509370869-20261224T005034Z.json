@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-23T23:36:03Z",
+    "description": "Oracle-free staking and lending engine for BlazePhoenix. Fixed 8-year emission of 90M per contract: a linear base plus a bonus that halves every two years (biennial halving). Solvency checked on-chain \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+    "detected_at": "2026-12-24T00:50:34Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "UltraNecromancer/zyymnm",
+    "homepage": "https://194-242-56-10.sslip.io/m/gh",
+    "html_url": "https://github.com/UltraNecromancer/zyymnm",
+    "pushed_at": "2026-12-23T23:36:12Z",
+    "repo_id": 1509370869,
+    "score": 8,
+    "tech_signals": [
+      "Oracle",
+      "Lending/Vault",
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
