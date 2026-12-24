@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T01:59:07Z",
+    "detected_at": "2026-12-24T06:49:14Z",
+    "display": "chenyiheng162-byte/zcash-shielded-news-49-es",
+    "key": "repo:1509480179",
+    "metadata": {
+      "description": "Traducción al español de Zcash Shielded News 49",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "chenyiheng162-byte/zcash-shielded-news-49-es",
+      "homepage": null,
+      "pushed_at": "2026-12-24T01:59:12Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1509480179,
+    "url": "https://github.com/chenyiheng162-byte/zcash-shielded-news-49-es"
+  },
+  "schema": "zcash-fast-event/1"
+}
