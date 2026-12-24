@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T06:05:16Z",
+    "description": "Live tracker for AI inscription / MCP mints (AIRC-20, agentc-20, SNTC-20, fuck-20, MWUSE-20, ZADI-20) \u2014 minted vs supply, mint open or sold out.",
+    "detected_at": "2026-12-24T06:48:56Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "ibulhoho/ai-inscription-tracker",
+    "homepage": null,
+    "html_url": "https://github.com/ibulhoho/ai-inscription-tracker",
+    "pushed_at": "2026-12-24T06:05:43Z",
+    "repo_id": 1509689458,
+    "score": 6,
+    "tech_signals": [
+      "Agent/MCP",
+      "Bridge"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
