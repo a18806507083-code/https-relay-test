@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T19:49:18Z",
+    "detected_at": "2026-12-24T20:05:48Z",
+    "display": "erdemasik001/zecexit",
+    "key": "repo:1510566008",
+    "metadata": {
+      "description": "Selective-disclosure exits from shielded Zcash to BNB Chain (work in progress)",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "erdemasik001/zecexit",
+      "homepage": null,
+      "pushed_at": "2026-12-24T19:49:32Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1510566008,
+    "url": "https://github.com/erdemasik001/zecexit"
+  },
+  "schema": "zcash-fast-event/1"
+}
