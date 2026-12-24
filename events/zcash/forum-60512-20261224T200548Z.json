@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T16:03:58.297Z",
+    "detected_at": "2026-12-24T20:05:48Z",
+    "display": "60512 Merry Zmas from the Noir team 🎄",
+    "key": "forum:60512",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "merry-zmas-from-the-noir-team",
+      "title": "Merry Zmas from the Noir team 🎄",
+      "topic_id": 60512
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60512,
+    "url": "https://forum.zcashcommunity.com/t/merry-zmas-from-the-noir-team/60512"
+  },
+  "schema": "zcash-fast-event/1"
+}
