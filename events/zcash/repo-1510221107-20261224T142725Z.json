@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T14:23:52Z",
+    "detected_at": "2026-12-24T14:27:25Z",
+    "display": "spells-gg/arcana-del-villaggio-beta",
+    "key": "repo:1510221107",
+    "metadata": {
+      "description": "Arcana Beta: gioco 3D di magia nel browser con modalita storia",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "spells-gg/arcana-del-villaggio-beta",
+      "homepage": "https://spells-gg.github.io/arcana-del-villaggio-beta/",
+      "pushed_at": "2026-12-24T14:23:58Z",
+      "tech_signals": [
+        "node/indexer",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1510221107,
+    "url": "https://github.com/spells-gg/arcana-del-villaggio-beta"
+  },
+  "schema": "zcash-fast-event/1"
+}
