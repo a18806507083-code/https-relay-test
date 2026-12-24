@@ -4973,9 +4973,9 @@
       "failed_fingerprints": {
         "f67c734786b426f33abcdf2586b4c848542c39d4a462b4624752869e28a7ef0d": 3,
         "fcecc6f94192d855ba6bdae28839d4d755d11c69a1435b1e267a1e9f0c53cab8": 3,
-        "6992fb31b6460fb066c3716632882d52f04d4e0ea1fc27c8ea5a5bc721eec388": 1
+        "6992fb31b6460fb066c3716632882d52f04d4e0ea1fc27c8ea5a5bc721eec388": 2
       },
-      "last_verify_error": "Error: Access denied by policy settings (Request ID: 084D:33B08E:4CD9F68:5029364:6B2C4442)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+      "last_verify_error": "Error: Access denied by policy settings (Request ID: 1400:1FF1:AD3A5DD:B474D85:6B2C85E1)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
     },
     "repo:nativ3ai/robinhood-terminal": {
       "source": "repo",
@@ -12119,6 +12119,6 @@
     "zcg:5494790128: HTTP Error 404: Not Found: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/issues/issues#get-an-issue\",\"status\":\"404\"}"
   ],
   "last_verify_errors": [
-    "repo:boyfromcave/ycash-dd: Error: Access denied by policy settings (Request ID: 084D:33B08E:4CD9F68:5029364:6B2C4442)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+    "repo:boyfromcave/ycash-dd: Error: Access denied by policy settings (Request ID: 1400:1FF1:AD3A5DD:B474D85:6B2C85E1)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
   ]
 }
