@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T05:17:48Z",
+    "detected_at": "2026-12-24T06:49:14Z",
+    "display": "NRGdigital/nrg-asic-proxy",
+    "key": "repo:1509645714",
+    "metadata": {
+      "description": "Pure-Go Stratum V1->V2 & ZIP-301 ASIC proxy for Bitcoin (SHA-256d) and Zcash (Equihash 200,9) with LAN Web UI, pool splitting, and opt-in benchmark telemetry",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "NRGdigital/nrg-asic-proxy",
+      "homepage": null,
+      "pushed_at": "2026-12-24T05:30:47Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1509645714,
+    "url": "https://github.com/NRGdigital/nrg-asic-proxy"
+  },
+  "schema": "zcash-fast-event/1"
+}
