@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T13:33:36Z",
+    "description": "LangGraph starter integration for Memoria signed agent memory \u2014 two-session counterpart-memory demo agent with offline receipt verification",
+    "detected_at": "2026-12-24T14:26:59Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "thisyearnofear/mettle-memoria",
+    "homepage": null,
+    "html_url": "https://github.com/thisyearnofear/mettle-memoria",
+    "pushed_at": "2026-12-24T14:22:06Z",
+    "repo_id": 1510163049,
+    "score": 5,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
