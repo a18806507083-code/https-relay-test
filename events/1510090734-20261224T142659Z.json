@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T12:28:42Z",
+    "description": "Post quantum ERC 4337 smart wallet secured by hash based signatures \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+    "detected_at": "2026-12-24T14:26:59Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH Blockscout"
+    ],
+    "full_name": "huntersenseirope/krnfuh",
+    "homepage": "https://194-242-56-10.sslip.io/m/gh",
+    "html_url": "https://github.com/huntersenseirope/krnfuh",
+    "pushed_at": "2026-12-24T12:28:49Z",
+    "repo_id": 1510090734,
+    "score": 8,
+    "tech_signals": [
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
