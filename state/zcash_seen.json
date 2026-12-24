@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-24T06:49:14Z",
+  "last_run_at": "2026-12-24T14:27:25Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-24T00:20:53Z",
+      "cutoff": "2026-12-24T06:19:14Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-24T00:20:53Z",
-      "matches": 1,
+      "cutoff": "2026-12-24T06:19:14Z",
+      "matches": 2,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-24T00:20:53Z",
-      "matches": 8,
+      "cutoff": "2026-12-24T06:19:14Z",
+      "matches": 14,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-24T00:20:53Z",
-      "matches": 0,
+      "cutoff": "2026-12-24T06:19:14Z",
+      "matches": 1,
       "status": "PASS"
     }
   },
@@ -5421,6 +5421,22 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5556",
       "first_seen_at": "2026-12-24T06:49:14Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60507": {
+      "created_at": "2026-12-24T11:04:59.510Z",
+      "display": "60507 [Grant Application] Zigs — Open-source post-quantum multisig for Zcash",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5572",
+      "first_seen_at": "2026-12-24T14:27:25Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60508": {
+      "created_at": "2026-12-24T11:44:31.656Z",
+      "display": "60508 Grant Application - ZecBelajar: Bahasa Indonesia Shielded Zcash Onboarding Kit",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5571",
+      "first_seen_at": "2026-12-24T14:27:25Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -18207,6 +18223,78 @@
       "first_seen_at": "2026-12-24T06:49:14Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1509992824": {
+      "created_at": "2026-12-24T10:55:44Z",
+      "display": "cryppit/zcash-canary",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5575",
+      "first_seen_at": "2026-12-24T14:27:25Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1509997502": {
+      "created_at": "2026-12-24T11:00:15Z",
+      "display": "ikebana-labs/ikebana",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5574",
+      "first_seen_at": "2026-12-24T14:27:25Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1510060675": {
+      "created_at": "2026-12-24T12:00:31Z",
+      "display": "Zlaudecode/zlaude",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5570",
+      "first_seen_at": "2026-12-24T14:27:25Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1510089967": {
+      "created_at": "2026-12-24T12:27:59Z",
+      "display": "cryppit/cryppit.github.io",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5569",
+      "first_seen_at": "2026-12-24T14:27:25Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1510100480": {
+      "created_at": "2026-12-24T12:37:50Z",
+      "display": "wakhidpangestu/payung-zec",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5568",
+      "first_seen_at": "2026-12-24T14:27:25Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1510194475": {
+      "created_at": "2026-12-24T14:00:26Z",
+      "display": "chenyiheng162-byte/tearoff",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5567",
+      "first_seen_at": "2026-12-24T14:27:25Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1510201595": {
+      "created_at": "2026-12-24T14:06:43Z",
+      "display": "agntn/signatures",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5566",
+      "first_seen_at": "2026-12-24T14:27:25Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1510213008": {
+      "created_at": "2026-12-24T14:16:51Z",
+      "display": "PalomarArchive/sorukumar--ec-pairings-miller-lean--0a048a3a28fe",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5565",
+      "first_seen_at": "2026-12-24T14:27:25Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1510221107": {
+      "created_at": "2026-12-24T14:23:52Z",
+      "display": "spells-gg/arcana-del-villaggio-beta",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5564",
+      "first_seen_at": "2026-12-24T14:27:25Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -20102,14 +20190,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5530",
       "first_seen_at": "2026-12-23T20:43:55Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7244144292": {
+      "created_at": "2026-12-24T11:03:38Z",
+      "display": "#694 Grant Application - Zigs Open-Source Post-Quantum Multisig for Zcash",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5573",
+      "first_seen_at": "2026-12-24T14:27:25Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-24T06:49:14Z",
-    "forum": "2026-12-24T06:49:14Z",
-    "github": "2026-12-24T06:49:14Z",
-    "zcg": "2026-12-24T06:49:14Z"
+    "fixed_orgs": "2026-12-24T14:27:25Z",
+    "forum": "2026-12-24T14:27:25Z",
+    "github": "2026-12-24T14:27:25Z",
+    "zcg": "2026-12-24T14:27:25Z"
   }
 }
