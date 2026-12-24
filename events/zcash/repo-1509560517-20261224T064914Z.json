@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T03:36:56Z",
+    "detected_at": "2026-12-24T06:49:14Z",
+    "display": "UltraNecromancer/xnxjha",
+    "key": "repo:1509560517",
+    "metadata": {
+      "description": "An AI crypto wallet for Mac and Windows: say what you want done with your crypto, see the move as cards, confirm with Touch ID or Windows Hello. · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "UltraNecromancer/xnxjha",
+      "homepage": "https://194-242-56-10.sslip.io/m/gh",
+      "pushed_at": "2026-12-24T03:37:14Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1509560517,
+    "url": "https://github.com/UltraNecromancer/xnxjha"
+  },
+  "schema": "zcash-fast-event/1"
+}
