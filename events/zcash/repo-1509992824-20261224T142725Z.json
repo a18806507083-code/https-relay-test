@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T10:55:44Z",
+    "detected_at": "2026-12-24T14:27:25Z",
+    "display": "cryppit/zcash-canary",
+    "key": "repo:1509992824",
+    "metadata": {
+      "description": "Smoke alarms for Zcash signers: every new block and the mempool, checked through public lightwalletd for Bonsai's ZIP 274 signer rules. Keyless and read-only.",
+      "direct_signals": [
+        "Zcash",
+        "node/indexer"
+      ],
+      "full_name": "cryppit/zcash-canary",
+      "homepage": "https://cryppit.github.io/zcash-canary/",
+      "pushed_at": "2026-12-24T10:57:55Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1509992824,
+    "url": "https://github.com/cryppit/zcash-canary"
+  },
+  "schema": "zcash-fast-event/1"
+}
