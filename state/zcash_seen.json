@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-24T00:50:53Z",
+  "last_run_at": "2026-12-24T06:49:14Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-23T20:13:55Z",
+      "cutoff": "2026-12-24T00:20:53Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-23T20:13:55Z",
+      "cutoff": "2026-12-24T00:20:53Z",
       "matches": 1,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-23T20:13:55Z",
-      "matches": 5,
+      "cutoff": "2026-12-24T00:20:53Z",
+      "matches": 8,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-23T20:13:55Z",
-      "matches": 1,
+      "cutoff": "2026-12-24T00:20:53Z",
+      "matches": 0,
       "status": "PASS"
     }
   },
@@ -5413,6 +5413,14 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5529",
       "first_seen_at": "2026-12-23T20:43:55Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60500": {
+      "created_at": "2026-12-24T02:26:31.873Z",
+      "display": "60500 Grant Application - Zcash Shielded Starter Kit for Indonesia",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5556",
+      "first_seen_at": "2026-12-24T06:49:14Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -18143,6 +18151,62 @@
       "first_seen_at": "2026-12-24T00:50:53Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1509442915": {
+      "created_at": "2026-12-24T01:12:03Z",
+      "display": "dberger111/zeczo-claude",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5559",
+      "first_seen_at": "2026-12-24T06:49:14Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1509480076": {
+      "created_at": "2026-12-24T01:59:00Z",
+      "display": "chenyiheng162-byte/zcash-vizor-carousel-es",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5558",
+      "first_seen_at": "2026-12-24T06:49:14Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1509480179": {
+      "created_at": "2026-12-24T01:59:07Z",
+      "display": "chenyiheng162-byte/zcash-shielded-news-49-es",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5557",
+      "first_seen_at": "2026-12-24T06:49:14Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1509560517": {
+      "created_at": "2026-12-24T03:36:56Z",
+      "display": "UltraNecromancer/xnxjha",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5555",
+      "first_seen_at": "2026-12-24T06:49:14Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1509569688": {
+      "created_at": "2026-12-24T03:48:14Z",
+      "display": "vergeseniorshack/rebrrr",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5554",
+      "first_seen_at": "2026-12-24T06:49:14Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1509645714": {
+      "created_at": "2026-12-24T05:17:48Z",
+      "display": "NRGdigital/nrg-asic-proxy",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5553",
+      "first_seen_at": "2026-12-24T06:49:14Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1509689458": {
+      "created_at": "2026-12-24T06:05:16Z",
+      "display": "ibulhoho/ai-inscription-tracker",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5552",
+      "first_seen_at": "2026-12-24T06:49:14Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -20043,9 +20107,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-24T00:50:53Z",
-    "forum": "2026-12-24T00:50:53Z",
-    "github": "2026-12-24T00:50:53Z",
-    "zcg": "2026-12-24T00:50:53Z"
+    "fixed_orgs": "2026-12-24T06:49:14Z",
+    "forum": "2026-12-24T06:49:14Z",
+    "github": "2026-12-24T06:49:14Z",
+    "zcg": "2026-12-24T06:49:14Z"
   }
 }
