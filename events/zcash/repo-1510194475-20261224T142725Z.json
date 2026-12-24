@@ -1,0 +1,33 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T14:00:26Z",
+    "detected_at": "2026-12-24T14:27:25Z",
+    "display": "chenyiheng162-byte/tearoff",
+    "key": "repo:1510194475",
+    "metadata": {
+      "description": "Shielded ZEC payments reimbursed on BNB Chain from a one-output receipt",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "librustzcash",
+        "node/indexer"
+      ],
+      "full_name": "chenyiheng162-byte/tearoff",
+      "homepage": null,
+      "pushed_at": "2026-12-24T14:06:17Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1510194475,
+    "url": "https://github.com/chenyiheng162-byte/tearoff"
+  },
+  "schema": "zcash-fast-event/1"
+}
