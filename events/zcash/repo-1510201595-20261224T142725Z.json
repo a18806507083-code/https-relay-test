@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T14:06:43Z",
+    "detected_at": "2026-12-24T14:27:25Z",
+    "display": "agntn/signatures",
+    "key": "repo:1510201595",
+    "metadata": {
+      "description": "Sign and verify messages in the format each wallet writes: Bitcoin signmessage and BIP322, EIP-191, EIP-712, OpenPGP and the Ed25519 chains",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "agntn/signatures",
+      "homepage": null,
+      "pushed_at": "2026-12-24T14:25:47Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1510201595,
+    "url": "https://github.com/agntn/signatures"
+  },
+  "schema": "zcash-fast-event/1"
+}
