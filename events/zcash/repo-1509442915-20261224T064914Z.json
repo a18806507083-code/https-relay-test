@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T01:12:03Z",
+    "detected_at": "2026-12-24T06:49:14Z",
+    "display": "dberger111/zeczo-claude",
+    "key": "repo:1509442915",
+    "metadata": {
+      "description": "ZECZO for Claude: ask Claude to draft private Zcash payments, split bills and request money. You, not Claude, control every send.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "dberger111/zeczo-claude",
+      "homepage": null,
+      "pushed_at": "2026-12-24T02:47:47Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "application"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1509442915,
+    "url": "https://github.com/dberger111/zeczo-claude"
+  },
+  "schema": "zcash-fast-event/1"
+}
