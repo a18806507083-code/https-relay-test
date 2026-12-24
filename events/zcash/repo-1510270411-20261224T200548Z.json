@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T15:05:37Z",
+    "detected_at": "2026-12-24T20:05:48Z",
+    "display": "amaduesCS/shadeintent-near-bsc",
+    "key": "repo:1510270411",
+    "metadata": {
+      "description": "ShadeIntent: Confidential Cross-Chain AI Agent Treasury & NEP-413 Stealth-Split Intent Router for NEAR Intents x BNB Smart Chain",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "amaduesCS/shadeintent-near-bsc",
+      "homepage": null,
+      "pushed_at": "2026-12-24T15:05:46Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1510270411,
+    "url": "https://github.com/amaduesCS/shadeintent-near-bsc"
+  },
+  "schema": "zcash-fast-event/1"
+}
