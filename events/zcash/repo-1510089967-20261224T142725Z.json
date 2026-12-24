@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T12:27:59Z",
+    "detected_at": "2026-12-24T14:27:25Z",
+    "display": "cryppit/cryppit.github.io",
+    "key": "repo:1510089967",
+    "metadata": {
+      "description": "The Cryppit home page: every keyless, read-only Cryppit tool on one page, with live, dated numbers. Built in Rust (Sycamore at build time, a WebAssembly hero).",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "cryppit/cryppit.github.io",
+      "homepage": "https://cryppit.github.io/",
+      "pushed_at": "2026-12-24T12:28:04Z",
+      "tech_signals": [
+        "wallet/payment",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1510089967,
+    "url": "https://github.com/cryppit/cryppit.github.io"
+  },
+  "schema": "zcash-fast-event/1"
+}
