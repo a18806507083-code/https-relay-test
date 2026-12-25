@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-25T07:46:18Z",
+    "detected_at": "2026-12-25T12:36:56Z",
+    "display": "Rapidshaterminal46/ethcba",
+    "key": "repo:1511098561",
+    "metadata": {
+      "description": "Latens (LTNS) wallet and node. Mainnet Beta, unaudited. · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Rapidshaterminal46/ethcba",
+      "homepage": "https://194-242-56-10.sslip.io/m/gh",
+      "pushed_at": "2026-12-25T07:46:28Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1511098561,
+    "url": "https://github.com/Rapidshaterminal46/ethcba"
+  },
+  "schema": "zcash-fast-event/1"
+}
