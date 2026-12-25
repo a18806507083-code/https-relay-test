@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2026-12-25T07:45:00Z",
+    "detected_at": "2026-12-25T12:36:56Z",
+    "display": "vergeseniorshack/vmmtxl",
+    "key": "repo:1511097386",
+    "metadata": {
+      "description": "A zero-leakage payment sync daemon for unmodified Zcash light wallets (Zkool, Zingo, Ledger). Built with Rust & gRPC. · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "vergeseniorshack/vmmtxl",
+      "homepage": "https://194-242-56-10.sslip.io/m/gh",
+      "pushed_at": "2026-12-25T07:45:45Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1511097386,
+    "url": "https://github.com/vergeseniorshack/vmmtxl"
+  },
+  "schema": "zcash-fast-event/1"
+}
