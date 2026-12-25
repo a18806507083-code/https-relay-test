@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-25T22:43:35Z",
+    "description": "Test-network marketplace for reserving idle GPU time, on Base Sepolia and Robinhood Chain Testnet",
+    "detected_at": "2026-12-25T23:15:35Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet 46630"
+    ],
+    "full_name": "billy77ux/dibshub",
+    "homepage": "https://dibshub.vercel.app",
+    "html_url": "https://github.com/billy77ux/dibshub",
+    "pushed_at": "2026-12-25T22:43:45Z",
+    "repo_id": 1511882267,
+    "score": 9,
+    "tech_signals": [
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
