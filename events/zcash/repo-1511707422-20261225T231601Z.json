@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-25T18:53:00Z",
+    "detected_at": "2026-12-25T23:16:01Z",
+    "display": "matteo-canna/stecchiti",
+    "key": "repo:1511707422",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "matteo-canna/stecchiti",
+      "homepage": null,
+      "pushed_at": "2026-12-25T23:15:09Z",
+      "tech_signals": [
+        "node/indexer",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1511707422,
+    "url": "https://github.com/matteo-canna/stecchiti"
+  },
+  "schema": "zcash-fast-event/1"
+}
