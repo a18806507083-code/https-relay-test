@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-25T06:25:17.504Z",
+    "detected_at": "2026-12-25T12:36:56Z",
+    "display": "60515 Unofficial Proposal Idea: Balancing Zcash Bug Bounty Tiers & Attack-Chain Incentives",
+    "key": "forum:60515",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster",
+        "Recent Poster",
+        "Recent Poster"
+      ],
+      "slug": "unofficial-proposal-idea-balancing-zcash-bug-bounty-tiers-attack-chain-incentives",
+      "title": "Unofficial Proposal Idea: Balancing Zcash Bug Bounty Tiers & Attack-Chain Incentives",
+      "topic_id": 60515
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60515,
+    "url": "https://forum.zcashcommunity.com/t/unofficial-proposal-idea-balancing-zcash-bug-bounty-tiers-attack-chain-incentives/60515"
+  },
+  "schema": "zcash-fast-event/1"
+}
