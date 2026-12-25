@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-25T10:27:16Z",
+    "detected_at": "2026-12-25T12:36:56Z",
+    "display": "openai-lover/last-seat",
+    "key": "repo:1511244810",
+    "metadata": {
+      "description": "BNB Privacy Hackathon • Independent demo by KYUMIN KIM. See README for evidence and limitations.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "librustzcash"
+      ],
+      "full_name": "openai-lover/last-seat",
+      "homepage": null,
+      "pushed_at": "2026-12-25T11:30:14Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1511244810,
+    "url": "https://github.com/openai-lover/last-seat"
+  },
+  "schema": "zcash-fast-event/1"
+}
