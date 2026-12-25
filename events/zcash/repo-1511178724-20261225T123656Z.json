@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-25T09:13:47Z",
+    "detected_at": "2026-12-25T12:36:56Z",
+    "display": "davvoz/lamiera",
+    "key": "repo:1511178724",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "davvoz/lamiera",
+      "homepage": null,
+      "pushed_at": "2026-12-25T10:19:08Z",
+      "tech_signals": [
+        "node/indexer",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1511178724,
+    "url": "https://github.com/davvoz/lamiera"
+  },
+  "schema": "zcash-fast-event/1"
+}
