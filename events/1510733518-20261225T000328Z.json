@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T23:31:31Z",
+    "description": "Company profile (portfolio lead) \u2014 copy.top",
+    "detected_at": "2026-12-25T00:03:28Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "api-evangelist/copy-top",
+    "homepage": null,
+    "html_url": "https://github.com/api-evangelist/copy-top",
+    "pushed_at": "2026-12-24T23:31:56Z",
+    "repo_id": 1510733518,
+    "score": 6,
+    "tech_signals": [
+      "Agent/MCP",
+      "Derivatives"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
