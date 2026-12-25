@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-25T18:23:44Z",
+    "description": "Overnight orders for stock tokens, sealed, opened together and filled at one price. Contracts, simulator and keeper. Testnet only, built on Robinhood Chain.",
+    "detected_at": "2026-12-25T18:57:20Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet 46630"
+    ],
+    "full_name": "equinight/equinight",
+    "homepage": "https://equinight.xyz",
+    "html_url": "https://github.com/equinight/equinight",
+    "pushed_at": "2026-12-25T18:29:44Z",
+    "repo_id": 1511682614,
+    "score": 10,
+    "tech_signals": [
+      "RWA/stock",
+      "Oracle",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
