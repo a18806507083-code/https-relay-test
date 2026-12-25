@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-25T07:38:57Z",
+    "detected_at": "2026-12-25T12:36:56Z",
+    "display": "sacredstarfamily/zecfield",
+    "key": "repo:1511091969",
+    "metadata": {
+      "description": "Zcash contractor adoption pilot: local-first job management and non-custodial payment requests. Testnet development only.",
+      "direct_signals": [
+        "Zcash",
+        "librustzcash"
+      ],
+      "full_name": "sacredstarfamily/zecfield",
+      "homepage": null,
+      "pushed_at": "2026-12-25T08:01:06Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1511091969,
+    "url": "https://github.com/sacredstarfamily/zecfield"
+  },
+  "schema": "zcash-fast-event/1"
+}
