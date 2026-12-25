@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-25T17:27:04Z",
+    "detected_at": "2026-12-25T18:57:39Z",
+    "display": "lesroyalistes9-ctrl/affonmoon-site",
+    "key": "repo:1511633270",
+    "metadata": {
+      "description": "affonmoon.com: independent Moon.com guide, tools and daily change log",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "lesroyalistes9-ctrl/affonmoon-site",
+      "homepage": null,
+      "pushed_at": "2026-12-25T18:47:45Z",
+      "tech_signals": [
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1511633270,
+    "url": "https://github.com/lesroyalistes9-ctrl/affonmoon-site"
+  },
+  "schema": "zcash-fast-event/1"
+}
