@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-25T12:33:12Z",
+    "description": "A pre-sign firewall for AI agents on Robinhood Chain: every send is replayed on a fork, then allowed, held or blocked.",
+    "detected_at": "2026-12-25T12:36:43Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH mainnet RPC"
+    ],
+    "full_name": "grayleshield/grayle",
+    "homepage": "https://grayleshield.xyz",
+    "html_url": "https://github.com/grayleshield/grayle",
+    "pushed_at": "2026-12-25T12:33:18Z",
+    "repo_id": 1511356174,
+    "score": 10,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
