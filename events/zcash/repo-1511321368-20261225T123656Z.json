@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2026-12-25T11:53:54Z",
+    "detected_at": "2026-12-25T12:36:56Z",
+    "display": "kiencx/cipherramp",
+    "key": "repo:1511321368",
+    "metadata": {
+      "description": "Pay shielded ZEC, receive an encrypted dollar balance on BNB Smart Chain testnet, gas included. Zama FHE, testnet prototype",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "kiencx/cipherramp",
+      "homepage": "https://cipherramp.vercel.app",
+      "pushed_at": "2026-12-25T12:36:42Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1511321368,
+    "url": "https://github.com/kiencx/cipherramp"
+  },
+  "schema": "zcash-fast-event/1"
+}
