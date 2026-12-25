@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-24T21:03:53.213Z",
+    "detected_at": "2026-12-25T00:03:47Z",
+    "display": "60513 Miner Sentiment Poll: Pausing Sapling Withdrawals",
+    "key": "forum:60513",
+    "metadata": {
+      "category_id": 25,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "miner-sentiment-poll-pausing-sapling-withdrawals",
+      "title": "Miner Sentiment Poll: Pausing Sapling Withdrawals",
+      "topic_id": 60513
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60513,
+    "url": "https://forum.zcashcommunity.com/t/miner-sentiment-poll-pausing-sapling-withdrawals/60513"
+  },
+  "schema": "zcash-fast-event/1"
+}
