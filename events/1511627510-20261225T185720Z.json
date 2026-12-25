@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-25T17:20:31Z",
+    "description": "Trading terminal for Pons tokens on Robinhood Chain",
+    "detected_at": "2026-12-25T18:57:20Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH Blockscout"
+    ],
+    "full_name": "ponspan/ponspan",
+    "homepage": null,
+    "html_url": "https://github.com/ponspan/ponspan",
+    "pushed_at": "2026-12-25T17:48:40Z",
+    "repo_id": 1511627510,
+    "score": 16,
+    "tech_signals": [
+      "Uniswap",
+      "Hook",
+      "RWA/stock",
+      "Launchpad",
+      "Derivatives",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
