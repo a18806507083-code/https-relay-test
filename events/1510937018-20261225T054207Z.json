@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-25T04:29:51Z",
+    "description": "A fruit-fly connectome, simulated neuron by neuron, trading Pons v2 memecoins on paper while token holders vote every position out. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+    "detected_at": "2026-12-25T05:42:07Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663"
+    ],
+    "full_name": "Rapidshaterminal46/cbzaln",
+    "homepage": "https://194-242-56-10.sslip.io/m/gh",
+    "html_url": "https://github.com/Rapidshaterminal46/cbzaln",
+    "pushed_at": "2026-12-25T04:30:29Z",
+    "repo_id": 1510937018,
+    "score": 10,
+    "tech_signals": [
+      "Uniswap",
+      "Lending/Vault",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
