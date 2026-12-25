@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-25T11:11:07Z",
+    "detected_at": "2026-12-25T12:36:56Z",
+    "display": "beautyofhelin/zec-xray",
+    "key": "repo:1511283409",
+    "metadata": {
+      "description": "X-ray a real Zcash transaction: see byte by byte what a stranger can read and what stays sealed.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "beautyofhelin/zec-xray",
+      "homepage": "https://beautyofhelin.github.io/zec-xray/",
+      "pushed_at": "2026-12-25T11:13:13Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1511283409,
+    "url": "https://github.com/beautyofhelin/zec-xray"
+  },
+  "schema": "zcash-fast-event/1"
+}
