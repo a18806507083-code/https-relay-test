@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-25T05:13:49Z",
+    "description": "Exact deployed Catch Family V1 Solidity sources, architecture and reproducible builds. Isolated reserves for cAsset markets. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+    "detected_at": "2026-12-25T05:42:07Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH Blockscout"
+    ],
+    "full_name": "ArcherStride/xxirnj",
+    "homepage": "https://194-242-56-10.sslip.io/m/gh",
+    "html_url": "https://github.com/ArcherStride/xxirnj",
+    "pushed_at": "2026-12-25T05:13:57Z",
+    "repo_id": 1510969335,
+    "score": 12,
+    "tech_signals": [
+      "Uniswap",
+      "Hook",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
