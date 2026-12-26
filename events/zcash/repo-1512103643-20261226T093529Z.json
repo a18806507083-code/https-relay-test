@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T04:23:04Z",
+    "detected_at": "2026-12-26T09:35:29Z",
+    "display": "Crackdevs/zcash-coinholder-recount",
+    "key": "repo:1512103643",
+    "metadata": {
+      "description": "Replays 3,967 indexed shares for Zcash proposal 33 from Q3 2026 and checks all four voting weights against the published results.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Crackdevs/zcash-coinholder-recount",
+      "homepage": null,
+      "pushed_at": "2026-12-26T04:26:44Z",
+      "tech_signals": [
+        "SDK/library",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1512103643,
+    "url": "https://github.com/Crackdevs/zcash-coinholder-recount"
+  },
+  "schema": "zcash-fast-event/1"
+}
