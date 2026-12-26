@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T02:48:11Z",
+    "description": "Memecoin API for Python: 88 endpoints for pump.fun and every launchpad. New tokens, bonding curves, holders, bundles, snipers, dev history, rug checks, wallet PnL, trending. Standard library only. mem \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+    "detected_at": "2026-12-26T03:01:27Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet 46630"
+    ],
+    "full_name": "emotionoximagine/gchend",
+    "homepage": "https://194-242-56-10.sslip.io/m/gh",
+    "html_url": "https://github.com/emotionoximagine/gchend",
+    "pushed_at": "2026-12-26T02:48:16Z",
+    "repo_id": 1512039417,
+    "score": 11,
+    "tech_signals": [
+      "Uniswap",
+      "Launchpad"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
