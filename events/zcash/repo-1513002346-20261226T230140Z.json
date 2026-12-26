@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T20:39:50Z",
+    "detected_at": "2026-12-26T23:01:40Z",
+    "display": "pearl-max468/zec-shielded-payments-example",
+    "key": "repo:1513002346",
+    "metadata": {
+      "description": "Example shielded Zcash payment processor: invoices, payment detection, confirmations and reorgs. Node.js, no dependencies.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "pearl-max468/zec-shielded-payments-example",
+      "homepage": null,
+      "pushed_at": "2026-12-26T20:39:56Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "DeFi/asset",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1513002346,
+    "url": "https://github.com/pearl-max468/zec-shielded-payments-example"
+  },
+  "schema": "zcash-fast-event/1"
+}
