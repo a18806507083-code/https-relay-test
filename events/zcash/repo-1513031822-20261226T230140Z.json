@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T21:16:00Z",
+    "detected_at": "2026-12-26T23:01:40Z",
+    "display": "zectransit/zec-transit",
+    "key": "repo:1513031822",
+    "metadata": {
+      "description": "Zcash tools that verify instead of trusting: Equihash proof-of-work check in the browser, unified address decoder, Merkle receipts, ZIP 317 / ZIP 321, and an MCP server for AI agents.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "zectransit/zec-transit",
+      "homepage": "https://www.zectransit.live",
+      "pushed_at": "2026-12-26T21:54:42Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1513031822,
+    "url": "https://github.com/zectransit/zec-transit"
+  },
+  "schema": "zcash-fast-event/1"
+}
