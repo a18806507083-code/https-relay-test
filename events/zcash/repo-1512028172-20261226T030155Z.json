@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T02:31:37Z",
+    "detected_at": "2026-12-26T03:01:55Z",
+    "display": "pwx402/safepal-s1-cost",
+    "key": "repo:1512028172",
+    "metadata": {
+      "description": "safepal s1 price: total cost, shipping, discounts and whether the $49.99 wallet is worth buying",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "pwx402/safepal-s1-cost",
+      "homepage": "",
+      "pushed_at": "2026-12-26T02:31:57Z",
+      "tech_signals": [
+        "wallet/payment",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1512028172,
+    "url": "https://github.com/pwx402/safepal-s1-cost"
+  },
+  "schema": "zcash-fast-event/1"
+}
