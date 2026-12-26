@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T13:06:16Z",
+    "detected_at": "2026-12-26T15:51:12Z",
+    "display": "giuucmp/PITIO",
+    "key": "repo:1512547766",
+    "metadata": {
+      "description": "P.I.T.I.O · Plan of Illegal Transportation and Importation Overseas. Avventura 3D per smartphone, in singolo e in cooperativa fino a 4 giocatori.",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "giuucmp/PITIO",
+      "homepage": null,
+      "pushed_at": "2026-12-26T13:08:33Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "application"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1512547766,
+    "url": "https://github.com/giuucmp/PITIO"
+  },
+  "schema": "zcash-fast-event/1"
+}
