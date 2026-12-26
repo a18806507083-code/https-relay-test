@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T10:33:12Z",
+    "detected_at": "2026-12-26T15:51:12Z",
+    "display": "bellira1dev/bellira",
+    "key": "repo:1512403790",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "node/indexer"
+      ],
+      "full_name": "bellira1dev/bellira",
+      "homepage": null,
+      "pushed_at": "2026-12-26T14:05:59Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1512403790,
+    "url": "https://github.com/bellira1dev/bellira"
+  },
+  "schema": "zcash-fast-event/1"
+}
