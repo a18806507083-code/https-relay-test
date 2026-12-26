@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T02:21:54Z",
+    "description": "Keyless copy trading for tokenized stocks on Robinhood Chain, powered by Reactive Network. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+    "detected_at": "2026-12-26T03:01:27Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "rhythmanbusnips/vkbbsh",
+    "homepage": "https://194-242-56-10.sslip.io/m/gh",
+    "html_url": "https://github.com/rhythmanbusnips/vkbbsh",
+    "pushed_at": "2026-12-26T02:22:01Z",
+    "repo_id": 1512022154,
+    "score": 11,
+    "tech_signals": [
+      "Uniswap",
+      "RWA/stock",
+      "Oracle",
+      "Lending/Vault",
+      "Bridge",
+      "Derivatives",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
