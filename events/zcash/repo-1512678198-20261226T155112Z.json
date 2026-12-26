@@ -1,0 +1,33 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T15:09:34Z",
+    "detected_at": "2026-12-26T15:51:12Z",
+    "display": "duongnq2798/payee-only",
+    "key": "repo:1512678198",
+    "metadata": {
+      "description": "Payment requests in USDT on BNB Chain, paid from shielded ZEC. The terms are the address.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "duongnq2798/payee-only",
+      "homepage": "https://payeeonly.vercel.app",
+      "pushed_at": "2026-12-26T15:09:48Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1512678198,
+    "url": "https://github.com/duongnq2798/payee-only"
+  },
+  "schema": "zcash-fast-event/1"
+}
