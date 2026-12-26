@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T15:32:31.583Z",
+    "detected_at": "2026-12-26T15:51:12Z",
+    "display": "60562 Grant Application - Zallet: Spending from Imported and Migrated Sapling Keys",
+    "key": "forum:60562",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-zallet-spending-from-imported-and-migrated-sapling-keys",
+      "title": "Grant Application - Zallet: Spending from Imported and Migrated Sapling Keys",
+      "topic_id": 60562
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60562,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-zallet-spending-from-imported-and-migrated-sapling-keys/60562"
+  },
+  "schema": "zcash-fast-event/1"
+}
