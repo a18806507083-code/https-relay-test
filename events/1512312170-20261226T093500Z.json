@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T08:50:21Z",
+    "description": "Private AI chat for people who move money. The browser checks an enclave and seals each message to it. Credit contract for Robinhood Chain. The chat is not open yet. Experimental.",
+    "detected_at": "2026-12-26T09:35:00Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH mainnet RPC",
+      "RH Blockscout"
+    ],
+    "full_name": "omiroxyz/omiro",
+    "homepage": "https://omiro.xyz",
+    "html_url": "https://github.com/omiroxyz/omiro",
+    "pushed_at": "2026-12-26T09:04:37Z",
+    "repo_id": 1512312170,
+    "score": 12,
+    "tech_signals": [
+      "Oracle",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
