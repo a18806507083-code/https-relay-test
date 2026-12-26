@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-25T23:16:01Z",
+  "last_run_at": "2026-12-26T03:01:55Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-25T18:27:39Z",
+      "cutoff": "2026-12-25T22:46:01Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-25T18:27:39Z",
+      "cutoff": "2026-12-25T22:46:01Z",
       "matches": 0,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-25T18:27:39Z",
-      "matches": 4,
+      "cutoff": "2026-12-25T22:46:01Z",
+      "matches": 3,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-25T18:27:39Z",
-      "matches": 0,
+      "cutoff": "2026-12-25T22:46:01Z",
+      "matches": 1,
       "status": "PASS"
     }
   },
@@ -18535,6 +18535,30 @@
       "first_seen_at": "2026-12-25T23:16:01Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1511906773": {
+      "created_at": "2026-12-25T23:21:05Z",
+      "display": "simocia99/scarico-musa",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5642",
+      "first_seen_at": "2026-12-26T03:01:55Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1511933673": {
+      "created_at": "2026-12-26T00:03:36Z",
+      "display": "ChieftainDisconnect/fxtitp",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5641",
+      "first_seen_at": "2026-12-26T03:01:55Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1512028172": {
+      "created_at": "2026-12-26T02:31:37Z",
+      "display": "pwx402/safepal-s1-cost",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5639",
+      "first_seen_at": "2026-12-26T03:01:55Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -20478,14 +20502,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5612",
       "first_seen_at": "2026-12-25T12:36:56Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7282643834": {
+      "created_at": "2026-12-26T02:31:12Z",
+      "display": "#702 Grant Application - Zallet: Spending from Imported and Migrated Sapling Keys",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5640",
+      "first_seen_at": "2026-12-26T03:01:55Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-25T23:16:01Z",
-    "forum": "2026-12-25T23:16:01Z",
-    "github": "2026-12-25T23:16:01Z",
-    "zcg": "2026-12-25T23:16:01Z"
+    "fixed_orgs": "2026-12-26T03:01:55Z",
+    "forum": "2026-12-26T03:01:55Z",
+    "github": "2026-12-26T03:01:55Z",
+    "zcg": "2026-12-26T03:01:55Z"
   }
 }
