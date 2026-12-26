@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T02:48:09Z",
+    "description": "Holder bubble map for any Solana or pump.fun token: top holders sized by supply share, with linked wallets grouped by shared funder. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+    "detected_at": "2026-12-26T03:01:27Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet 46630"
+    ],
+    "full_name": "ArcherStride/ojipyp",
+    "homepage": "https://194-242-56-10.sslip.io/m/gh",
+    "html_url": "https://github.com/ArcherStride/ojipyp",
+    "pushed_at": "2026-12-26T02:48:18Z",
+    "repo_id": 1512039392,
+    "score": 11,
+    "tech_signals": [
+      "Agent/MCP",
+      "Derivatives"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
