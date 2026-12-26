@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T20:58:20Z",
+    "detected_at": "2026-12-26T23:01:40Z",
+    "display": "Celine9700/crypto-portfolio-optimizer",
+    "key": "repo:1513017596",
+    "metadata": {
+      "description": "Does planning crypto trades around their costs pay? Multi-period portfolio optimization, tested once on unseen data",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Celine9700/crypto-portfolio-optimizer",
+      "homepage": null,
+      "pushed_at": "2026-12-26T21:10:46Z",
+      "tech_signals": [
+        "wallet/payment",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1513017596,
+    "url": "https://github.com/Celine9700/crypto-portfolio-optimizer"
+  },
+  "schema": "zcash-fast-event/1"
+}
