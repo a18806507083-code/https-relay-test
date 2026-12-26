@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T08:22:08Z",
+    "detected_at": "2026-12-26T09:35:29Z",
+    "display": "baijl9924/zcash-ua-r2-doctor",
+    "key": "repo:1512287755",
+    "metadata": {
+      "description": "Zero-dependency ZIP-316 (R0 & R2/PQ), ZIP-320 TEX & ZIP-321 linter, offline browser inspector, and live NU8 public gRPC parity monitor",
+      "direct_signals": [
+        "Zcash",
+        "node/indexer"
+      ],
+      "full_name": "baijl9924/zcash-ua-r2-doctor",
+      "homepage": null,
+      "pushed_at": "2026-12-26T08:27:58Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1512287755,
+    "url": "https://github.com/baijl9924/zcash-ua-r2-doctor"
+  },
+  "schema": "zcash-fast-event/1"
+}
