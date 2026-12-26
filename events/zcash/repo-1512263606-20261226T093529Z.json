@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T07:53:51Z",
+    "detected_at": "2026-12-26T09:35:29Z",
+    "display": "yeziR4/maker-keeper",
+    "key": "repo:1512263606",
+    "metadata": {
+      "description": "Operator automation for a Logos atomic-swap maker: a Logos module and CLI that keep offers live, priced and backed, with a tamper-evident journal",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "yeziR4/maker-keeper",
+      "homepage": null,
+      "pushed_at": "2026-12-26T09:02:32Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1512263606,
+    "url": "https://github.com/yeziR4/maker-keeper"
+  },
+  "schema": "zcash-fast-event/1"
+}
