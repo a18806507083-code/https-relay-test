@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T12:32:05Z",
+    "detected_at": "2026-12-26T15:51:12Z",
+    "display": "popzigo-droid/zcash-lightwalletd-mcp",
+    "key": "repo:1512514047",
+    "metadata": {
+      "description": "Strictly read-only privacy MCP server for Zcash: ZIP-316 F4Jumble, Bech32/Bech32m/Base58Check, ZIP-321 parser & lightwalletd telemetry (MIT)",
+      "direct_signals": [
+        "Zcash",
+        "node/indexer"
+      ],
+      "full_name": "popzigo-droid/zcash-lightwalletd-mcp",
+      "homepage": null,
+      "pushed_at": "2026-12-26T12:33:25Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1512514047,
+    "url": "https://github.com/popzigo-droid/zcash-lightwalletd-mcp"
+  },
+  "schema": "zcash-fast-event/1"
+}
