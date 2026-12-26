@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T13:35:34.151Z",
+    "detected_at": "2026-12-26T15:51:12Z",
+    "display": "60556 [Grant Application] NorthLink Africa: Shielded B2B Trade Clearing, ZIP-321 SDK & UFVK Tax Compliance OS",
+    "key": "forum:60556",
+    "metadata": {
+      "category_id": 33,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-northlink-africa-shielded-b2b-trade-clearing-zip-321-sdk-ufvk-tax-compliance-os",
+      "title": "[Grant Application] NorthLink Africa: Shielded B2B Trade Clearing, ZIP-321 SDK & UFVK Tax Compliance OS",
+      "topic_id": 60556
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60556,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-northlink-africa-shielded-b2b-trade-clearing-zip-321-sdk-ufvk-tax-compliance-os/60556"
+  },
+  "schema": "zcash-fast-event/1"
+}
