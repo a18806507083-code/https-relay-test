@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T19:05:30Z",
+    "detected_at": "2026-12-26T19:45:42Z",
+    "display": "fed73396/https-github.com-paygate-to-Paymenter-Instant-Payment-Gateway",
+    "key": "repo:1512919874",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "fed73396/https-github.com-paygate-to-Paymenter-Instant-Payment-Gateway",
+      "homepage": null,
+      "pushed_at": "2026-12-26T19:07:21Z",
+      "tech_signals": [
+        "wallet/payment",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1512919874,
+    "url": "https://github.com/fed73396/https-github.com-paygate-to-Paymenter-Instant-Payment-Gateway"
+  },
+  "schema": "zcash-fast-event/1"
+}
