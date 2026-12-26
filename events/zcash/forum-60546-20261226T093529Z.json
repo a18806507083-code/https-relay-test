@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T04:59:25.176Z",
+    "detected_at": "2026-12-26T09:35:29Z",
+    "display": "60546 Grant Application – What Not to Paste Into AI: a Zcash developer lesson",
+    "key": "forum:60546",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-what-not-to-paste-into-ai-a-zcash-developer-lesson",
+      "title": "Grant Application – What Not to Paste Into AI: a Zcash developer lesson",
+      "topic_id": 60546
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60546,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-what-not-to-paste-into-ai-a-zcash-developer-lesson/60546"
+  },
+  "schema": "zcash-fast-event/1"
+}
