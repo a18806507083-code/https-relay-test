@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-26T22:39:01Z",
+    "description": "The record of a paid pump.fun data service that closed on 2026-11-20. Its addresses now serve a free lookup of every pump.fun launch and tools for people who run trading bots.",
+    "detected_at": "2026-12-26T23:01:28Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "loopholetape/loophole-tape",
+    "homepage": "https://loopholetape.com/",
+    "html_url": "https://github.com/loopholetape/loophole-tape",
+    "pushed_at": "2026-12-26T22:39:11Z",
+    "repo_id": 1513094767,
+    "score": 9,
+    "tech_signals": [
+      "Agent/MCP",
+      "Launchpad",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
