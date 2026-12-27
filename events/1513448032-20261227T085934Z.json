@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-27T07:14:53Z",
+    "description": "Pay GPUs per answer. An OpenAI-compatible router and provider node that settle in USDG on Robinhood Chain (testnet).",
+    "detected_at": "2026-12-27T08:59:34Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet 46630"
+    ],
+    "full_name": "alivor-ai/alivor",
+    "homepage": null,
+    "html_url": "https://github.com/alivor-ai/alivor",
+    "pushed_at": "2026-12-27T08:00:57Z",
+    "repo_id": 1513448032,
+    "score": 8,
+    "tech_signals": [
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
