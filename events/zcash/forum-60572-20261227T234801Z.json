@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-27T20:51:53.559Z",
+    "detected_at": "2026-12-27T23:48:01Z",
+    "display": "60572 Meet Zignal: private messaging on Zcash",
+    "key": "forum:60572",
+    "metadata": {
+      "category_id": 16,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "meet-zignal-private-messaging-on-zcash",
+      "title": "Meet Zignal: private messaging on Zcash",
+      "topic_id": 60572
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60572,
+    "url": "https://forum.zcashcommunity.com/t/meet-zignal-private-messaging-on-zcash/60572"
+  },
+  "schema": "zcash-fast-event/1"
+}
