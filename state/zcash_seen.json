@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-27T09:00:07Z",
+  "last_run_at": "2026-12-27T15:53:06Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-27T01:51:46Z",
+      "cutoff": "2026-12-27T08:30:07Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-27T01:51:46Z",
-      "matches": 0,
-      "status": "PASS"
-    },
-    "github": {
-      "cutoff": "2026-12-27T01:51:46Z",
+      "cutoff": "2026-12-27T08:30:07Z",
       "matches": 1,
       "status": "PASS"
     },
+    "github": {
+      "cutoff": "2026-12-27T08:30:07Z",
+      "matches": 0,
+      "status": "PASS"
+    },
     "zcg": {
-      "cutoff": "2026-12-27T01:51:46Z",
+      "cutoff": "2026-12-27T08:30:07Z",
       "matches": 0,
       "status": "PASS"
     }
@@ -5493,6 +5493,14 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5658",
       "first_seen_at": "2026-12-26T15:51:12Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60571": {
+      "created_at": "2026-12-27T13:28:39.114Z",
+      "display": "60571 Grant Application - Zcash Light-Client Metadata and Viewing-Key Safety Test Harness",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5684",
+      "first_seen_at": "2026-12-27T15:53:06Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -20723,9 +20731,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-27T09:00:07Z",
-    "forum": "2026-12-27T09:00:07Z",
-    "github": "2026-12-27T09:00:07Z",
-    "zcg": "2026-12-27T09:00:07Z"
+    "fixed_orgs": "2026-12-27T15:53:06Z",
+    "forum": "2026-12-27T15:53:06Z",
+    "github": "2026-12-27T15:53:06Z",
+    "zcg": "2026-12-27T15:53:06Z"
   }
 }
