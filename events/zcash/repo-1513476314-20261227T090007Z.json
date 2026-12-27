@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-27T07:50:02Z",
+    "detected_at": "2026-12-27T09:00:07Z",
+    "display": "SeniorOvercome/gyaers",
+    "key": "repo:1513476314",
+    "metadata": {
+      "description": "Payment QR codes for crypto: checks the address, writes the chain's payment link, draws SVG or PNG. 19 chains, USDT and USDC. · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "SeniorOvercome/gyaers",
+      "homepage": "https://194-242-56-10.sslip.io/m/gh",
+      "pushed_at": "2026-12-27T07:50:09Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1513476314,
+    "url": "https://github.com/SeniorOvercome/gyaers"
+  },
+  "schema": "zcash-fast-event/1"
+}
