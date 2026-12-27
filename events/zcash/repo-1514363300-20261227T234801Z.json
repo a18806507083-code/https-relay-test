@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-27T23:04:43Z",
+    "detected_at": "2026-12-27T23:48:01Z",
+    "display": "Volitionprotocol/volition",
+    "key": "repo:1514363300",
+    "metadata": {
+      "description": "An execution layer for autonomous agents. White paper, reference implementation and complete source.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Volitionprotocol/volition",
+      "homepage": "https://volitionprotocol.com",
+      "pushed_at": "2026-12-27T23:04:48Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1514363300,
+    "url": "https://github.com/Volitionprotocol/volition"
+  },
+  "schema": "zcash-fast-event/1"
+}
