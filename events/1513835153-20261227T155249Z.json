@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-27T14:11:34Z",
+    "description": "Spending limits for AI agents on Robinhood Chain. Loosening takes two keys, stopping takes one. Not audited.",
+    "detected_at": "2026-12-27T15:52:49Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH Blockscout"
+    ],
+    "full_name": "leashory/leashory",
+    "homepage": null,
+    "html_url": "https://github.com/leashory/leashory",
+    "pushed_at": "2026-12-27T15:39:08Z",
+    "repo_id": 1513835153,
+    "score": 13,
+    "tech_signals": [
+      "Lending/Vault",
+      "Agent/MCP",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
