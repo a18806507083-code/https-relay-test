@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-27T20:12:44Z",
+  "last_run_at": "2026-12-27T23:48:01Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-27T15:23:06Z",
+      "cutoff": "2026-12-27T19:42:44Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-27T15:23:06Z",
-      "matches": 0,
+      "cutoff": "2026-12-27T19:42:44Z",
+      "matches": 1,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-27T15:23:06Z",
-      "matches": 4,
+      "cutoff": "2026-12-27T19:42:44Z",
+      "matches": 2,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-27T15:23:06Z",
-      "matches": 0,
+      "cutoff": "2026-12-27T19:42:44Z",
+      "matches": 2,
       "status": "PASS"
     }
   },
@@ -5501,6 +5501,14 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5684",
       "first_seen_at": "2026-12-27T15:53:06Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60572": {
+      "created_at": "2026-12-27T20:51:53.559Z",
+      "display": "60572 Meet Zignal: private messaging on Zcash",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5696",
+      "first_seen_at": "2026-12-27T23:48:01Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -18783,6 +18791,22 @@
       "first_seen_at": "2026-12-27T20:12:44Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1514363300": {
+      "created_at": "2026-12-27T23:04:43Z",
+      "display": "Volitionprotocol/volition",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5693",
+      "first_seen_at": "2026-12-27T23:48:01Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1514368625": {
+      "created_at": "2026-12-27T23:11:31Z",
+      "display": "s70239176-ctrl/enough-of-us",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5692",
+      "first_seen_at": "2026-12-27T23:48:01Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -20758,14 +20782,30 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5674",
       "first_seen_at": "2026-12-27T02:21:46Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7318284954": {
+      "created_at": "2026-12-27T22:13:12Z",
+      "display": "#706 V12 Credits Application - zcash-linkcheck",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5695",
+      "first_seen_at": "2026-12-27T23:48:01Z",
+      "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7318539466": {
+      "created_at": "2026-12-27T22:31:05Z",
+      "display": "#707 Grant Application - zcash-linkcheck: finds Zcash payment details and code broken by network upgrades",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5694",
+      "first_seen_at": "2026-12-27T23:48:01Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-27T20:12:44Z",
-    "forum": "2026-12-27T20:12:44Z",
-    "github": "2026-12-27T20:12:44Z",
-    "zcg": "2026-12-27T20:12:44Z"
+    "fixed_orgs": "2026-12-27T23:48:01Z",
+    "forum": "2026-12-27T23:48:01Z",
+    "github": "2026-12-27T23:48:01Z",
+    "zcg": "2026-12-27T23:48:01Z"
   }
 }
