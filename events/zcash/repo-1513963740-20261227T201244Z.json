@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-27T16:04:29Z",
+    "detected_at": "2026-12-27T20:12:44Z",
+    "display": "jerydam/zcash-linkcheck",
+    "key": "repo:1513963740",
+    "metadata": {
+      "description": "Finds Zcash addresses, payment links and zcashd code that stopped working after network upgrades",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "jerydam/zcash-linkcheck",
+      "homepage": null,
+      "pushed_at": "2026-12-27T16:04:37Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1513963740,
+    "url": "https://github.com/jerydam/zcash-linkcheck"
+  },
+  "schema": "zcash-fast-event/1"
+}
