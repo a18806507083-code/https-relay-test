@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-27T15:53:06Z",
+  "last_run_at": "2026-12-27T20:12:44Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-27T08:30:07Z",
+      "cutoff": "2026-12-27T15:23:06Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-27T08:30:07Z",
-      "matches": 1,
-      "status": "PASS"
-    },
-    "github": {
-      "cutoff": "2026-12-27T08:30:07Z",
+      "cutoff": "2026-12-27T15:23:06Z",
       "matches": 0,
       "status": "PASS"
     },
+    "github": {
+      "cutoff": "2026-12-27T15:23:06Z",
+      "matches": 4,
+      "status": "PASS"
+    },
     "zcg": {
-      "cutoff": "2026-12-27T08:30:07Z",
+      "cutoff": "2026-12-27T15:23:06Z",
       "matches": 0,
       "status": "PASS"
     }
@@ -18751,6 +18751,38 @@
       "first_seen_at": "2026-12-27T09:00:07Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1513935172": {
+      "created_at": "2026-12-27T15:39:56Z",
+      "display": "ApshuBandit/zecpay-kz",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5690",
+      "first_seen_at": "2026-12-27T20:12:44Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1513963740": {
+      "created_at": "2026-12-27T16:04:29Z",
+      "display": "jerydam/zcash-linkcheck",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5689",
+      "first_seen_at": "2026-12-27T20:12:44Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1514034531": {
+      "created_at": "2026-12-27T17:08:00Z",
+      "display": "Midknight56/hatful",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5688",
+      "first_seen_at": "2026-12-27T20:12:44Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1514180154": {
+      "created_at": "2026-12-27T19:28:34Z",
+      "display": "simone-garzia/bussola",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5687",
+      "first_seen_at": "2026-12-27T20:12:44Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -20731,9 +20763,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-27T15:53:06Z",
-    "forum": "2026-12-27T15:53:06Z",
-    "github": "2026-12-27T15:53:06Z",
-    "zcg": "2026-12-27T15:53:06Z"
+    "fixed_orgs": "2026-12-27T20:12:44Z",
+    "forum": "2026-12-27T20:12:44Z",
+    "github": "2026-12-27T20:12:44Z",
+    "zcg": "2026-12-27T20:12:44Z"
   }
 }
