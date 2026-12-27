@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-27T13:28:39.114Z",
+    "detected_at": "2026-12-27T15:53:06Z",
+    "display": "60571 Grant Application - Zcash Light-Client Metadata and Viewing-Key Safety Test Harness",
+    "key": "forum:60571",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-zcash-light-client-metadata-and-viewing-key-safety-test-harness",
+      "title": "Grant Application - Zcash Light-Client Metadata and Viewing-Key Safety Test Harness",
+      "topic_id": 60571
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60571,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-zcash-light-client-metadata-and-viewing-key-safety-test-harness/60571"
+  },
+  "schema": "zcash-fast-event/1"
+}
