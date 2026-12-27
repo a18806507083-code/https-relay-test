@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-27T15:39:56Z",
+    "detected_at": "2026-12-27T20:12:44Z",
+    "display": "ApshuBandit/zecpay-kz",
+    "key": "repo:1513935172",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "ApshuBandit/zecpay-kz",
+      "homepage": null,
+      "pushed_at": "2026-12-27T16:09:16Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1513935172,
+    "url": "https://github.com/ApshuBandit/zecpay-kz"
+  },
+  "schema": "zcash-fast-event/1"
+}
