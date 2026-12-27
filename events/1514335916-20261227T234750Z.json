@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-27T22:28:01Z",
+    "description": "Vaults where AI agents earn their spending limit on Robinhood Chain.",
+    "detected_at": "2026-12-27T23:47:50Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "chainId 4663",
+      "RH Blockscout"
+    ],
+    "full_name": "lassovault/Lasso",
+    "homepage": null,
+    "html_url": "https://github.com/lassovault/Lasso",
+    "pushed_at": "2026-12-27T22:33:18Z",
+    "repo_id": 1514335916,
+    "score": 12,
+    "tech_signals": [
+      "Lending/Vault",
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
