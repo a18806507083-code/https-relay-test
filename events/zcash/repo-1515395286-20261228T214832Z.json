@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-28T16:27:21Z",
+    "detected_at": "2026-12-28T21:48:32Z",
+    "display": "KamyarTaher/zcash-checkpoint-parity",
+    "key": "repo:1515395286",
+    "metadata": {
+      "description": "Offline Merkle-tree checkpoint verification for Zcash Android and Swift mobile SDKs",
+      "direct_signals": [
+        "Zcash",
+        "librustzcash",
+        "mobile SDK"
+      ],
+      "full_name": "KamyarTaher/zcash-checkpoint-parity",
+      "homepage": null,
+      "pushed_at": "2026-12-28T16:27:26Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1515395286,
+    "url": "https://github.com/KamyarTaher/zcash-checkpoint-parity"
+  },
+  "schema": "zcash-fast-event/1"
+}
