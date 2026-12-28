@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-28T15:11:59.623Z",
+    "detected_at": "2026-12-28T21:48:32Z",
+    "display": "60589 Grant Application - Shielded ZEC in Fluid wallet (Unified Address, in-browser Orchard proving, memos)",
+    "key": "forum:60589",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-shielded-zec-in-fluid-wallet-unified-address-in-browser-orchard-proving-memos",
+      "title": "Grant Application - Shielded ZEC in Fluid wallet (Unified Address, in-browser Orchard proving, memos)",
+      "topic_id": 60589
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60589,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-shielded-zec-in-fluid-wallet-unified-address-in-browser-orchard-proving-memos/60589"
+  },
+  "schema": "zcash-fast-event/1"
+}
