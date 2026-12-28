@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-28T12:46:48Z",
+    "detected_at": "2026-12-28T21:48:32Z",
+    "display": "elkojo/invoicego",
+    "key": "repo:1515121408",
+    "metadata": {
+      "description": "Free invoice maker with a payment QR code: QR Platba, SEPA, Swiss QR-bill, Bitcoin, Lightning, Monero, Zcash. Runs in your browser.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "elkojo/invoicego",
+      "homepage": "https://elkojo.github.io/invoicego/",
+      "pushed_at": "2026-12-28T12:46:54Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1515121408,
+    "url": "https://github.com/elkojo/invoicego"
+  },
+  "schema": "zcash-fast-event/1"
+}
