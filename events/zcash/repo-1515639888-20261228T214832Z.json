@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-28T20:02:23Z",
+    "detected_at": "2026-12-28T21:48:32Z",
+    "display": "Quietbuck/quietbuck",
+    "key": "repo:1515639888",
+    "metadata": {
+      "description": "Check QuietBuck's ledger, a payment receipt or a view key on your own computer.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Quietbuck/quietbuck",
+      "homepage": "https://quietbuck.xyz",
+      "pushed_at": "2026-12-28T20:42:45Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1515639888,
+    "url": "https://github.com/Quietbuck/quietbuck"
+  },
+  "schema": "zcash-fast-event/1"
+}
