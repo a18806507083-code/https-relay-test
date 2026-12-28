@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-27T23:57:39Z",
+    "detected_at": "2026-12-28T03:23:36Z",
+    "display": "W0lfyo/moletrap",
+    "key": "repo:1514402145",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "W0lfyo/moletrap",
+      "homepage": "https://moletrap.vercel.app",
+      "pushed_at": "2026-12-28T02:13:28Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1514402145,
+    "url": "https://github.com/W0lfyo/moletrap"
+  },
+  "schema": "zcash-fast-event/1"
+}
