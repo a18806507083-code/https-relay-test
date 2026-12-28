@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-28T08:42:59.942Z",
+    "detected_at": "2026-12-28T11:56:52Z",
+    "display": "60581 Grant Application - zcash-linkcheck: finds payment details and code broken by network upgrades ($7,200)",
+    "key": "forum:60581",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-zcash-linkcheck-finds-payment-details-and-code-broken-by-network-upgrades-7-200",
+      "title": "Grant Application - zcash-linkcheck: finds payment details and code broken by network upgrades ($7,200)",
+      "topic_id": 60581
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60581,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-zcash-linkcheck-finds-payment-details-and-code-broken-by-network-upgrades-7-200/60581"
+  },
+  "schema": "zcash-fast-event/1"
+}
