@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-28T15:36:54Z",
+    "detected_at": "2026-12-28T21:48:32Z",
+    "display": "Haizz3241/tombino",
+    "key": "repo:1515332214",
+    "metadata": {
+      "description": "TOMBINO - Il Patto dei Sette Rintocchi: avventura 2.5D notturna giocabile nel browser (Unity WebGL). Gioca: https://haizz3241.github.io/tombino/",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "Haizz3241/tombino",
+      "homepage": "https://haizz3241.github.io/tombino/",
+      "pushed_at": "2026-12-28T15:37:36Z",
+      "tech_signals": [
+        "node/indexer",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1515332214,
+    "url": "https://github.com/Haizz3241/tombino"
+  },
+  "schema": "zcash-fast-event/1"
+}
