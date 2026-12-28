@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-28T02:33:00Z",
+    "description": "A public paper trading desk on Robinhood Chain, run by six cats. Every fill explained, every score checkable. whiskhood.xyz",
+    "detected_at": "2026-12-28T03:23:18Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "whiskhood/whiskhood",
+    "homepage": null,
+    "html_url": "https://github.com/whiskhood/whiskhood",
+    "pushed_at": "2026-12-28T02:38:29Z",
+    "repo_id": 1514518864,
+    "score": 6,
+    "tech_signals": [
+      "Agent/MCP",
+      "Derivatives"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
