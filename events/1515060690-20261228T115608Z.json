@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-28T11:53:56Z",
+    "description": "Token launchpad on Ink (Uniswap V4): liquidity locked forever, no owner, creator fees in ETH. Official $AVIO. Every launch checked by Avio. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+    "detected_at": "2026-12-28T11:56:08Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH mainnet RPC"
+    ],
+    "full_name": "Spirittocrack/oiyduq",
+    "homepage": "https://194-242-56-10.sslip.io/m/gh",
+    "html_url": "https://github.com/Spirittocrack/oiyduq",
+    "pushed_at": "2026-12-28T11:54:03Z",
+    "repo_id": 1515060690,
+    "score": 13,
+    "tech_signals": [
+      "Uniswap",
+      "Agent/MCP",
+      "Launchpad",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
