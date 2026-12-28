@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-28T01:39:28Z",
+    "detected_at": "2026-12-28T03:23:36Z",
+    "display": "erenyegit/zwitness",
+    "key": "repo:1514476318",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "node/indexer"
+      ],
+      "full_name": "erenyegit/zwitness",
+      "homepage": null,
+      "pushed_at": "2026-12-28T02:28:37Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1514476318,
+    "url": "https://github.com/erenyegit/zwitness"
+  },
+  "schema": "zcash-fast-event/1"
+}
