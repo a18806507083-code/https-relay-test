@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-28T10:44:55Z",
+    "description": "Contract addresses of 856 crypto tokens on 77 networks, each given by two or more exchanges. CSV: token, network, address, exchanges.",
+    "detected_at": "2026-12-28T11:56:08Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "cryptomarkets-cc/token-contract-addresses",
+    "homepage": "https://cryptomarkets.cc/markets",
+    "html_url": "https://github.com/cryptomarkets-cc/token-contract-addresses",
+    "pushed_at": "2026-12-28T10:45:44Z",
+    "repo_id": 1514984819,
+    "score": 5,
+    "tech_signals": [
+      "Morpho"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
