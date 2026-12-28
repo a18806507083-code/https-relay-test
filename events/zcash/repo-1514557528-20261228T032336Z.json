@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-28T03:19:40Z",
+    "detected_at": "2026-12-28T03:23:36Z",
+    "display": "emotionoximagine/dqbkwj",
+    "key": "repo:1514557528",
+    "metadata": {
+      "description": "Agente de IA que opera solo una cartera de 40 activos de MEXC: Ridge para Bitcoin y LSTM para los otros 39, LLM local con Ollama, motor de riesgo determinista y carteras Paper y Real. · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "emotionoximagine/dqbkwj",
+      "homepage": "https://194-242-56-10.sslip.io/m/gh",
+      "pushed_at": "2026-12-28T03:19:53Z",
+      "tech_signals": [
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1514557528,
+    "url": "https://github.com/emotionoximagine/dqbkwj"
+  },
+  "schema": "zcash-fast-event/1"
+}
