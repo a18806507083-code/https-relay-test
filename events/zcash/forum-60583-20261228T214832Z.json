@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-28T13:57:02.125Z",
+    "detected_at": "2026-12-28T21:48:32Z",
+    "display": "60583 Proposed NSM Donation in Accordance with ZIP 1018",
+    "key": "forum:60583",
+    "metadata": {
+      "category_id": 25,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "proposed-nsm-donation-in-accordance-with-zip-1018",
+      "title": "Proposed NSM Donation in Accordance with ZIP 1018",
+      "topic_id": 60583
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60583,
+    "url": "https://forum.zcashcommunity.com/t/proposed-nsm-donation-in-accordance-with-zip-1018/60583"
+  },
+  "schema": "zcash-fast-event/1"
+}
