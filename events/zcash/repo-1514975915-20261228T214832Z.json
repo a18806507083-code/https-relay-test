@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-28T10:36:40Z",
+    "detected_at": "2026-12-28T21:48:32Z",
+    "display": "duongynhi000006-tech/zecshield-vault-bnb",
+    "key": "repo:1514975915",
+    "metadata": {
+      "description": "ZecShield Vault: Shielded ZEC to fresh 0-BNB wallets on BSC & opBNB using @noir-wallet/sdk, ZIP-316/321 & native EVM BN254 NIZK/DLEQ (35/35 tests)",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "duongynhi000006-tech/zecshield-vault-bnb",
+      "homepage": null,
+      "pushed_at": "2026-12-28T10:36:53Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1514975915,
+    "url": "https://github.com/duongynhi000006-tech/zecshield-vault-bnb"
+  },
+  "schema": "zcash-fast-event/1"
+}
