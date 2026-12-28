@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-28T11:56:52Z",
+  "last_run_at": "2026-12-28T21:48:32Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-28T02:53:36Z",
+      "cutoff": "2026-12-28T11:26:52Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-28T02:53:36Z",
-      "matches": 1,
+      "cutoff": "2026-12-28T11:26:52Z",
+      "matches": 2,
       "status": "PASS"
     },
     "github": {
       "cutoff": "2026-12-28T02:53:36Z",
-      "error": "GitHub HTTP 403: https://api.github.com/search/repositories?q=%22cash.z.ecc.android.sdk%22+in%3Areadme+created%3A%3E%3D2026-12-28+fork%3Afalse+archived%3Afalse&sort=updated&order=desc&per_page=50: {\n\t\"message\": \"API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID E06B:1BAA45:13116F:374C1B:6B324E88 and timestamp 2026-12-28 11:56:56 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https:\\/\\/docs.github.com\\/en\\/site-policy\\/github-terms\\/github-terms-of-service)\",\n\t\"documentation_url\": \"https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting\",\n\t\"status\": \"403\"\n}\n",
-      "status": "FAIL"
+      "matches": 15,
+      "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-28T02:53:36Z",
-      "matches": 1,
+      "cutoff": "2026-12-28T11:26:52Z",
+      "matches": 2,
       "status": "PASS"
     }
   },
@@ -5525,6 +5525,22 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5715",
       "first_seen_at": "2026-12-28T11:56:52Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60583": {
+      "created_at": "2026-12-28T13:57:02.125Z",
+      "display": "60583 Proposed NSM Donation in Accordance with ZIP 1018",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5727",
+      "first_seen_at": "2026-12-28T21:48:32Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60589": {
+      "created_at": "2026-12-28T15:11:59.623Z",
+      "display": "60589 Grant Application - Shielded ZEC in Fluid wallet (Unified Address, in-browser Orchard proving, memos)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5726",
+      "first_seen_at": "2026-12-28T21:48:32Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -18863,6 +18879,70 @@
       "first_seen_at": "2026-12-28T03:23:36Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1514975915": {
+      "created_at": "2026-12-28T10:36:40Z",
+      "display": "duongynhi000006-tech/zecshield-vault-bnb",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5730",
+      "first_seen_at": "2026-12-28T21:48:32Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1515121408": {
+      "created_at": "2026-12-28T12:46:48Z",
+      "display": "elkojo/invoicego",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5728",
+      "first_seen_at": "2026-12-28T21:48:32Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1515332214": {
+      "created_at": "2026-12-28T15:36:54Z",
+      "display": "Haizz3241/tombino",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5725",
+      "first_seen_at": "2026-12-28T21:48:32Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1515395286": {
+      "created_at": "2026-12-28T16:27:21Z",
+      "display": "KamyarTaher/zcash-checkpoint-parity",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5724",
+      "first_seen_at": "2026-12-28T21:48:32Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1515403206": {
+      "created_at": "2026-12-28T16:33:46Z",
+      "display": "elguse/zcash-light-client-safety-harness",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5723",
+      "first_seen_at": "2026-12-28T21:48:32Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1515427065": {
+      "created_at": "2026-12-28T16:53:03Z",
+      "display": "ghaderzaino/ghaderzaino.github.io",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5722",
+      "first_seen_at": "2026-12-28T21:48:32Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1515582408": {
+      "created_at": "2026-12-28T19:07:26Z",
+      "display": "sidg2hp/ShieldGrant",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5721",
+      "first_seen_at": "2026-12-28T21:48:32Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1515639888": {
+      "created_at": "2026-12-28T20:02:23Z",
+      "display": "Quietbuck/quietbuck",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5720",
+      "first_seen_at": "2026-12-28T21:48:32Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -20862,14 +20942,30 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5716",
       "first_seen_at": "2026-12-28T11:56:52Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7331401586": {
+      "created_at": "2026-12-28T11:57:08Z",
+      "display": "#709 Grant Application - Shielded ZEC in Fluid wallet (Unified Address, in-browser Orchard proving, memos)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5729",
+      "first_seen_at": "2026-12-28T21:48:32Z",
+      "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7342069738": {
+      "created_at": "2026-12-28T20:28:37Z",
+      "display": "#710 Grant Application - Zcash SafeStart BD",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5719",
+      "first_seen_at": "2026-12-28T21:48:32Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-28T11:56:52Z",
-    "forum": "2026-12-28T11:56:52Z",
-    "github": "2026-12-28T03:23:36Z",
-    "zcg": "2026-12-28T11:56:52Z"
+    "fixed_orgs": "2026-12-28T21:48:32Z",
+    "forum": "2026-12-28T21:48:32Z",
+    "github": "2026-12-28T21:48:32Z",
+    "zcg": "2026-12-28T21:48:32Z"
   }
 }
