@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-28T00:00:27.284Z",
+    "detected_at": "2026-12-28T03:23:36Z",
+    "display": "60576 Proposal: Lightwalletd End-of-Support on NU9",
+    "key": "forum:60576",
+    "metadata": {
+      "category_id": 31,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "proposal-lightwalletd-end-of-support-on-nu9",
+      "title": "Proposal: Lightwalletd End-of-Support on NU9",
+      "topic_id": 60576
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60576,
+    "url": "https://forum.zcashcommunity.com/t/proposal-lightwalletd-end-of-support-on-nu9/60576"
+  },
+  "schema": "zcash-fast-event/1"
+}
