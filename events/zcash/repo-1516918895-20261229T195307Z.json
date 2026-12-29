@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-29T16:49:22Z",
+    "detected_at": "2026-12-29T19:53:07Z",
+    "display": "Jubayer340/Jubayer340",
+    "key": "repo:1516918895",
+    "metadata": {
+      "description": "Profile README for Jubayer Hossain",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Jubayer340/Jubayer340",
+      "homepage": null,
+      "pushed_at": "2026-12-29T16:52:08Z",
+      "tech_signals": [
+        "wallet/payment",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1516918895,
+    "url": "https://github.com/Jubayer340/Jubayer340"
+  },
+  "schema": "zcash-fast-event/1"
+}
