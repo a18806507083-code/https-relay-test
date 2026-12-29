@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-29T01:56:56Z",
+    "detected_at": "2026-12-29T04:01:43Z",
+    "display": "speedalchemistremain/swfhjq",
+    "key": "repo:1515945231",
+    "metadata": {
+      "description": "Open-source crypto converter. The amount stays in your browser. Prices are CoinGecko’s public quotes, refreshed about once a minute. · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "speedalchemistremain/swfhjq",
+      "homepage": "https://194-242-56-10.sslip.io/m/gh",
+      "pushed_at": "2026-12-29T01:57:03Z",
+      "tech_signals": [
+        "wallet/payment",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1515945231,
+    "url": "https://github.com/speedalchemistremain/swfhjq"
+  },
+  "schema": "zcash-fast-event/1"
+}
