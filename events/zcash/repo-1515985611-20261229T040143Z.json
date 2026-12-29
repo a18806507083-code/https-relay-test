@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2026-12-29T02:44:33Z",
+    "detected_at": "2026-12-29T04:01:43Z",
+    "display": "itsolaph/sandbag",
+    "key": "repo:1515985611",
+    "metadata": {
+      "description": "Repay Venus Protocol debt on BNB Smart Chain from shielded Zcash via counterfactual CREATE2 vaults and fail-closed Nym mixnet routing.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "itsolaph/sandbag",
+      "homepage": null,
+      "pushed_at": "2026-12-29T02:49:10Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1515985611,
+    "url": "https://github.com/itsolaph/sandbag"
+  },
+  "schema": "zcash-fast-event/1"
+}
