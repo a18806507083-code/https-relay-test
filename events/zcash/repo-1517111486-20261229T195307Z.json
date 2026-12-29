@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-29T19:30:08Z",
+    "detected_at": "2026-12-29T19:53:07Z",
+    "display": "Davlatyarov/vigil-releases",
+    "key": "repo:1517111486",
+    "metadata": {
+      "description": "Vigil: защита паролей, сессий и кошельков на Windows. Guards passwords, sessions and wallets on Windows.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Davlatyarov/vigil-releases",
+      "homepage": null,
+      "pushed_at": "2026-12-29T19:30:28Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1517111486,
+    "url": "https://github.com/Davlatyarov/vigil-releases"
+  },
+  "schema": "zcash-fast-event/1"
+}
