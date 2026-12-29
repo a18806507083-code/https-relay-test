@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-29T03:24:44Z",
+    "detected_at": "2026-12-29T04:01:43Z",
+    "display": "breck7/coils",
+    "key": "repo:1516020265",
+    "metadata": {
+      "description": "Your days as coils.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "breck7/coils",
+      "homepage": "http://coils.breck.lol/",
+      "pushed_at": "2026-12-29T03:31:53Z",
+      "tech_signals": [
+        "SDK/library",
+        "DeFi/asset",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1516020265,
+    "url": "https://github.com/breck7/coils"
+  },
+  "schema": "zcash-fast-event/1"
+}
