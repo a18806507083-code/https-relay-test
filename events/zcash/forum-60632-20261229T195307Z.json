@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-29T12:56:47.200Z",
+    "detected_at": "2026-12-29T19:53:07Z",
+    "display": "60632 Grant Application - Zcash SafeStart BD",
+    "key": "forum:60632",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-zcash-safestart-bd",
+      "title": "Grant Application - Zcash SafeStart BD",
+      "topic_id": 60632
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60632,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-zcash-safestart-bd/60632"
+  },
+  "schema": "zcash-fast-event/1"
+}
