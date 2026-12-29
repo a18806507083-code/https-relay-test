@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-29T02:08:01Z",
+    "description": "Production crypto monitor with a bring-your-own-key agent layer. Alerts when a token pulls back from a fresh high, and tells you whether the social hype around it is real or bought. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+    "detected_at": "2026-12-29T04:01:31Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "packsaviorcleanse/ijvbfx",
+    "homepage": "https://194-242-56-10.sslip.io/m/gh",
+    "html_url": "https://github.com/packsaviorcleanse/ijvbfx",
+    "pushed_at": "2026-12-29T02:08:14Z",
+    "repo_id": 1515954370,
+    "score": 5,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
