@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-29T12:03:00Z",
+    "description": "Build autonomous AI agents that interact with blockchains \u2014 in minutes, not months. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+    "detected_at": "2026-12-29T12:09:23Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "mergekhanconcentrate/sgqffo",
+    "homepage": "https://194-242-56-10.sslip.io/m/gh",
+    "html_url": "https://github.com/mergekhanconcentrate/sgqffo",
+    "pushed_at": "2026-12-29T12:05:12Z",
+    "repo_id": 1516553988,
+    "score": 13,
+    "tech_signals": [
+      "Uniswap",
+      "Hook",
+      "Oracle",
+      "Agent/MCP",
+      "Launchpad",
+      "Bridge",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
