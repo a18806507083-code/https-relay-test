@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-29T05:08:14Z",
+    "detected_at": "2026-12-29T12:09:57Z",
+    "display": "beyrami1998/zeclink-bnb",
+    "key": "repo:1516110628",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "beyrami1998/zeclink-bnb",
+      "homepage": "https://zeclink-bnb.vercel.app",
+      "pushed_at": "2026-12-29T05:42:20Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "application"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1516110628,
+    "url": "https://github.com/beyrami1998/zeclink-bnb"
+  },
+  "schema": "zcash-fast-event/1"
+}
