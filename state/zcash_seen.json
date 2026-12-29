@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-29T12:09:57Z",
+  "last_run_at": "2026-12-29T19:53:07Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-29T03:31:43Z",
+      "cutoff": "2026-12-29T11:39:57Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-29T03:31:43Z",
+      "cutoff": "2026-12-29T11:39:57Z",
       "matches": 2,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-29T03:31:43Z",
-      "matches": 11,
+      "cutoff": "2026-12-29T11:39:57Z",
+      "matches": 6,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-29T03:31:43Z",
+      "cutoff": "2026-12-29T11:39:57Z",
       "matches": 1,
       "status": "PASS"
     }
@@ -5557,6 +5557,22 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5751",
       "first_seen_at": "2026-12-29T12:09:57Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60632": {
+      "created_at": "2026-12-29T12:56:47.200Z",
+      "display": "60632 Grant Application - Zcash SafeStart BD",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5771",
+      "first_seen_at": "2026-12-29T19:53:07Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60640": {
+      "created_at": "2026-12-29T19:29:29.469Z",
+      "display": "60640 🇨🇮 Introducing Zcash Côte d'Ivoire: Growing Financial Privacy and Community Adoption in Africa",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5764",
+      "first_seen_at": "2026-12-29T19:53:07Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -19127,6 +19143,54 @@
       "first_seen_at": "2026-12-29T12:09:57Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1516746942": {
+      "created_at": "2026-12-29T14:38:29Z",
+      "display": "borris345/pivx-infrastructure",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5770",
+      "first_seen_at": "2026-12-29T19:53:07Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1516918895": {
+      "created_at": "2026-12-29T16:49:22Z",
+      "display": "Jubayer340/Jubayer340",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5768",
+      "first_seen_at": "2026-12-29T19:53:07Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1516949343": {
+      "created_at": "2026-12-29T17:13:39Z",
+      "display": "atmospherelabs-dev/cipherpay-odoo",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5767",
+      "first_seen_at": "2026-12-29T19:53:07Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1517012019": {
+      "created_at": "2026-12-29T18:04:28Z",
+      "display": "tylerfeldstein/trezor-zcash-touch",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5766",
+      "first_seen_at": "2026-12-29T19:53:07Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1517072815": {
+      "created_at": "2026-12-29T18:55:48Z",
+      "display": "darwinmarket/darwin-stellar-rwa",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5765",
+      "first_seen_at": "2026-12-29T19:53:07Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1517111486": {
+      "created_at": "2026-12-29T19:30:08Z",
+      "display": "Davlatyarov/vigil-releases",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5763",
+      "first_seen_at": "2026-12-29T19:53:07Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -21150,14 +21214,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5758",
       "first_seen_at": "2026-12-29T12:09:57Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7361769449": {
+      "created_at": "2026-12-29T15:04:45Z",
+      "display": "#713 Grant Application - librustzcash PCZT (ZIP-374 / ZIP-48) Security Review, Conformance Suite & Fuzzing Harness",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5769",
+      "first_seen_at": "2026-12-29T19:53:07Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-29T12:09:57Z",
-    "forum": "2026-12-29T12:09:57Z",
-    "github": "2026-12-29T12:09:57Z",
-    "zcg": "2026-12-29T12:09:57Z"
+    "fixed_orgs": "2026-12-29T19:53:07Z",
+    "forum": "2026-12-29T19:53:07Z",
+    "github": "2026-12-29T19:53:07Z",
+    "zcg": "2026-12-29T19:53:07Z"
   }
 }
