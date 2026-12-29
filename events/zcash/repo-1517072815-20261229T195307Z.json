@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-29T18:55:48Z",
+    "detected_at": "2026-12-29T19:53:07Z",
+    "display": "darwinmarket/darwin-stellar-rwa",
+    "key": "repo:1517072815",
+    "metadata": {
+      "description": "Darwin on Stellar: buy a whole basket of tokenized T-bills, stablebonds, gold and crypto with USDC in one Soroban transaction, priced on-chain by Reflector — now with zero-knowledge privacy: your positions stay confidential while the vault stays fully verifiable on-chain.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "darwinmarket/darwin-stellar-rwa",
+      "homepage": "https://app.darwin.market/stellar",
+      "pushed_at": "2026-12-29T18:55:58Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1517072815,
+    "url": "https://github.com/darwinmarket/darwin-stellar-rwa"
+  },
+  "schema": "zcash-fast-event/1"
+}
