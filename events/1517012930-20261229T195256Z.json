@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2026-12-29T18:05:14Z",
+    "description": "Linear payout markets on Robinhood Chain (4663) for corporate 10-Q fundamentals, weekly Treasury cash, and monthly CPI. Ranges derive deterministically from prior releases; pre-funded USDG bids match without AMMs or leverage, and every proof verifies offline.",
+    "detected_at": "2026-12-29T19:52:56Z",
+    "direct_signals": [
+      "Robinhood Chain"
+    ],
+    "full_name": "tradeactual/actual",
+    "homepage": "https://tradeactual.org",
+    "html_url": "https://github.com/tradeactual/actual",
+    "pushed_at": "2026-12-29T18:05:21Z",
+    "repo_id": 1517012930,
+    "score": 7,
+    "tech_signals": [
+      "Oracle",
+      "Lending/Vault",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
