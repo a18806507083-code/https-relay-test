@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-29T05:54:13Z",
+    "detected_at": "2026-12-29T12:09:57Z",
+    "display": "houzhongyu/zecfuel",
+    "key": "repo:1516153093",
+    "metadata": {
+      "description": "Shielded ZEC (Orchard ZIP-321) to fresh BNB Smart Chain wallet gas & USDT onboarding via SHA-256 HTLC escrow & Viewing Key proofs",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "houzhongyu/zecfuel",
+      "homepage": null,
+      "pushed_at": "2026-12-29T05:54:31Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1516153093,
+    "url": "https://github.com/houzhongyu/zecfuel"
+  },
+  "schema": "zcash-fast-event/1"
+}
