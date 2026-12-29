@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-29T10:44:48Z",
+    "description": "Read-only blockchain evidence for AI agents \u00b7 369 Scan MCP, JavaScript and Python examples",
+    "detected_at": "2026-12-29T12:09:23Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH testnet 46630"
+    ],
+    "full_name": "MonoVarTon/369-scan-agent-kit",
+    "homepage": "https://scan.369aether.net/developers",
+    "html_url": "https://github.com/MonoVarTon/369-scan-agent-kit",
+    "pushed_at": "2026-12-29T10:44:55Z",
+    "repo_id": 1516467464,
+    "score": 8,
+    "tech_signals": [
+      "Agent/MCP"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
