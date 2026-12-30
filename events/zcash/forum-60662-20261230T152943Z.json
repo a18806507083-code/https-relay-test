@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-30T13:15:38.980Z",
+    "detected_at": "2026-12-30T15:29:43Z",
+    "display": "60662 Grant Application - lwp-conformance: shared error tests for light wallet servers",
+    "key": "forum:60662",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-lwp-conformance-shared-error-tests-for-light-wallet-servers",
+      "title": "Grant Application - lwp-conformance: shared error tests for light wallet servers",
+      "topic_id": 60662
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60662,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-lwp-conformance-shared-error-tests-for-light-wallet-servers/60662"
+  },
+  "schema": "zcash-fast-event/1"
+}
