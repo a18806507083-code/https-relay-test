@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-30T10:00:06Z",
+    "detected_at": "2026-12-30T15:29:43Z",
+    "display": "unahash/una-libs",
+    "key": "repo:1517902018",
+    "metadata": {
+      "description": "Shared Rust contracts, UNA Stratum V2 wire protocol (ext 0x5343), Equihash verifier, Stratum codec, and Linux MTD helpers for UNAHASH.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "unahash/una-libs",
+      "homepage": "https://unahash.com",
+      "pushed_at": "2026-12-30T10:00:11Z",
+      "tech_signals": [
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1517902018,
+    "url": "https://github.com/unahash/una-libs"
+  },
+  "schema": "zcash-fast-event/1"
+}
