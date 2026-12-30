@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-30T09:38:52Z",
+    "detected_at": "2026-12-30T15:29:43Z",
+    "display": "santeluca-source/gioco-zombie-survival-low-poly",
+    "key": "repo:1517878681",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "santeluca-source/gioco-zombie-survival-low-poly",
+      "homepage": null,
+      "pushed_at": "2026-12-30T09:40:30Z",
+      "tech_signals": [
+        "node/indexer",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1517878681,
+    "url": "https://github.com/santeluca-source/gioco-zombie-survival-low-poly"
+  },
+  "schema": "zcash-fast-event/1"
+}
