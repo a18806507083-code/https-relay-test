@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-30T03:14:34Z",
+    "detected_at": "2026-12-30T07:34:23Z",
+    "display": "dazhima-muse/italian-101",
+    "key": "repo:1517513396",
+    "metadata": {
+      "description": "Italian 101 — A1 to B2: 4 levels, 16 lessons, 130 vocabulary items, flashcards and quiz.",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "dazhima-muse/italian-101",
+      "homepage": null,
+      "pushed_at": "2026-12-30T03:28:54Z",
+      "tech_signals": [
+        "node/indexer",
+        "DeFi/asset",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1517513396,
+    "url": "https://github.com/dazhima-muse/italian-101"
+  },
+  "schema": "zcash-fast-event/1"
+}
