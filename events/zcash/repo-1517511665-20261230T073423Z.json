@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-30T03:12:22Z",
+    "detected_at": "2026-12-30T07:34:23Z",
+    "display": "zmanian/rex_zec",
+    "key": "repo:1517511665",
+    "metadata": {
+      "description": "Live Zcash (ZEC) price, recent changes, network activity, and shielded pools pane for Superlogical Rex",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "zmanian/rex_zec",
+      "homepage": null,
+      "pushed_at": "2026-12-30T03:16:27Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1517511665,
+    "url": "https://github.com/zmanian/rex_zec"
+  },
+  "schema": "zcash-fast-event/1"
+}
