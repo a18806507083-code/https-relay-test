@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2026-12-30T14:56:28Z",
+    "detected_at": "2026-12-30T15:29:43Z",
+    "display": "chenyiheng162-byte/zcash-sapling-carousel",
+    "key": "repo:1518238616",
+    "metadata": {
+      "description": "Moving ZEC out of Sapling: bilingual carousel preview",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "chenyiheng162-byte/zcash-sapling-carousel",
+      "homepage": null,
+      "pushed_at": "2026-12-30T14:56:34Z",
+      "tech_signals": [
+        "shielded/privacy"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1518238616,
+    "url": "https://github.com/chenyiheng162-byte/zcash-sapling-carousel"
+  },
+  "schema": "zcash-fast-event/1"
+}
