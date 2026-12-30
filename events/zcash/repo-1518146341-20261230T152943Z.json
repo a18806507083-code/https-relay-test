@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-30T13:41:59Z",
+    "detected_at": "2026-12-30T15:29:43Z",
+    "display": "hvklegoat-afk/exo",
+    "key": "repo:1518146341",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "hvklegoat-afk/exo",
+      "homepage": null,
+      "pushed_at": "2026-12-30T14:00:16Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "SDK/library",
+        "application"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1518146341,
+    "url": "https://github.com/hvklegoat-afk/exo"
+  },
+  "schema": "zcash-fast-event/1"
+}
