@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-30T07:24:57Z",
+    "detected_at": "2026-12-30T07:34:23Z",
+    "display": "fernandodilland/difficulty",
+    "key": "repo:1517737115",
+    "metadata": {
+      "description": "The proof-of-work difficulty that the next block must have in Bitcoin, Bitcoin Cash (ASERT) and Zcash, exact to the bit",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "fernandodilland/difficulty",
+      "homepage": "https://docs.rs/difficulty",
+      "pushed_at": "2026-12-30T07:24:59Z",
+      "tech_signals": [
+        "SDK/library",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1517737115,
+    "url": "https://github.com/fernandodilland/difficulty"
+  },
+  "schema": "zcash-fast-event/1"
+}
