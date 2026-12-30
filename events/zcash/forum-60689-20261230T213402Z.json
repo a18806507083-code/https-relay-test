@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-30T18:28:19.906Z",
+    "detected_at": "2026-12-30T21:34:02Z",
+    "display": "60689 First donation to NSM completed \\o/",
+    "key": "forum:60689",
+    "metadata": {
+      "category_id": 17,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "first-donation-to-nsm-completed-o",
+      "title": "First donation to NSM completed \\o/",
+      "topic_id": 60689
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60689,
+    "url": "https://forum.zcashcommunity.com/t/first-donation-to-nsm-completed-o/60689"
+  },
+  "schema": "zcash-fast-event/1"
+}
