@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-30T10:53:08Z",
+    "detected_at": "2026-12-30T15:29:43Z",
+    "display": "mynbaev1989-cell/mynbaev1989-cell",
+    "key": "repo:1517958515",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "mynbaev1989-cell/mynbaev1989-cell",
+      "homepage": null,
+      "pushed_at": "2026-12-30T11:04:17Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1517958515,
+    "url": "https://github.com/mynbaev1989-cell/mynbaev1989-cell"
+  },
+  "schema": "zcash-fast-event/1"
+}
