@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-29T23:09:39Z",
+    "detected_at": "2026-12-30T00:58:18Z",
+    "display": "moonspiid/aurora-drift-zec-bot",
+    "key": "repo:1517319117",
+    "metadata": {
+      "description": "ZEC-focused crypto perpetuals momentum bot (ccxt Hyperliquid, 4x leverage) for the make.fun predicted-crypto-week-02 bounty.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "moonspiid/aurora-drift-zec-bot",
+      "homepage": "https://make.fun/bounty/predicted-crypto-week-02",
+      "pushed_at": "2026-12-30T00:19:17Z",
+      "tech_signals": [
+        "SDK/library",
+        "DeFi/asset",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1517319117,
+    "url": "https://github.com/moonspiid/aurora-drift-zec-bot"
+  },
+  "schema": "zcash-fast-event/1"
+}
