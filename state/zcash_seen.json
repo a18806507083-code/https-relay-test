@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-30T07:34:23Z",
+  "last_run_at": "2026-12-30T15:29:43Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-30T00:28:18Z",
+      "cutoff": "2026-12-30T07:04:23Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-30T00:28:18Z",
-      "matches": 2,
+      "cutoff": "2026-12-30T07:04:23Z",
+      "matches": 1,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-30T00:28:18Z",
-      "matches": 5,
+      "cutoff": "2026-12-30T07:04:23Z",
+      "matches": 10,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-30T00:28:18Z",
-      "matches": 0,
+      "cutoff": "2026-12-30T07:04:23Z",
+      "matches": 1,
       "status": "PASS"
     }
   },
@@ -5597,6 +5597,14 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5781",
       "first_seen_at": "2026-12-30T07:34:23Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60662": {
+      "created_at": "2026-12-30T13:15:38.980Z",
+      "display": "60662 Grant Application - lwp-conformance: shared error tests for light wallet servers",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5789",
+      "first_seen_at": "2026-12-30T15:29:43Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -19287,6 +19295,78 @@
       "first_seen_at": "2026-12-30T07:34:23Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1517878681": {
+      "created_at": "2026-12-30T09:38:52Z",
+      "display": "santeluca-source/gioco-zombie-survival-low-poly",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5796",
+      "first_seen_at": "2026-12-30T15:29:43Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1517880376": {
+      "created_at": "2026-12-30T09:40:25Z",
+      "display": "AntonioGassner/Zaino",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5795",
+      "first_seen_at": "2026-12-30T15:29:43Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1517891261": {
+      "created_at": "2026-12-30T09:50:13Z",
+      "display": "api-evangelist/megahard-pro",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5794",
+      "first_seen_at": "2026-12-30T15:29:43Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1517902018": {
+      "created_at": "2026-12-30T10:00:06Z",
+      "display": "unahash/una-libs",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5793",
+      "first_seen_at": "2026-12-30T15:29:43Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1517958515": {
+      "created_at": "2026-12-30T10:53:08Z",
+      "display": "mynbaev1989-cell/mynbaev1989-cell",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5792",
+      "first_seen_at": "2026-12-30T15:29:43Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1518002520": {
+      "created_at": "2026-12-30T11:34:10Z",
+      "display": "Punisher0097/Hinokiclient",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5791",
+      "first_seen_at": "2026-12-30T15:29:43Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1518135515": {
+      "created_at": "2026-12-30T13:33:01Z",
+      "display": "hvklegoat-afk/exodus",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5788",
+      "first_seen_at": "2026-12-30T15:29:43Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1518146341": {
+      "created_at": "2026-12-30T13:41:59Z",
+      "display": "hvklegoat-afk/exo",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5787",
+      "first_seen_at": "2026-12-30T15:29:43Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1518238616": {
+      "created_at": "2026-12-30T14:56:28Z",
+      "display": "chenyiheng162-byte/zcash-sapling-carousel",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5786",
+      "first_seen_at": "2026-12-30T15:29:43Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -21326,14 +21406,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5772",
       "first_seen_at": "2026-12-30T00:58:18Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7385413630": {
+      "created_at": "2026-12-30T12:42:10Z",
+      "display": "#715 Grant Application - Romanian Financial Privacy Academy: a free Zcash course",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5790",
+      "first_seen_at": "2026-12-30T15:29:43Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-30T07:34:23Z",
-    "forum": "2026-12-30T07:34:23Z",
-    "github": "2026-12-30T07:34:23Z",
-    "zcg": "2026-12-30T07:34:23Z"
+    "fixed_orgs": "2026-12-30T15:29:43Z",
+    "forum": "2026-12-30T15:29:43Z",
+    "github": "2026-12-30T15:29:43Z",
+    "zcg": "2026-12-30T15:29:43Z"
   }
 }
