@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-30T16:22:43.319Z",
+    "detected_at": "2026-12-30T21:34:02Z",
+    "display": "60667 Grant Application - Romanian Financial Privacy Academy: a free Zcash course",
+    "key": "forum:60667",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-romanian-financial-privacy-academy-a-free-zcash-course",
+      "title": "Grant Application - Romanian Financial Privacy Academy: a free Zcash course",
+      "topic_id": 60667
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60667,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-romanian-financial-privacy-academy-a-free-zcash-course/60667"
+  },
+  "schema": "zcash-fast-event/1"
+}
