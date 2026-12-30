@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-30T06:58:11Z",
+    "detected_at": "2026-12-30T07:34:23Z",
+    "display": "easybandz777/zcash-pqc-verify",
+    "key": "repo:1517710428",
+    "metadata": {
+      "description": "MIT-licensed Rust CycloneDX 1.6 CBOM scanner and fail-closed versioned negative-corpus prototype for Zcash post-NU8/NU9 PQC hardening (librustzcash & Zebra).",
+      "direct_signals": [
+        "Zcash",
+        "librustzcash"
+      ],
+      "full_name": "easybandz777/zcash-pqc-verify",
+      "homepage": "https://quantlabusa.dev",
+      "pushed_at": "2026-12-30T07:08:57Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1517710428,
+    "url": "https://github.com/easybandz777/zcash-pqc-verify"
+  },
+  "schema": "zcash-fast-event/1"
+}
