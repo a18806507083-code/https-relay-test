@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2026-12-30T09:40:25Z",
+    "detected_at": "2026-12-30T15:29:43Z",
+    "display": "AntonioGassner/Zaino",
+    "key": "repo:1517880376",
+    "metadata": {
+      "description": "Personal gear inventories, shared stashes and expedition planning.",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "AntonioGassner/Zaino",
+      "homepage": null,
+      "pushed_at": "2026-12-30T12:12:26Z",
+      "tech_signals": [
+        "node/indexer"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1517880376,
+    "url": "https://github.com/AntonioGassner/Zaino"
+  },
+  "schema": "zcash-fast-event/1"
+}
