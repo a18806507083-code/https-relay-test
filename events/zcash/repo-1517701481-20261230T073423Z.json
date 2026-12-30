@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-30T06:49:28Z",
+    "detected_at": "2026-12-30T07:34:23Z",
+    "display": "krithikramesh0708-cyber/Thesis",
+    "key": "repo:1517701481",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "krithikramesh0708-cyber/Thesis",
+      "homepage": null,
+      "pushed_at": "2026-12-30T06:50:11Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1517701481,
+    "url": "https://github.com/krithikramesh0708-cyber/Thesis"
+  },
+  "schema": "zcash-fast-event/1"
+}
