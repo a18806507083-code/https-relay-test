@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-30T06:53:42.431Z",
+    "detected_at": "2026-12-30T07:34:23Z",
+    "display": "60650 Getting to Know Me: Seven Months of Learning, Creating and Contributing to Zcash",
+    "key": "forum:60650",
+    "metadata": {
+      "category_id": 17,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "getting-to-know-me-seven-months-of-learning-creating-and-contributing-to-zcash",
+      "title": "Getting to Know Me: Seven Months of Learning, Creating and Contributing to Zcash",
+      "topic_id": 60650
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60650,
+    "url": "https://forum.zcashcommunity.com/t/getting-to-know-me-seven-months-of-learning-creating-and-contributing-to-zcash/60650"
+  },
+  "schema": "zcash-fast-event/1"
+}
