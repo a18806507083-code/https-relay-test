@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-30T00:58:18Z",
+  "last_run_at": "2026-12-30T07:34:23Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-29T19:23:07Z",
+      "cutoff": "2026-12-30T00:28:18Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-29T19:23:07Z",
+      "cutoff": "2026-12-30T00:28:18Z",
       "matches": 2,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-29T19:23:07Z",
+      "cutoff": "2026-12-30T00:28:18Z",
       "matches": 5,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-29T19:23:07Z",
-      "matches": 1,
+      "cutoff": "2026-12-30T00:28:18Z",
+      "matches": 0,
       "status": "PASS"
     }
   },
@@ -5581,6 +5581,22 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5777",
       "first_seen_at": "2026-12-30T00:58:18Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60649": {
+      "created_at": "2026-12-30T05:39:57.883Z",
+      "display": "60649 Zcash Côte d’Ivoire – Community Development Proposal 2027",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5783",
+      "first_seen_at": "2026-12-30T07:34:23Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60650": {
+      "created_at": "2026-12-30T06:53:42.431Z",
+      "display": "60650 Getting to Know Me: Seven Months of Learning, Creating and Contributing to Zcash",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5781",
+      "first_seen_at": "2026-12-30T07:34:23Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -19231,6 +19247,46 @@
       "first_seen_at": "2026-12-30T00:58:18Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1517511665": {
+      "created_at": "2026-12-30T03:12:22Z",
+      "display": "zmanian/rex_zec",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5785",
+      "first_seen_at": "2026-12-30T07:34:23Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1517513396": {
+      "created_at": "2026-12-30T03:14:34Z",
+      "display": "dazhima-muse/italian-101",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5784",
+      "first_seen_at": "2026-12-30T07:34:23Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1517701481": {
+      "created_at": "2026-12-30T06:49:28Z",
+      "display": "krithikramesh0708-cyber/Thesis",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5782",
+      "first_seen_at": "2026-12-30T07:34:23Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1517710428": {
+      "created_at": "2026-12-30T06:58:11Z",
+      "display": "easybandz777/zcash-pqc-verify",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5780",
+      "first_seen_at": "2026-12-30T07:34:23Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1517737115": {
+      "created_at": "2026-12-30T07:24:57Z",
+      "display": "fernandodilland/difficulty",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5779",
+      "first_seen_at": "2026-12-30T07:34:23Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -21275,9 +21331,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-30T00:58:18Z",
-    "forum": "2026-12-30T00:58:18Z",
-    "github": "2026-12-30T00:58:18Z",
-    "zcg": "2026-12-30T00:58:18Z"
+    "fixed_orgs": "2026-12-30T07:34:23Z",
+    "forum": "2026-12-30T07:34:23Z",
+    "github": "2026-12-30T07:34:23Z",
+    "zcg": "2026-12-30T07:34:23Z"
   }
 }
