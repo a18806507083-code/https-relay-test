@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T02:48:59Z",
+    "detected_at": "2026-12-31T08:39:55Z",
+    "display": "revalNG/vipor-verus-miner",
+    "key": "repo:1518916543",
+    "metadata": {
+      "description": "VerusHash 2.2/2.3 CPU miner in Rust with Android app (Vipor Verus Miner), VIPoR Stratum + account dashboard",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "revalNG/vipor-verus-miner",
+      "homepage": null,
+      "pushed_at": "2026-12-31T04:40:17Z",
+      "tech_signals": [
+        "wallet/payment",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1518916543,
+    "url": "https://github.com/revalNG/vipor-verus-miner"
+  },
+  "schema": "zcash-fast-event/1"
+}
