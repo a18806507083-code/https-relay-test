@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T17:45:39Z",
+    "detected_at": "2026-12-31T22:15:03Z",
+    "display": "ZKOrchid/zkOrchid",
+    "key": "repo:1519771219",
+    "metadata": {
+      "description": "A domain-specific language for Zcash. Write private logic, generate Halo 2 proofs, and build shielded testnet payment requests.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "ZKOrchid/zkOrchid",
+      "homepage": "https://zkorchid.com",
+      "pushed_at": "2026-12-31T18:11:00Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1519771219,
+    "url": "https://github.com/ZKOrchid/zkOrchid"
+  },
+  "schema": "zcash-fast-event/1"
+}
