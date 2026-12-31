@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T00:17:13Z",
+    "detected_at": "2026-12-31T01:53:31Z",
+    "display": "michele1812/mick-s-do-nothing",
+    "key": "repo:1518802642",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "michele1812/mick-s-do-nothing",
+      "homepage": null,
+      "pushed_at": "2026-12-31T01:51:00Z",
+      "tech_signals": [
+        "node/indexer",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1518802642,
+    "url": "https://github.com/michele1812/mick-s-do-nothing"
+  },
+  "schema": "zcash-fast-event/1"
+}
