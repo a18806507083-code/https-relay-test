@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-30T22:34:52Z",
+    "detected_at": "2026-12-31T01:53:31Z",
+    "display": "Lowryo/zoramine-store",
+    "key": "repo:1518725423",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Lowryo/zoramine-store",
+      "homepage": null,
+      "pushed_at": "2026-12-31T00:17:44Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1518725423,
+    "url": "https://github.com/Lowryo/zoramine-store"
+  },
+  "schema": "zcash-fast-event/1"
+}
