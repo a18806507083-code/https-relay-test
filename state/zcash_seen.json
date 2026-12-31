@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-30T21:34:02Z",
+  "last_run_at": "2026-12-31T01:53:31Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-30T14:59:43Z",
+      "cutoff": "2026-12-30T21:04:02Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-30T14:59:43Z",
-      "matches": 5,
+      "cutoff": "2026-12-30T21:04:02Z",
+      "matches": 2,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-30T14:59:43Z",
-      "matches": 4,
+      "cutoff": "2026-12-30T21:04:02Z",
+      "matches": 2,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-30T14:59:43Z",
-      "matches": 1,
+      "cutoff": "2026-12-30T21:04:02Z",
+      "matches": 0,
       "status": "PASS"
     }
   },
@@ -5645,6 +5645,22 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5797",
       "first_seen_at": "2026-12-30T21:34:02Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60692": {
+      "created_at": "2026-12-30T22:04:18.737Z",
+      "display": "60692 Zallet 0.1.0-beta.6 is available",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5814",
+      "first_seen_at": "2026-12-31T01:53:31Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60693": {
+      "created_at": "2026-12-31T00:33:39.118Z",
+      "display": "60693 Zokor: Zakura Node and Solo Pool for Umbrel",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5811",
+      "first_seen_at": "2026-12-31T01:53:31Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -19439,6 +19455,22 @@
       "first_seen_at": "2026-12-30T21:34:02Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1518725423": {
+      "created_at": "2026-12-30T22:34:52Z",
+      "display": "Lowryo/zoramine-store",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5813",
+      "first_seen_at": "2026-12-31T01:53:31Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1518802642": {
+      "created_at": "2026-12-31T00:17:13Z",
+      "display": "michele1812/mick-s-do-nothing",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5812",
+      "first_seen_at": "2026-12-31T01:53:31Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -21499,9 +21531,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-30T21:34:02Z",
-    "forum": "2026-12-30T21:34:02Z",
-    "github": "2026-12-30T21:34:02Z",
-    "zcg": "2026-12-30T21:34:02Z"
+    "fixed_orgs": "2026-12-31T01:53:31Z",
+    "forum": "2026-12-31T01:53:31Z",
+    "github": "2026-12-31T01:53:31Z",
+    "zcg": "2026-12-31T01:53:31Z"
   }
 }
