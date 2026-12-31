@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T06:36:33Z",
+    "detected_at": "2026-12-31T08:39:55Z",
+    "display": "PQWeb3/libzcashbonsai-demo",
+    "key": "repo:1519104897",
+    "metadata": {
+      "description": "A strict C99, zero-heap, verify-only prototype for Zcash Bonsai (ZIP 274) signature verification, passing all official KAT vectors.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "PQWeb3/libzcashbonsai-demo",
+      "homepage": null,
+      "pushed_at": "2026-12-31T08:14:05Z",
+      "tech_signals": [
+        "SDK/library",
+        "protocol/ZK",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1519104897,
+    "url": "https://github.com/PQWeb3/libzcashbonsai-demo"
+  },
+  "schema": "zcash-fast-event/1"
+}
