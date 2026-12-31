@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T17:02:11Z",
+    "detected_at": "2026-12-31T22:15:03Z",
+    "display": "Supercoolkayy/zcash-memo-recovery",
+    "key": "repo:1519728793",
+    "metadata": {
+      "description": "Zcash wallet restore tests for payments and zero-value memos after long gaps in address use.",
+      "direct_signals": [
+        "Zcash",
+        "librustzcash"
+      ],
+      "full_name": "Supercoolkayy/zcash-memo-recovery",
+      "homepage": null,
+      "pushed_at": "2026-12-31T17:07:34Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1519728793,
+    "url": "https://github.com/Supercoolkayy/zcash-memo-recovery"
+  },
+  "schema": "zcash-fast-event/1"
+}
