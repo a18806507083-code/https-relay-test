@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-31T08:39:55Z",
+  "last_run_at": "2026-12-31T16:43:40Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-31T01:23:31Z",
+      "cutoff": "2026-12-31T08:09:55Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-31T01:23:31Z",
-      "matches": 1,
+      "cutoff": "2026-12-31T08:09:55Z",
+      "matches": 3,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-31T01:23:31Z",
-      "matches": 5,
+      "cutoff": "2026-12-31T08:09:55Z",
+      "matches": 6,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-31T01:23:31Z",
+      "cutoff": "2026-12-31T08:09:55Z",
       "matches": 1,
       "status": "PASS"
     }
@@ -5669,6 +5669,30 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5817",
       "first_seen_at": "2026-12-31T08:39:55Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60699": {
+      "created_at": "2026-12-31T13:16:48.416Z",
+      "display": "60699 Paj: Your Bank Account Just Got a u1 Address",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5827",
+      "first_seen_at": "2026-12-31T16:43:40Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60702": {
+      "created_at": "2026-12-31T13:19:51.461Z",
+      "display": "60702 Grant Application - librustzcash PCZT (ZIP-374 / ZIP-48) Security Review, Conformance Suite & Fuzzing Harness ($42,000)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5826",
+      "first_seen_at": "2026-12-31T16:43:40Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60705": {
+      "created_at": "2026-12-31T15:36:33.104Z",
+      "display": "60705 Introducing zipherd: a fast, open-source Zcash wallet server",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5823",
+      "first_seen_at": "2026-12-31T16:43:40Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -19519,6 +19543,54 @@
       "first_seen_at": "2026-12-31T08:39:55Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1519228562": {
+      "created_at": "2026-12-31T08:45:28Z",
+      "display": "collector32/prisma-dex-sdk",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5831",
+      "first_seen_at": "2026-12-31T16:43:40Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1519232022": {
+      "created_at": "2026-12-31T08:48:58Z",
+      "display": "cranycrane/dont-tax-bitcoin",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5830",
+      "first_seen_at": "2026-12-31T16:43:40Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1519422948": {
+      "created_at": "2026-12-31T12:04:25Z",
+      "display": "yellowelise/Passo77",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5829",
+      "first_seen_at": "2026-12-31T16:43:40Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1519532489": {
+      "created_at": "2026-12-31T13:53:45Z",
+      "display": "oxomorphean/ripcord",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5825",
+      "first_seen_at": "2026-12-31T16:43:40Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1519612451": {
+      "created_at": "2026-12-31T15:10:00Z",
+      "display": "tolza0/tlzbox-movie-hub",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5824",
+      "first_seen_at": "2026-12-31T16:43:40Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1519700709": {
+      "created_at": "2026-12-31T16:34:58Z",
+      "display": "i-oeng/zatrun-cli",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5822",
+      "first_seen_at": "2026-12-31T16:43:40Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -21582,14 +21654,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5818",
       "first_seen_at": "2026-12-31T08:39:55Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7410104514": {
+      "created_at": "2026-12-31T12:42:43Z",
+      "display": "#718 Grant Application - Scallop Payments Inc.",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5828",
+      "first_seen_at": "2026-12-31T16:43:40Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-31T08:39:55Z",
-    "forum": "2026-12-31T08:39:55Z",
-    "github": "2026-12-31T08:39:55Z",
-    "zcg": "2026-12-31T08:39:55Z"
+    "fixed_orgs": "2026-12-31T16:43:40Z",
+    "forum": "2026-12-31T16:43:40Z",
+    "github": "2026-12-31T16:43:40Z",
+    "zcg": "2026-12-31T16:43:40Z"
   }
 }
