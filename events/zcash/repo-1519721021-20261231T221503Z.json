@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T16:54:30Z",
+    "detected_at": "2026-12-31T22:15:03Z",
+    "display": "PirateNetwork/piratechain.com",
+    "key": "repo:1519721021",
+    "metadata": {
+      "description": "Official website for Pirate Chain (ARRR): privacy-by-default cryptocurrency with mandatory zk-SNARKs, Ironwood shielded pool, dPoW, Stashi Wallet, and vARRR.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "PirateNetwork/piratechain.com",
+      "homepage": "https://piratechain.com",
+      "pushed_at": "2026-12-31T17:40:36Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1519721021,
+    "url": "https://github.com/PirateNetwork/piratechain.com"
+  },
+  "schema": "zcash-fast-event/1"
+}
