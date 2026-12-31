@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-31T01:53:31Z",
+  "last_run_at": "2026-12-31T08:39:55Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-30T21:04:02Z",
+      "cutoff": "2026-12-31T01:23:31Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-30T21:04:02Z",
-      "matches": 2,
+      "cutoff": "2026-12-31T01:23:31Z",
+      "matches": 1,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-30T21:04:02Z",
-      "matches": 2,
+      "cutoff": "2026-12-31T01:23:31Z",
+      "matches": 5,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-30T21:04:02Z",
-      "matches": 0,
+      "cutoff": "2026-12-31T01:23:31Z",
+      "matches": 1,
       "status": "PASS"
     }
   },
@@ -5661,6 +5661,14 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5811",
       "first_seen_at": "2026-12-31T01:53:31Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60694": {
+      "created_at": "2026-12-31T05:26:06.709Z",
+      "display": "60694 Grant Application - Recipient Payability: shared test vectors and wallet rules for paying unified addresses as pools change ($15,000)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5817",
+      "first_seen_at": "2026-12-31T08:39:55Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -19471,6 +19479,46 @@
       "first_seen_at": "2026-12-31T01:53:31Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1518916543": {
+      "created_at": "2026-12-31T02:48:59Z",
+      "display": "revalNG/vipor-verus-miner",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5821",
+      "first_seen_at": "2026-12-31T08:39:55Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1518965285": {
+      "created_at": "2026-12-31T03:51:55Z",
+      "display": "JeremiahR/zecstats_core",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5820",
+      "first_seen_at": "2026-12-31T08:39:55Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1519011540": {
+      "created_at": "2026-12-31T04:50:24Z",
+      "display": "rizzUmahadi/merkle-proofs",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5819",
+      "first_seen_at": "2026-12-31T08:39:55Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1519104897": {
+      "created_at": "2026-12-31T06:36:33Z",
+      "display": "PQWeb3/libzcashbonsai-demo",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5816",
+      "first_seen_at": "2026-12-31T08:39:55Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1519171394": {
+      "created_at": "2026-12-31T07:46:35Z",
+      "display": "DanilaGrinRus/mimblewimble-switch-mode",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5815",
+      "first_seen_at": "2026-12-31T08:39:55Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -21526,14 +21574,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5798",
       "first_seen_at": "2026-12-30T21:34:02Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7403332367": {
+      "created_at": "2026-12-31T05:19:09Z",
+      "display": "#717 Grant Application - Recipient Payability: shared test vectors and wallet rules for paying unified addresses as pools change",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5818",
+      "first_seen_at": "2026-12-31T08:39:55Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-31T01:53:31Z",
-    "forum": "2026-12-31T01:53:31Z",
-    "github": "2026-12-31T01:53:31Z",
-    "zcg": "2026-12-31T01:53:31Z"
+    "fixed_orgs": "2026-12-31T08:39:55Z",
+    "forum": "2026-12-31T08:39:55Z",
+    "github": "2026-12-31T08:39:55Z",
+    "zcg": "2026-12-31T08:39:55Z"
   }
 }
