@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T00:33:39.118Z",
+    "detected_at": "2026-12-31T01:53:31Z",
+    "display": "60693 Zokor: Zakura Node and Solo Pool for Umbrel",
+    "key": "forum:60693",
+    "metadata": {
+      "category_id": 13,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "zokor-zakura-node-and-solo-pool-for-umbrel",
+      "title": "Zokor: Zakura Node and Solo Pool for Umbrel",
+      "topic_id": 60693
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60693,
+    "url": "https://forum.zcashcommunity.com/t/zokor-zakura-node-and-solo-pool-for-umbrel/60693"
+  },
+  "schema": "zcash-fast-event/1"
+}
