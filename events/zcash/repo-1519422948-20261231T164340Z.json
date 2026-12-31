@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T12:04:25Z",
+    "detected_at": "2026-12-31T16:43:40Z",
+    "display": "yellowelise/Passo77",
+    "key": "repo:1519422948",
+    "metadata": {
+      "description": "Extraction shooter 3D per Windows. Scegli un compagno, recupera il bottino e resisti all’orda fino all’estrazione. Gioco in italiano, guida e schermate.",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "yellowelise/Passo77",
+      "homepage": "https://yellowelise.github.io/Passo77/",
+      "pushed_at": "2026-12-31T15:08:40Z",
+      "tech_signals": [
+        "node/indexer",
+        "DeFi/asset",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1519422948,
+    "url": "https://github.com/yellowelise/Passo77"
+  },
+  "schema": "zcash-fast-event/1"
+}
