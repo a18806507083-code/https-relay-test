@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T13:53:45Z",
+    "detected_at": "2026-12-31T16:43:40Z",
+    "display": "oxomorphean/ripcord",
+    "key": "repo:1519532489",
+    "metadata": {
+      "description": "A private stop-loss for ZEC. One sentence, kept in your browser; when your price breaks, shielded ZEC becomes USDT on BNB Chain.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "oxomorphean/ripcord",
+      "homepage": "https://ripcord-flax.vercel.app",
+      "pushed_at": "2026-12-31T14:35:26Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1519532489,
+    "url": "https://github.com/oxomorphean/ripcord"
+  },
+  "schema": "zcash-fast-event/1"
+}
