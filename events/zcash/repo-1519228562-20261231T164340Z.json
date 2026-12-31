@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T08:45:28Z",
+    "detected_at": "2026-12-31T16:43:40Z",
+    "display": "collector32/prisma-dex-sdk",
+    "key": "repo:1519228562",
+    "metadata": {
+      "description": "PRISMA DEX — Arbitrum One 0.000% Fee Perpetuals Bot SDK & Verified Smart Contracts | Discord: https://discord.gg/azyCys62Jr",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "collector32/prisma-dex-sdk",
+      "homepage": "https://prismadex.xyz",
+      "pushed_at": "2026-12-31T10:27:52Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1519228562,
+    "url": "https://github.com/collector32/prisma-dex-sdk"
+  },
+  "schema": "zcash-fast-event/1"
+}
