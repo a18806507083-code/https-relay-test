@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2026-12-31T16:43:40Z",
+  "last_run_at": "2026-12-31T22:15:03Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2026-12-31T08:09:55Z",
+      "cutoff": "2026-12-31T16:13:40Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2026-12-31T08:09:55Z",
+      "cutoff": "2026-12-31T16:13:40Z",
       "matches": 3,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2026-12-31T08:09:55Z",
-      "matches": 6,
+      "cutoff": "2026-12-31T16:13:40Z",
+      "matches": 9,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2026-12-31T08:09:55Z",
+      "cutoff": "2026-12-31T16:13:40Z",
       "matches": 1,
       "status": "PASS"
     }
@@ -5693,6 +5693,30 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5823",
       "first_seen_at": "2026-12-31T16:43:40Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60706": {
+      "created_at": "2026-12-31T17:34:32.398Z",
+      "display": "60706 Grant Application - P.CASH: Open-Source Multiplatform Zcash SDK Development ($30,000)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5839",
+      "first_seen_at": "2026-12-31T22:15:03Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60707": {
+      "created_at": "2026-12-31T18:31:19.956Z",
+      "display": "60707 CampuZ Platform 2027",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5836",
+      "first_seen_at": "2026-12-31T22:15:03Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60712": {
+      "created_at": "2026-12-31T21:21:52.823Z",
+      "display": "60712 Gleyo 2026: What We Built, What We Learned, and What's Next",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5834",
+      "first_seen_at": "2026-12-31T22:15:03Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -19591,6 +19615,70 @@
       "first_seen_at": "2026-12-31T16:43:40Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1519717044": {
+      "created_at": "2026-12-31T16:50:46Z",
+      "display": "dantelerario/elerik",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5843",
+      "first_seen_at": "2026-12-31T22:15:03Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1519721021": {
+      "created_at": "2026-12-31T16:54:30Z",
+      "display": "PirateNetwork/piratechain.com",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5842",
+      "first_seen_at": "2026-12-31T22:15:03Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1519728793": {
+      "created_at": "2026-12-31T17:02:11Z",
+      "display": "Supercoolkayy/zcash-memo-recovery",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5841",
+      "first_seen_at": "2026-12-31T22:15:03Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1519771219": {
+      "created_at": "2026-12-31T17:45:39Z",
+      "display": "ZKOrchid/zkOrchid",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5838",
+      "first_seen_at": "2026-12-31T22:15:03Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1519782292": {
+      "created_at": "2026-12-31T17:57:24Z",
+      "display": "MediaVaultDev/PhoenixNetwork",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5837",
+      "first_seen_at": "2026-12-31T22:15:03Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1519852558": {
+      "created_at": "2026-12-31T19:20:12Z",
+      "display": "predgeAI/cipherpay-refund-demo",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5835",
+      "first_seen_at": "2026-12-31T22:15:03Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1519942562": {
+      "created_at": "2026-12-31T21:28:25Z",
+      "display": "michele1812/mick-s-do-nothing-multiplayer-TEST-",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5833",
+      "first_seen_at": "2026-12-31T22:15:03Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1519959543": {
+      "created_at": "2026-12-31T21:55:27Z",
+      "display": "dnxtech/same-seller-seal",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5832",
+      "first_seen_at": "2026-12-31T22:15:03Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -21662,14 +21750,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5828",
       "first_seen_at": "2026-12-31T16:43:40Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7415168883": {
+      "created_at": "2026-12-31T17:31:13Z",
+      "display": "#719 Grant Application - P.CASH: Open-Source Multiplatform Zcash SDK Development",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5840",
+      "first_seen_at": "2026-12-31T22:15:03Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2026-12-31T16:43:40Z",
-    "forum": "2026-12-31T16:43:40Z",
-    "github": "2026-12-31T16:43:40Z",
-    "zcg": "2026-12-31T16:43:40Z"
+    "fixed_orgs": "2026-12-31T22:15:03Z",
+    "forum": "2026-12-31T22:15:03Z",
+    "github": "2026-12-31T22:15:03Z",
+    "zcg": "2026-12-31T22:15:03Z"
   }
 }
