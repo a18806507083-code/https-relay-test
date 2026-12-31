@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T13:19:51.461Z",
+    "detected_at": "2026-12-31T16:43:40Z",
+    "display": "60702 Grant Application - librustzcash PCZT (ZIP-374 / ZIP-48) Security Review, Conformance Suite & Fuzzing Harness ($42,000)",
+    "key": "forum:60702",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-librustzcash-pczt-zip-374-zip-48-security-review-conformance-suite-fuzzing-harness-42-000",
+      "title": "Grant Application - librustzcash PCZT (ZIP-374 / ZIP-48) Security Review, Conformance Suite & Fuzzing Harness ($42,000)",
+      "topic_id": 60702
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60702,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-librustzcash-pczt-zip-374-zip-48-security-review-conformance-suite-fuzzing-harness-42-000/60702"
+  },
+  "schema": "zcash-fast-event/1"
+}
