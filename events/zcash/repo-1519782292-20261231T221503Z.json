@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T17:57:24Z",
+    "detected_at": "2026-12-31T22:15:03Z",
+    "display": "MediaVaultDev/PhoenixNetwork",
+    "key": "repo:1519782292",
+    "metadata": {
+      "description": "Phoenix Network — sovereign microblogging combining everything needed for comfort and convenience while stripping away everything unnecessary for user privacy and security.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "MediaVaultDev/PhoenixNetwork",
+      "homepage": "https://phoenix-alpha.duckdns.org",
+      "pushed_at": "2026-12-31T21:19:23Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1519782292,
+    "url": "https://github.com/MediaVaultDev/PhoenixNetwork"
+  },
+  "schema": "zcash-fast-event/1"
+}
