@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T13:16:48.416Z",
+    "detected_at": "2026-12-31T16:43:40Z",
+    "display": "60699 Paj: Your Bank Account Just Got a u1 Address",
+    "key": "forum:60699",
+    "metadata": {
+      "category_id": 16,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "paj-your-bank-account-just-got-a-u1-address",
+      "title": "Paj: Your Bank Account Just Got a u1 Address",
+      "topic_id": 60699
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60699,
+    "url": "https://forum.zcashcommunity.com/t/paj-your-bank-account-just-got-a-u1-address/60699"
+  },
+  "schema": "zcash-fast-event/1"
+}
