@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T21:28:25Z",
+    "detected_at": "2026-12-31T22:15:03Z",
+    "display": "michele1812/mick-s-do-nothing-multiplayer-TEST-",
+    "key": "repo:1519942562",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "michele1812/mick-s-do-nothing-multiplayer-TEST-",
+      "homepage": null,
+      "pushed_at": "2026-12-31T22:08:51Z",
+      "tech_signals": [
+        "node/indexer",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1519942562,
+    "url": "https://github.com/michele1812/mick-s-do-nothing-multiplayer-TEST-"
+  },
+  "schema": "zcash-fast-event/1"
+}
