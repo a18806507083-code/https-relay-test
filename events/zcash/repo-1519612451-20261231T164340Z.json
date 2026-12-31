@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T15:10:00Z",
+    "detected_at": "2026-12-31T16:43:40Z",
+    "display": "tolza0/tlzbox-movie-hub",
+    "key": "repo:1519612451",
+    "metadata": {
+      "description": "tlzbox: a movie hub on a computer you own. Mac, Windows and Linux. Arrives empty, on purpose.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "tolza0/tlzbox-movie-hub",
+      "homepage": "https://get.tlzbox.xyz",
+      "pushed_at": "2026-12-31T15:10:19Z",
+      "tech_signals": [
+        "wallet/payment",
+        "node/indexer",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1519612451,
+    "url": "https://github.com/tolza0/tlzbox-movie-hub"
+  },
+  "schema": "zcash-fast-event/1"
+}
