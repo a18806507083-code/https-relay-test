@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T18:31:19.956Z",
+    "detected_at": "2026-12-31T22:15:03Z",
+    "display": "60707 CampuZ Platform 2027",
+    "key": "forum:60707",
+    "metadata": {
+      "category_id": 16,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "campuz-platform-2027",
+      "title": "CampuZ Platform 2027",
+      "topic_id": 60707
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60707,
+    "url": "https://forum.zcashcommunity.com/t/campuz-platform-2027/60707"
+  },
+  "schema": "zcash-fast-event/1"
+}
