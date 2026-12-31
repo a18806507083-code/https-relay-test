@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T07:46:35Z",
+    "detected_at": "2026-12-31T08:39:55Z",
+    "display": "DanilaGrinRus/mimblewimble-switch-mode",
+    "key": "repo:1519171394",
+    "metadata": {
+      "description": "Research prototype: perfectly binding switch-pair outputs for Mimblewimble on secp256k1, a statistically sound range proof (RP2) and hash-only spend signatures (GOTS), so neither inflation nor theft is possible for a discrete-log solver. Not reviewed.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "DanilaGrinRus/mimblewimble-switch-mode",
+      "homepage": null,
+      "pushed_at": "2026-12-31T07:46:40Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1519171394,
+    "url": "https://github.com/DanilaGrinRus/mimblewimble-switch-mode"
+  },
+  "schema": "zcash-fast-event/1"
+}
