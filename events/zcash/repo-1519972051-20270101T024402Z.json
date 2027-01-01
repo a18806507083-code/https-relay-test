@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T22:16:28Z",
+    "detected_at": "2027-01-01T02:44:02Z",
+    "display": "wasely/awesome-post-quantum-crypto",
+    "key": "repo:1519972051",
+    "metadata": {
+      "description": "Curated list of post-quantum cryptography resources for blockchain developers",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "wasely/awesome-post-quantum-crypto",
+      "homepage": null,
+      "pushed_at": "2026-12-31T22:16:34Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1519972051,
+    "url": "https://github.com/wasely/awesome-post-quantum-crypto"
+  },
+  "schema": "zcash-fast-event/1"
+}
