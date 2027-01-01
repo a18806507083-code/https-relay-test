@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T19:26:14Z",
+    "detected_at": "2027-01-01T23:33:25Z",
+    "display": "fernandodilland/sigvet",
+    "key": "repo:1520912428",
+    "metadata": {
+      "description": "Feeds a signature verifier the variants of a good signature that the standard says to reject: ECDSA, Ed25519, BIP 340 and ML-DSA.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "fernandodilland/sigvet",
+      "homepage": "https://docs.rs/sigvet",
+      "pushed_at": "2027-01-01T19:33:12Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1520912428,
+    "url": "https://github.com/fernandodilland/sigvet"
+  },
+  "schema": "zcash-fast-event/1"
+}
