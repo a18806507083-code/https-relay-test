@@ -1,0 +1,33 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T19:51:18Z",
+    "detected_at": "2027-01-01T23:33:25Z",
+    "display": "Kubudak90/celari-extension",
+    "key": "repo:1520934242",
+    "metadata": {
+      "description": "Source of the Celari Chrome extension: a self-custodial, shielded Zcash wallet by Arcora Labs",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "librustzcash",
+        "node/indexer"
+      ],
+      "full_name": "Kubudak90/celari-extension",
+      "homepage": "https://celariwallet.com",
+      "pushed_at": "2027-01-01T20:02:03Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1520934242,
+    "url": "https://github.com/Kubudak90/celari-extension"
+  },
+  "schema": "zcash-fast-event/1"
+}
