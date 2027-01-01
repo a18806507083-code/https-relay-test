@@ -1,0 +1,18 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T19:43:05Z",
+    "detected_at": "2027-01-01T23:33:25Z",
+    "display": "#726 Grant Application - Repo Privacy Guard for Zcash",
+    "key": "zcg:7435885945",
+    "metadata": {
+      "author": "mohedwa1234-rgb",
+      "issue_number": 726,
+      "labels": [],
+      "title": "Grant Application - Repo Privacy Guard for Zcash"
+    },
+    "source": "ZCG_NEW_ISSUE",
+    "stable_id": 7435885945,
+    "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/726"
+  },
+  "schema": "zcash-fast-event/1"
+}
