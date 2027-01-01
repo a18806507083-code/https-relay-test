@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T16:50:06Z",
+    "description": "GAME NESR3 is a Web3 Gaming Ecosystem powered by $NES3 on Robinhood Chain, designed for in-game payments, game upgrades, digital items, player rewards, and blockchain-powered gaming experiences.",
+    "detected_at": "2027-01-01T18:12:47Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH Blockscout"
+    ],
+    "full_name": "dafallh85/GAME-NESR3",
+    "homepage": null,
+    "html_url": "https://github.com/dafallh85/GAME-NESR3",
+    "pushed_at": "2027-01-01T17:26:59Z",
+    "repo_id": 1520763476,
+    "score": 9,
+    "tech_signals": [
+      "Derivatives",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
