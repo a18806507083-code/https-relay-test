@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T21:09:49.697Z",
+    "detected_at": "2027-01-01T23:33:25Z",
+    "display": "60738 One Day, They Might Laugh at Us… And I Really Hope They Do 😂",
+    "key": "forum:60738",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "one-day-they-might-laugh-at-us-and-i-really-hope-they-do",
+      "title": "One Day, They Might Laugh at Us… And I Really Hope They Do 😂",
+      "topic_id": 60738
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60738,
+    "url": "https://forum.zcashcommunity.com/t/one-day-they-might-laugh-at-us-and-i-really-hope-they-do/60738"
+  },
+  "schema": "zcash-fast-event/1"
+}
