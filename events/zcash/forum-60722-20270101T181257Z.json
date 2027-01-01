@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T13:19:50.046Z",
+    "detected_at": "2027-01-01T18:12:57Z",
+    "display": "60722 Grant Application - Shielded Receipts: Acceptance-Locked Payment Requests for Zcash Freelance Work",
+    "key": "forum:60722",
+    "metadata": {
+      "category_id": 33,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-shielded-receipts-acceptance-locked-payment-requests-for-zcash-freelance-work",
+      "title": "Grant Application - Shielded Receipts: Acceptance-Locked Payment Requests for Zcash Freelance Work",
+      "topic_id": 60722
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60722,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-shielded-receipts-acceptance-locked-payment-requests-for-zcash-freelance-work/60722"
+  },
+  "schema": "zcash-fast-event/1"
+}
