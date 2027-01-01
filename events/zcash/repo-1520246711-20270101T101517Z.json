@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T06:33:35Z",
+    "detected_at": "2027-01-01T10:15:17Z",
+    "display": "TimeSnapX/zec-snap",
+    "key": "repo:1520246711",
+    "metadata": {
+      "description": "ZECSnap — Privacy-native application that converts real-world objects into Zcash (ZEC) value in real time.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "TimeSnapX/zec-snap",
+      "homepage": "https://timesnapx.github.io/zec-snap/",
+      "pushed_at": "2027-01-01T06:33:40Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1520246711,
+    "url": "https://github.com/TimeSnapX/zec-snap"
+  },
+  "schema": "zcash-fast-event/1"
+}
