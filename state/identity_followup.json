@@ -8352,9 +8352,9 @@
       "verified_fingerprint": "67e06d215af136920bd7c97a2a1e40f13b16394d24f6247fcb703ec46bea129e",
       "failed_fingerprints": {
         "893d00f0ac9f7c8834a17419b54fe2202abf8a04281bd42005c388032d4f74d7": 1,
-        "7a973e8e777d457d5f4055e1f9c17a36297bf9afaa5e680dda22e6546d7d431e": 1
+        "7a973e8e777d457d5f4055e1f9c17a36297bf9afaa5e680dda22e6546d7d431e": 2
       },
-      "last_verify_error": "Error: Access denied by policy settings (Request ID: 0403:3D8D0C:105D0E:12BA02:6B37D865)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+      "last_verify_error": "Error: Access denied by policy settings (Request ID: 1038:1CB9A8:1236B5A:14C205C:6B382CC0)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
     },
     "repo:mnemosphere-org/mnemosphere-protocol": {
       "source": "repo",
@@ -12165,6 +12165,6 @@
     "zcg:5494790128: HTTP Error 404: Not Found: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/issues/issues#get-an-issue\",\"status\":\"404\"}"
   ],
   "last_verify_errors": [
-    "repo:alvorado-lab/zec-wallet: Error: Access denied by policy settings (Request ID: 0403:3D8D0C:105D0E:12BA02:6B37D865)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
+    "repo:alvorado-lab/zec-wallet: Error: Access denied by policy settings (Request ID: 1038:1CB9A8:1236B5A:14C205C:6B382CC0)\n\nYour Copilot CLI policy setting may be preventing access. This can happen when:\n  • Your organization has restricted Copilot access\n  • Your Copilot subscription does not include this feature\n  • Required policies have not been enabled by your administrator\n\nTo resolve this, visit your Copilot settings: https://github.com/settings/copilot\n"
   ]
 }
