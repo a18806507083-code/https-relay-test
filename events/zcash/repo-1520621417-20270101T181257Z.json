@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T14:27:41Z",
+    "detected_at": "2027-01-01T18:12:57Z",
+    "display": "api-evangelist/zeczo-com",
+    "key": "repo:1520621417",
+    "metadata": {
+      "description": "Company profile (portfolio lead) — ZECZO",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "api-evangelist/zeczo-com",
+      "homepage": null,
+      "pushed_at": "2027-01-01T14:28:05Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1520621417,
+    "url": "https://github.com/api-evangelist/zeczo-com"
+  },
+  "schema": "zcash-fast-event/1"
+}
