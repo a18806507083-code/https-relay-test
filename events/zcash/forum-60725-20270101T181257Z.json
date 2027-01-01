@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T14:25:20.136Z",
+    "detected_at": "2027-01-01T18:12:57Z",
+    "display": "60725 Who is omega wolf?",
+    "key": "forum:60725",
+    "metadata": {
+      "category_id": 41,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "who-is-omega-wolf",
+      "title": "Who is omega wolf?",
+      "topic_id": 60725
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60725,
+    "url": "https://forum.zcashcommunity.com/t/who-is-omega-wolf/60725"
+  },
+  "schema": "zcash-fast-event/1"
+}
