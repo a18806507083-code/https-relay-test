@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T22:45:06.271Z",
+    "detected_at": "2027-01-01T23:33:25Z",
+    "display": "60743 31 Days, 31 Videos: One Zcash Project at a Time",
+    "key": "forum:60743",
+    "metadata": {
+      "category_id": 31,
+      "posters": [
+        "Original Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "31-days-31-videos-one-zcash-project-at-a-time",
+      "title": "31 Days, 31 Videos: One Zcash Project at a Time",
+      "topic_id": 60743
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60743,
+    "url": "https://forum.zcashcommunity.com/t/31-days-31-videos-one-zcash-project-at-a-time/60743"
+  },
+  "schema": "zcash-fast-event/1"
+}
