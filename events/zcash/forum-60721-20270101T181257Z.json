@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T13:14:17.069Z",
+    "detected_at": "2027-01-01T18:12:57Z",
+    "display": "60721 Global Ambassador Elzz December 2026 Report",
+    "key": "forum:60721",
+    "metadata": {
+      "category_id": 33,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "global-ambassador-elzz-december-2026-report",
+      "title": "Global Ambassador Elzz December 2026 Report",
+      "topic_id": 60721
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60721,
+    "url": "https://forum.zcashcommunity.com/t/global-ambassador-elzz-december-2026-report/60721"
+  },
+  "schema": "zcash-fast-event/1"
+}
