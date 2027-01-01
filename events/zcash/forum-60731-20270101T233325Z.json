@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T20:00:03.868Z",
+    "detected_at": "2027-01-01T23:33:25Z",
+    "display": "60731 Zcash at the Turn of 2027",
+    "key": "forum:60731",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster",
+        "Frequent Poster",
+        "Recent Poster",
+        "Most Recent Poster"
+      ],
+      "slug": "zcash-at-the-turn-of-2027",
+      "title": "Zcash at the Turn of 2027",
+      "topic_id": 60731
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60731,
+    "url": "https://forum.zcashcommunity.com/t/zcash-at-the-turn-of-2027/60731"
+  },
+  "schema": "zcash-fast-event/1"
+}
