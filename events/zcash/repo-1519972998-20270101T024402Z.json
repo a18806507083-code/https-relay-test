@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T22:17:54Z",
+    "detected_at": "2027-01-01T02:44:02Z",
+    "display": "BAESY2/zecroute",
+    "key": "repo:1519972998",
+    "metadata": {
+      "description": "ZecRoute: non-custodial cross-chain swaps into shielded Zcash (Cloudflare Workers)",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "BAESY2/zecroute",
+      "homepage": null,
+      "pushed_at": "2026-12-31T22:18:00Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1519972998,
+    "url": "https://github.com/BAESY2/zecroute"
+  },
+  "schema": "zcash-fast-event/1"
+}
