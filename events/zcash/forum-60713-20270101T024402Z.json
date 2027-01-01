@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2026-12-31T22:35:46.154Z",
+    "detected_at": "2027-01-01T02:44:02Z",
+    "display": "60713 Grant Application - ZEC Route & ZecPocket: Open-Source Non-Custodial ZEC Swap Infrastructure, Shielded-by-Default UX & Wallet Integration",
+    "key": "forum:60713",
+    "metadata": {
+      "category_id": 33,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-zec-route-zecpocket-open-source-non-custodial-zec-swap-infrastructure-shielded-by-default-ux-wallet-integration",
+      "title": "Grant Application - ZEC Route & ZecPocket: Open-Source Non-Custodial ZEC Swap Infrastructure, Shielded-by-Default UX & Wallet Integration",
+      "topic_id": 60713
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60713,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-zec-route-zecpocket-open-source-non-custodial-zec-swap-infrastructure-shielded-by-default-ux-wallet-integration/60713"
+  },
+  "schema": "zcash-fast-event/1"
+}
