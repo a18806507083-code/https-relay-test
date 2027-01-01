@@ -1,0 +1,18 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T03:16:35Z",
+    "detected_at": "2027-01-01T10:15:17Z",
+    "display": "#721 Grant Application - Shielded Receipts: Acceptance-Locked Payment Requests for Zcash Freelance Work",
+    "key": "zcg:7423074432",
+    "metadata": {
+      "author": "KaviLI-prog",
+      "issue_number": 721,
+      "labels": [],
+      "title": "Grant Application - Shielded Receipts: Acceptance-Locked Payment Requests for Zcash Freelance Work"
+    },
+    "source": "ZCG_NEW_ISSUE",
+    "stable_id": 7423074432,
+    "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/721"
+  },
+  "schema": "zcash-fast-event/1"
+}
