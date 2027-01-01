@@ -1,0 +1,33 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T01:13:21Z",
+    "detected_at": "2027-01-01T02:44:02Z",
+    "display": "faroukobayanju/parry",
+    "key": "repo:1520067629",
+    "metadata": {
+      "description": "PARRY — Confidential ERC-7984 multi-lender credit on BNB Chain with Ghost Backstop silent auto-rescue and shielded Zcash receipts",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "faroukobayanju/parry",
+      "homepage": null,
+      "pushed_at": "2027-01-01T01:34:38Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1520067629,
+    "url": "https://github.com/faroukobayanju/parry"
+  },
+  "schema": "zcash-fast-event/1"
+}
