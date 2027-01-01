@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T03:29:20Z",
+    "detected_at": "2027-01-01T10:15:17Z",
+    "display": "Obsidian-Anvil/ObsidianAnvilWallet",
+    "key": "repo:1520139801",
+    "metadata": {
+      "description": "Self-custody, zero-telemetry, multi-chain crypto wallet with a pure-Rust core for Windows, macOS (Apple Silicon), Linux & Android. 54 chains, 18 staking networks, 0% markup.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "Obsidian-Anvil/ObsidianAnvilWallet",
+      "homepage": "https://discord.gg/HxNrfZfdAZ",
+      "pushed_at": "2027-01-01T03:53:55Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1520139801,
+    "url": "https://github.com/Obsidian-Anvil/ObsidianAnvilWallet"
+  },
+  "schema": "zcash-fast-event/1"
+}
