@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2027-01-01T18:12:57Z",
+  "last_run_at": "2027-01-01T23:33:25Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2027-01-01T09:45:17Z",
+      "cutoff": "2027-01-01T17:42:57Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2027-01-01T09:45:17Z",
-      "matches": 6,
-      "status": "PASS"
-    },
-    "github": {
-      "cutoff": "2027-01-01T09:45:17Z",
+      "cutoff": "2027-01-01T17:42:57Z",
       "matches": 5,
       "status": "PASS"
     },
+    "github": {
+      "cutoff": "2027-01-01T17:42:57Z",
+      "matches": 3,
+      "status": "PASS"
+    },
     "zcg": {
-      "cutoff": "2027-01-01T09:45:17Z",
+      "cutoff": "2027-01-01T17:42:57Z",
       "matches": 3,
       "status": "PASS"
     }
@@ -5773,6 +5773,46 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5860",
       "first_seen_at": "2027-01-01T18:12:57Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60731": {
+      "created_at": "2027-01-01T20:00:03.868Z",
+      "display": "60731 Zcash at the Turn of 2027",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5879",
+      "first_seen_at": "2027-01-01T23:33:25Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60738": {
+      "created_at": "2027-01-01T21:09:49.697Z",
+      "display": "60738 One Day, They Might Laugh at Us… And I Really Hope They Do 😂",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5875",
+      "first_seen_at": "2027-01-01T23:33:25Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60739": {
+      "created_at": "2027-01-01T21:20:24.216Z",
+      "display": "60739 Grant Application - Team 04 Zcash Wallet Safety and Claim Dashboard",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5874",
+      "first_seen_at": "2027-01-01T23:33:25Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60743": {
+      "created_at": "2027-01-01T22:45:06.271Z",
+      "display": "60743 31 Days, 31 Videos: One Zcash Project at a Time",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5873",
+      "first_seen_at": "2027-01-01T23:33:25Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60744": {
+      "created_at": "2027-01-01T23:25:02.191Z",
+      "display": "60744 Grant Application - ZEC Checkout Kit: self-hosted shielded ZEC payments for Next.js apps",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5872",
+      "first_seen_at": "2027-01-01T23:33:25Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -19847,6 +19887,30 @@
       "first_seen_at": "2027-01-01T18:12:57Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1520912428": {
+      "created_at": "2027-01-01T19:26:14Z",
+      "display": "fernandodilland/sigvet",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5882",
+      "first_seen_at": "2027-01-01T23:33:25Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1520934242": {
+      "created_at": "2027-01-01T19:51:18Z",
+      "display": "Kubudak90/celari-extension",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5880",
+      "first_seen_at": "2027-01-01T23:33:25Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1520956428": {
+      "created_at": "2027-01-01T20:17:15Z",
+      "display": "BAESY2/zec-route-bnb-shielded-swap",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5878",
+      "first_seen_at": "2027-01-01T23:33:25Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -21958,14 +22022,38 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5861",
       "first_seen_at": "2027-01-01T18:12:57Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7435885945": {
+      "created_at": "2027-01-01T19:43:05Z",
+      "display": "#726 Grant Application - Repo Privacy Guard for Zcash",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5881",
+      "first_seen_at": "2027-01-01T23:33:25Z",
+      "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7436816719": {
+      "created_at": "2027-01-01T20:46:57Z",
+      "display": "#727 Grant Application - ZEC Checkout Kit: self-hosted shielded ZEC payments for Next.js apps",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5877",
+      "first_seen_at": "2027-01-01T23:33:25Z",
+      "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7437099070": {
+      "created_at": "2027-01-01T21:06:20Z",
+      "display": "#728 Grant Application - Team 04 Zcash Wallet Safety and Claim Dashboard",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5876",
+      "first_seen_at": "2027-01-01T23:33:25Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2027-01-01T18:12:57Z",
-    "forum": "2027-01-01T18:12:57Z",
-    "github": "2027-01-01T18:12:57Z",
-    "zcg": "2027-01-01T18:12:57Z"
+    "fixed_orgs": "2027-01-01T23:33:25Z",
+    "forum": "2027-01-01T23:33:25Z",
+    "github": "2027-01-01T23:33:25Z",
+    "zcg": "2027-01-01T23:33:25Z"
   }
 }
