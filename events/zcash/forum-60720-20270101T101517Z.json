@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T10:04:34.408Z",
+    "detected_at": "2027-01-01T10:15:17Z",
+    "display": "60720 Happy New Year 2027: Building a Future of Privacy with Zcash! 🎉",
+    "key": "forum:60720",
+    "metadata": {
+      "category_id": 18,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "happy-new-year-2027-building-a-future-of-privacy-with-zcash",
+      "title": "Happy New Year 2027: Building a Future of Privacy with Zcash! 🎉",
+      "topic_id": 60720
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60720,
+    "url": "https://forum.zcashcommunity.com/t/happy-new-year-2027-building-a-future-of-privacy-with-zcash/60720"
+  },
+  "schema": "zcash-fast-event/1"
+}
