@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T14:55:30.723Z",
+    "detected_at": "2027-01-01T18:12:57Z",
+    "display": "60727 Grant Application – fanOS Zcash Creator Payments Toolkit ($25,000)",
+    "key": "forum:60727",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-fanos-zcash-creator-payments-toolkit-25-000",
+      "title": "Grant Application – fanOS Zcash Creator Payments Toolkit ($25,000)",
+      "topic_id": 60727
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60727,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-fanos-zcash-creator-payments-toolkit-25-000/60727"
+  },
+  "schema": "zcash-fast-event/1"
+}
