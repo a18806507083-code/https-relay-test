@@ -1,0 +1,33 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T13:20:28Z",
+    "detected_at": "2027-01-01T18:12:57Z",
+    "display": "dnxtech/stillwater",
+    "key": "repo:1520557314",
+    "metadata": {
+      "description": "Earn a fee for offering your shielded ZEC for sale at your price. BNB Chain + Zcash + Zama FHE, testnet.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "dnxtech/stillwater",
+      "homepage": "https://dnxtech.github.io/stillwater/",
+      "pushed_at": "2027-01-01T13:25:36Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1520557314,
+    "url": "https://github.com/dnxtech/stillwater"
+  },
+  "schema": "zcash-fast-event/1"
+}
