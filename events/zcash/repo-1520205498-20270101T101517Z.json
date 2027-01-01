@@ -1,0 +1,33 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T05:28:34Z",
+    "detected_at": "2027-01-01T10:15:17Z",
+    "display": "mkcarl/taz-faucet",
+    "key": "repo:1520205498",
+    "metadata": {
+      "description": "Open-source, self-hosted Zcash testnet (TAZ) shielded faucet with optional browser PoW, built with Go, React, and SQLite.",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "mkcarl/taz-faucet",
+      "homepage": "https://taz-faucet.mkcarl.com/",
+      "pushed_at": "2027-01-01T07:41:37Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1520205498,
+    "url": "https://github.com/mkcarl/taz-faucet"
+  },
+  "schema": "zcash-fast-event/1"
+}
