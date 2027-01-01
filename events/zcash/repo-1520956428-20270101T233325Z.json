@@ -1,0 +1,33 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T20:17:15Z",
+    "detected_at": "2027-01-01T23:33:25Z",
+    "display": "BAESY2/zec-route-bnb-shielded-swap",
+    "key": "repo:1520956428",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "node/indexer"
+      ],
+      "full_name": "BAESY2/zec-route-bnb-shielded-swap",
+      "homepage": null,
+      "pushed_at": "2027-01-01T20:41:21Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1520956428,
+    "url": "https://github.com/BAESY2/zec-route-bnb-shielded-swap"
+  },
+  "schema": "zcash-fast-event/1"
+}
