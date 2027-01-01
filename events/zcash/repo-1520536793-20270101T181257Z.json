@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T12:57:36Z",
+    "detected_at": "2027-01-01T18:12:57Z",
+    "display": "DangTuanVK/zcash-chuyen-sau-code",
+    "key": "repo:1520536793",
+    "metadata": {
+      "description": "Mã ví dụ và kết quả chạy của sách Zcash chuyên sâu",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context",
+        "librustzcash",
+        "node/indexer"
+      ],
+      "full_name": "DangTuanVK/zcash-chuyen-sau-code",
+      "homepage": null,
+      "pushed_at": "2027-01-01T17:56:15Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "node/indexer",
+        "DeFi/asset",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1520536793,
+    "url": "https://github.com/DangTuanVK/zcash-chuyen-sau-code"
+  },
+  "schema": "zcash-fast-event/1"
+}
