@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T23:25:02.191Z",
+    "detected_at": "2027-01-01T23:33:25Z",
+    "display": "60744 Grant Application - ZEC Checkout Kit: self-hosted shielded ZEC payments for Next.js apps",
+    "key": "forum:60744",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-zec-checkout-kit-self-hosted-shielded-zec-payments-for-next-js-apps",
+      "title": "Grant Application - ZEC Checkout Kit: self-hosted shielded ZEC payments for Next.js apps",
+      "topic_id": 60744
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60744,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-zec-checkout-kit-self-hosted-shielded-zec-payments-for-next-js-apps/60744"
+  },
+  "schema": "zcash-fast-event/1"
+}
