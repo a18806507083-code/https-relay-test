@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "created_at": "2027-01-01T15:26:03Z",
+    "detected_at": "2027-01-01T18:12:57Z",
+    "display": "Fenvard/fenvard-keys",
+    "key": "repo:1520679159",
+    "metadata": {
+      "description": "The code from the Fenvard wallet extension that creates your keys, encrypts them and finds your accounts.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "Fenvard/fenvard-keys",
+      "homepage": "https://fenvard.com",
+      "pushed_at": "2027-01-01T17:23:56Z",
+      "tech_signals": [
+        "wallet/payment",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1520679159,
+    "url": "https://github.com/Fenvard/fenvard-keys"
+  },
+  "schema": "zcash-fast-event/1"
+}
