@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2027-01-01T10:15:17Z",
+  "last_run_at": "2027-01-01T18:12:57Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2027-01-01T02:14:02Z",
+      "cutoff": "2027-01-01T09:45:17Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2027-01-01T02:14:02Z",
-      "matches": 1,
+      "cutoff": "2027-01-01T09:45:17Z",
+      "matches": 6,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2027-01-01T02:14:02Z",
-      "matches": 4,
+      "cutoff": "2027-01-01T09:45:17Z",
+      "matches": 5,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2027-01-01T02:14:02Z",
-      "matches": 1,
+      "cutoff": "2027-01-01T09:45:17Z",
+      "matches": 3,
       "status": "PASS"
     }
   },
@@ -5733,6 +5733,46 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5853",
       "first_seen_at": "2027-01-01T10:15:17Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60721": {
+      "created_at": "2027-01-01T13:14:17.069Z",
+      "display": "60721 Global Ambassador Elzz December 2026 Report",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5870",
+      "first_seen_at": "2027-01-01T18:12:57Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60722": {
+      "created_at": "2027-01-01T13:19:50.046Z",
+      "display": "60722 Grant Application - Shielded Receipts: Acceptance-Locked Payment Requests for Zcash Freelance Work",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5869",
+      "first_seen_at": "2027-01-01T18:12:57Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60725": {
+      "created_at": "2027-01-01T14:25:20.136Z",
+      "display": "60725 Who is omega wolf?",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5867",
+      "first_seen_at": "2027-01-01T18:12:57Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60727": {
+      "created_at": "2027-01-01T14:55:30.723Z",
+      "display": "60727 Grant Application – fanOS Zcash Creator Payments Toolkit ($25,000)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5863",
+      "first_seen_at": "2027-01-01T18:12:57Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60728": {
+      "created_at": "2027-01-01T15:49:13.481Z",
+      "display": "60728 ZCG Retroactive Grant Nomination - Minezcash: Zcash Forum Moderator Long Service Award",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5860",
+      "first_seen_at": "2027-01-01T18:12:57Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -19767,6 +19807,46 @@
       "first_seen_at": "2027-01-01T10:15:17Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1520536793": {
+      "created_at": "2027-01-01T12:57:36Z",
+      "display": "DangTuanVK/zcash-chuyen-sau-code",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5871",
+      "first_seen_at": "2027-01-01T18:12:57Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1520557314": {
+      "created_at": "2027-01-01T13:20:28Z",
+      "display": "dnxtech/stillwater",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5868",
+      "first_seen_at": "2027-01-01T18:12:57Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1520621417": {
+      "created_at": "2027-01-01T14:27:41Z",
+      "display": "api-evangelist/zeczo-com",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5866",
+      "first_seen_at": "2027-01-01T18:12:57Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1520626428": {
+      "created_at": "2027-01-01T14:32:59Z",
+      "display": "api-evangelist/zyn-network-com",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5865",
+      "first_seen_at": "2027-01-01T18:12:57Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1520679159": {
+      "created_at": "2027-01-01T15:26:03Z",
+      "display": "Fenvard/fenvard-keys",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5862",
+      "first_seen_at": "2027-01-01T18:12:57Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -21862,14 +21942,30 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5858",
       "first_seen_at": "2027-01-01T10:15:17Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7431510482": {
+      "created_at": "2027-01-01T14:53:33Z",
+      "display": "#723 Grant Application - fanOS Zcash Creator Payments Toolkit",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5864",
+      "first_seen_at": "2027-01-01T18:12:57Z",
+      "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7432243776": {
+      "created_at": "2027-01-01T15:42:52Z",
+      "display": "#724 Retroactive Grant for Shawn (mineZcash) – Recognizing Years of Zcash Forum Moderation",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5861",
+      "first_seen_at": "2027-01-01T18:12:57Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2027-01-01T10:15:17Z",
-    "forum": "2027-01-01T10:15:17Z",
-    "github": "2027-01-01T10:15:17Z",
-    "zcg": "2027-01-01T10:15:17Z"
+    "fixed_orgs": "2027-01-01T18:12:57Z",
+    "forum": "2027-01-01T18:12:57Z",
+    "github": "2027-01-01T18:12:57Z",
+    "zcg": "2027-01-01T18:12:57Z"
   }
 }
