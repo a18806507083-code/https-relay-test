@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2027-01-02T11:50:22Z",
+    "detected_at": "2027-01-02T17:07:53Z",
+    "display": "gmesc/StudIA",
+    "key": "repo:1521671395",
+    "metadata": {
+      "description": "App desktop per studiare dai propri materiali: trascrive videolezioni, legge PDF e ne ricava lezioni con quiz, glossari e mappe, adattate a come impari. Con appunti, evidenze, lettura ad alta voce e ripasso programmato. Pensata anche per chi ha un DSA. I file stanno in una cartella tua, leggibile in Obsidian.",
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "gmesc/StudIA",
+      "homepage": null,
+      "pushed_at": "2027-01-02T13:32:52Z",
+      "tech_signals": [
+        "shielded/privacy",
+        "node/indexer",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1521671395,
+    "url": "https://github.com/gmesc/StudIA"
+  },
+  "schema": "zcash-fast-event/1"
+}
