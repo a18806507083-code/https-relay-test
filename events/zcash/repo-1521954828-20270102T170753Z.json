@@ -1,0 +1,31 @@
+{
+  "candidate": {
+    "created_at": "2027-01-02T16:18:52Z",
+    "detected_at": "2027-01-02T17:07:53Z",
+    "display": "YeshuaDeveloper/public-api-list",
+    "key": "repo:1521954828",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "YeshuaDeveloper/public-api-list",
+      "homepage": null,
+      "pushed_at": "2027-01-02T16:39:08Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1521954828,
+    "url": "https://github.com/YeshuaDeveloper/public-api-list"
+  },
+  "schema": "zcash-fast-event/1"
+}
