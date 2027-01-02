@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2027-01-02T14:05:57.282Z",
+    "detected_at": "2027-01-02T17:07:53Z",
+    "display": "60754 Draft Spec & Conformance Vectors: Post-Quantum Signed Message Format (ZPM0) for ZIP 273 / ZIP 48",
+    "key": "forum:60754",
+    "metadata": {
+      "category_id": 24,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "draft-spec-conformance-vectors-post-quantum-signed-message-format-zpm0-for-zip-273-zip-48",
+      "title": "Draft Spec & Conformance Vectors: Post-Quantum Signed Message Format (ZPM0) for ZIP 273 / ZIP 48",
+      "topic_id": 60754
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60754,
+    "url": "https://forum.zcashcommunity.com/t/draft-spec-conformance-vectors-post-quantum-signed-message-format-zpm0-for-zip-273-zip-48/60754"
+  },
+  "schema": "zcash-fast-event/1"
+}
