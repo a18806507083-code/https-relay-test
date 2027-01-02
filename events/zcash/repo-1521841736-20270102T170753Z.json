@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "created_at": "2027-01-02T14:37:56Z",
+    "detected_at": "2027-01-02T17:07:53Z",
+    "display": "sehsnum010/Zaino",
+    "key": "repo:1521841736",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "node/indexer"
+      ],
+      "full_name": "sehsnum010/Zaino",
+      "homepage": null,
+      "pushed_at": "2027-01-02T14:37:58Z",
+      "tech_signals": [
+        "node/indexer"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1521841736,
+    "url": "https://github.com/sehsnum010/Zaino"
+  },
+  "schema": "zcash-fast-event/1"
+}
