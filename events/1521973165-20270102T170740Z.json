@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "created_at": "2027-01-02T16:35:23Z",
+    "description": "Launch on Pons v3 through Poq and earn double creator fees: 1.40% of every trade. With a post-quantum lock. On Robinhood Chain.",
+    "detected_at": "2027-01-02T17:07:40Z",
+    "direct_signals": [
+      "Robinhood Chain",
+      "RH Blockscout"
+    ],
+    "full_name": "poqrepo/poq",
+    "homepage": "https://poq.pw",
+    "html_url": "https://github.com/poqrepo/poq",
+    "pushed_at": "2027-01-02T17:00:22Z",
+    "repo_id": 1521973165,
+    "score": 13,
+    "tech_signals": [
+      "Uniswap",
+      "Hook",
+      "RWA/stock",
+      "Lending/Vault",
+      "Launchpad",
+      "Contract tooling"
+    ]
+  },
+  "schema": "rh-fast-event/1",
+  "trigger": "NEW_REPO"
+}
