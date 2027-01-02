@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2027-01-02T10:46:52Z",
+  "last_run_at": "2027-01-02T17:07:53Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2027-01-02T03:08:35Z",
+      "cutoff": "2027-01-02T10:16:52Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2027-01-02T03:08:35Z",
-      "matches": 0,
+      "cutoff": "2027-01-02T10:16:52Z",
+      "matches": 3,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2027-01-02T03:08:35Z",
-      "matches": 4,
+      "cutoff": "2027-01-02T10:16:52Z",
+      "matches": 7,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2027-01-02T03:08:35Z",
-      "matches": 0,
+      "cutoff": "2027-01-02T10:16:52Z",
+      "matches": 1,
       "status": "PASS"
     }
   },
@@ -5821,6 +5821,30 @@
       "event_type": "pull_request",
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5884",
       "first_seen_at": "2027-01-02T03:38:35Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60750": {
+      "created_at": "2027-01-02T12:41:45.470Z",
+      "display": "60750 2026: A Year of Education and Community Collaboration",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5902",
+      "first_seen_at": "2027-01-02T17:07:53Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60754": {
+      "created_at": "2027-01-02T14:05:57.282Z",
+      "display": "60754 Draft Spec & Conformance Vectors: Post-Quantum Signed Message Format (ZPM0) for ZIP 273 / ZIP 48",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5898",
+      "first_seen_at": "2027-01-02T17:07:53Z",
+      "source": "FORUM_NEW_TOPIC"
+    },
+    "forum:60755": {
+      "created_at": "2027-01-02T15:18:45.232Z",
+      "display": "60755 Grant Application - Backup and recovery for post-quantum multisig groups (ZIP 48)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5895",
+      "first_seen_at": "2027-01-02T17:07:53Z",
       "source": "FORUM_NEW_TOPIC"
     },
     "repo:1357134601": {
@@ -19975,6 +19999,62 @@
       "first_seen_at": "2027-01-02T10:46:52Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1521671395": {
+      "created_at": "2027-01-02T11:50:22Z",
+      "display": "gmesc/StudIA",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5904",
+      "first_seen_at": "2027-01-02T17:07:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1521684984": {
+      "created_at": "2027-01-02T12:05:14Z",
+      "display": "Claudiorganizzato/ROSENGARDEN",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5903",
+      "first_seen_at": "2027-01-02T17:07:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1521728800": {
+      "created_at": "2027-01-02T12:50:04Z",
+      "display": "MichaelOG-pow/sidestage",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5901",
+      "first_seen_at": "2027-01-02T17:07:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1521736040": {
+      "created_at": "2027-01-02T12:57:15Z",
+      "display": "111mon/SilentDragonXAndroid",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5900",
+      "first_seen_at": "2027-01-02T17:07:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1521800531": {
+      "created_at": "2027-01-02T13:59:54Z",
+      "display": "mimimoneydev/payroll-ops",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5899",
+      "first_seen_at": "2027-01-02T17:07:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1521841736": {
+      "created_at": "2027-01-02T14:37:56Z",
+      "display": "sehsnum010/Zaino",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5897",
+      "first_seen_at": "2027-01-02T17:07:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1521954828": {
+      "created_at": "2027-01-02T16:18:52Z",
+      "display": "YeshuaDeveloper/public-api-list",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5894",
+      "first_seen_at": "2027-01-02T17:07:53Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -22110,14 +22190,22 @@
       "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5876",
       "first_seen_at": "2027-01-01T23:33:25Z",
       "source": "ZCG_NEW_ISSUE"
+    },
+    "zcg:7450851003": {
+      "created_at": "2027-01-02T15:14:38Z",
+      "display": "#729 Grant Application - Backup and recovery for post-quantum multisig groups (ZIP 48)",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5896",
+      "first_seen_at": "2027-01-02T17:07:53Z",
+      "source": "ZCG_NEW_ISSUE"
     }
   },
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2027-01-02T10:46:52Z",
-    "forum": "2027-01-02T10:46:52Z",
-    "github": "2027-01-02T10:46:52Z",
-    "zcg": "2027-01-02T10:46:52Z"
+    "fixed_orgs": "2027-01-02T17:07:53Z",
+    "forum": "2027-01-02T17:07:53Z",
+    "github": "2027-01-02T17:07:53Z",
+    "zcg": "2027-01-02T17:07:53Z"
   }
 }
