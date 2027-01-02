@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2027-01-02T15:18:45.232Z",
+    "detected_at": "2027-01-02T17:07:53Z",
+    "display": "60755 Grant Application - Backup and recovery for post-quantum multisig groups (ZIP 48)",
+    "key": "forum:60755",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-backup-and-recovery-for-post-quantum-multisig-groups-zip-48",
+      "title": "Grant Application - Backup and recovery for post-quantum multisig groups (ZIP 48)",
+      "topic_id": 60755
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60755,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-backup-and-recovery-for-post-quantum-multisig-groups-zip-48/60755"
+  },
+  "schema": "zcash-fast-event/1"
+}
