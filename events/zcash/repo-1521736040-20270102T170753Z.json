@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "created_at": "2027-01-02T12:57:15Z",
+    "detected_at": "2027-01-02T17:07:53Z",
+    "display": "111mon/SilentDragonXAndroid",
+    "key": "repo:1521736040",
+    "metadata": {
+      "description": null,
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "111mon/SilentDragonXAndroid",
+      "homepage": null,
+      "pushed_at": "2027-01-02T13:38:09Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "SDK/library",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1521736040,
+    "url": "https://github.com/111mon/SilentDragonXAndroid"
+  },
+  "schema": "zcash-fast-event/1"
+}
