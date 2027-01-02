@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2027-01-02T12:41:45.470Z",
+    "detected_at": "2027-01-02T17:07:53Z",
+    "display": "60750 2026: A Year of Education and Community Collaboration",
+    "key": "forum:60750",
+    "metadata": {
+      "category_id": 31,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "2026-a-year-of-education-and-community-collaboration",
+      "title": "2026: A Year of Education and Community Collaboration",
+      "topic_id": 60750
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60750,
+    "url": "https://forum.zcashcommunity.com/t/2026-a-year-of-education-and-community-collaboration/60750"
+  },
+  "schema": "zcash-fast-event/1"
+}
