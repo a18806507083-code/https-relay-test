@@ -1,23 +1,23 @@
 {
-  "last_run_at": "2027-01-02T03:38:35Z",
+  "last_run_at": "2027-01-02T10:46:52Z",
   "last_source_status": {
     "fixed_orgs": {
-      "cutoff": "2027-01-01T23:03:25Z",
+      "cutoff": "2027-01-02T03:08:35Z",
       "matches": 0,
       "status": "PASS"
     },
     "forum": {
-      "cutoff": "2027-01-01T23:03:25Z",
-      "matches": 2,
+      "cutoff": "2027-01-02T03:08:35Z",
+      "matches": 0,
       "status": "PASS"
     },
     "github": {
-      "cutoff": "2027-01-01T23:03:25Z",
+      "cutoff": "2027-01-02T03:08:35Z",
       "matches": 4,
       "status": "PASS"
     },
     "zcg": {
-      "cutoff": "2027-01-01T23:03:25Z",
+      "cutoff": "2027-01-02T03:08:35Z",
       "matches": 0,
       "status": "PASS"
     }
@@ -19951,6 +19951,30 @@
       "first_seen_at": "2027-01-02T03:38:35Z",
       "source": "GITHUB_NEW_REPO"
     },
+    "repo:1521468562": {
+      "created_at": "2027-01-02T08:00:52Z",
+      "display": "acxxcxx/zpq-msg",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5891",
+      "first_seen_at": "2027-01-02T10:46:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1521544634": {
+      "created_at": "2027-01-02T09:31:49Z",
+      "display": "Fenvard/fenvard-keys",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5890",
+      "first_seen_at": "2027-01-02T10:46:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
+    "repo:1521546016": {
+      "created_at": "2027-01-02T09:33:21Z",
+      "display": "penawarlawas/makefun-predicted-crypto-week-02",
+      "event_type": "pull_request",
+      "event_url": "https://github.com/a18806507083-code/https-relay-test/pull/5889",
+      "first_seen_at": "2027-01-02T10:46:52Z",
+      "source": "GITHUB_NEW_REPO"
+    },
     "zcg:5347395946": {
       "created_at": "2026-09-04T11:14:12Z",
       "display": "#416 Sybil Wedge: Zero-Knowledge Proof-of-Personhood and Sybil Defense Without Central Registries",
@@ -22091,9 +22115,9 @@
   "started_at": "2026-09-04T11:11:26Z",
   "version": 1,
   "watermarks": {
-    "fixed_orgs": "2027-01-02T03:38:35Z",
-    "forum": "2027-01-02T03:38:35Z",
-    "github": "2027-01-02T03:38:35Z",
-    "zcg": "2027-01-02T03:38:35Z"
+    "fixed_orgs": "2027-01-02T10:46:52Z",
+    "forum": "2027-01-02T10:46:52Z",
+    "github": "2027-01-02T10:46:52Z",
+    "zcg": "2027-01-02T10:46:52Z"
   }
 }
