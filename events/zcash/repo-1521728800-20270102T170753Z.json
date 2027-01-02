@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2027-01-02T12:50:04Z",
+    "detected_at": "2027-01-02T17:07:53Z",
+    "display": "MichaelOG-pow/sidestage",
+    "key": "repo:1521728800",
+    "metadata": {
+      "description": "Private event passes on BNB Chain settled via shielded Zcash (ZEC) — Shielded Labs x NoirWallet track",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "MichaelOG-pow/sidestage",
+      "homepage": null,
+      "pushed_at": "2027-01-02T12:52:37Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "application"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1521728800,
+    "url": "https://github.com/MichaelOG-pow/sidestage"
+  },
+  "schema": "zcash-fast-event/1"
+}
