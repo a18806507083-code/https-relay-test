@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "created_at": "2027-01-02T02:04:59Z",
+    "detected_at": "2027-01-02T03:38:35Z",
+    "display": "kslamph/tron-zksnark",
+    "key": "repo:1521213443",
+    "metadata": {
+      "description": "Sapling zk-SNARK proofs for TRON shielded TRC-20 in pure Go: verifier, prover, keys, notes and calldata. Not audited.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "kslamph/tron-zksnark",
+      "homepage": null,
+      "pushed_at": "2027-01-02T03:19:36Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "protocol/ZK",
+        "DeFi/asset",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1521213443,
+    "url": "https://github.com/kslamph/tron-zksnark"
+  },
+  "schema": "zcash-fast-event/1"
+}
