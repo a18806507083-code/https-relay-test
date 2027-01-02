@@ -1,0 +1,21 @@
+{
+  "candidate": {
+    "created_at": "2027-01-02T02:22:21.421Z",
+    "detected_at": "2027-01-02T03:38:35Z",
+    "display": "60745 Grant Application - libzcashbonsai a reusable C99 Bonsai library",
+    "key": "forum:60745",
+    "metadata": {
+      "category_id": 36,
+      "posters": [
+        "Original Poster, Most Recent Poster"
+      ],
+      "slug": "grant-application-libzcashbonsai-a-reusable-c99-bonsai-library",
+      "title": "Grant Application - libzcashbonsai a reusable C99 Bonsai library",
+      "topic_id": 60745
+    },
+    "source": "FORUM_NEW_TOPIC",
+    "stable_id": 60745,
+    "url": "https://forum.zcashcommunity.com/t/grant-application-libzcashbonsai-a-reusable-c99-bonsai-library/60745"
+  },
+  "schema": "zcash-fast-event/1"
+}
