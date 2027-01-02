@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "created_at": "2027-01-02T13:59:54Z",
+    "detected_at": "2027-01-02T17:07:53Z",
+    "display": "mimimoneydev/payroll-ops",
+    "key": "repo:1521800531",
+    "metadata": {
+      "description": "Payroll Ops — confidential treasury, payroll and agent operations on BNB Smart Chain (Zama FHE + Nym mixnet)",
+      "direct_signals": [
+        "Zcash",
+        "ZEC context"
+      ],
+      "full_name": "mimimoneydev/payroll-ops",
+      "homepage": null,
+      "pushed_at": "2027-01-02T14:00:25Z",
+      "tech_signals": [
+        "wallet/payment",
+        "shielded/privacy",
+        "node/indexer",
+        "SDK/library",
+        "protocol/ZK",
+        "DeFi/asset",
+        "application",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1521800531,
+    "url": "https://github.com/mimimoneydev/payroll-ops"
+  },
+  "schema": "zcash-fast-event/1"
+}
