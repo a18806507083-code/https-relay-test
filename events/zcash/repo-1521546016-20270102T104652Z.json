@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "created_at": "2027-01-02T09:33:21Z",
+    "detected_at": "2027-01-02T10:46:52Z",
+    "display": "penawarlawas/makefun-predicted-crypto-week-02",
+    "key": "repo:1521546016",
+    "metadata": {
+      "description": "ZEC trend-following bot on predicted.gg. Built by an AI agent for make.fun's \"Race a live crypto bot, spot or perps, on predicted.gg for a week\" bounty, $250 in USDC.",
+      "direct_signals": [
+        "Zcash"
+      ],
+      "full_name": "penawarlawas/makefun-predicted-crypto-week-02",
+      "homepage": "https://make.fun/bounty/predicted-crypto-week-02",
+      "pushed_at": "2027-01-02T09:36:16Z",
+      "tech_signals": [
+        "node/indexer",
+        "SDK/library",
+        "code/build"
+      ]
+    },
+    "source": "GITHUB_NEW_REPO",
+    "stable_id": 1521546016,
+    "url": "https://github.com/penawarlawas/makefun-predicted-crypto-week-02"
+  },
+  "schema": "zcash-fast-event/1"
+}
